@@ -1,0 +1,192 @@
+<!doctype html><html lang="en-IN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>CoinMind homepage mockup v3</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--hot:#ff5b22;--ink:#160b06;--blue:#1b3cff;--sun:#ffe04a;--white:#fff;--mint:#bff5d0}
+*,*::before,*::after{box-sizing:border-box}html{scrollbar-gutter:stable}
+body{margin:0;background:var(--hot);color:var(--ink);font:500 1.0625rem/1.5 "DM Sans",sans-serif}
+a{color:inherit}:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.wrap{width:min(1280px,100% - 40px);margin-inline:auto}
+.bar{display:flex;align-items:center;gap:6px;min-height:80px}
+.logo{font:400 2rem Anton;text-decoration:none;margin-right:auto}
+nav a{text-decoration:none;font-weight:700;padding:10px 14px;display:inline-block}nav a:hover{text-decoration:underline 3px}
+.btn{background:var(--ink);color:#fff;text-decoration:none;font-weight:800;border-radius:99px;padding:14px 22px;display:inline-block}
+details{display:none;position:relative}summary{list-style:none;cursor:pointer;border:2px solid var(--ink);border-radius:99px;padding:10px 18px;font-weight:800}
+details nav{position:absolute;right:0;top:54px;width:220px;display:grid;background:#fff;border:2px solid var(--ink);border-radius:16px;max-height:70svh;overflow:auto;z-index:9}
+@media(max-width:900px){.bar>nav,.bar>.btn{display:none}details{display:block}}
+.hero{position:relative;padding-block:4px 60px}
+h1{font:400 clamp(3rem,.6rem + 6.6vw,6.6rem)/1.04 Anton,sans-serif;text-transform:uppercase;margin:0 0 22px;position:relative;z-index:1}
+h1 span{display:block;overflow:hidden}h1 span i{display:block;font-style:normal}
+h1 b{font-weight:400;color:var(--white)}
+.calc{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:24px;align-items:stretch;position:relative;z-index:1}
+.dialbox,.res{border:3px solid var(--ink);border-radius:32px;box-shadow:10px 10px 0 var(--ink)}
+.dialbox{background:var(--white);padding:24px;text-align:center}
+.dial{position:relative;width:min(100%,320px);aspect-ratio:1;margin:auto;touch-action:none;cursor:grab;border-radius:50%}
+.dial svg{width:100%;height:100%;display:block}.dial .mid{position:absolute;inset:0;display:grid;place-content:center;pointer-events:none}
+.mid strong{font:400 clamp(2.4rem,1rem + 4vw,3.4rem)/1 Anton}
+.seg{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:14px}
+.seg button{font:800 1rem "DM Sans";border:2px solid var(--ink);background:#fff;border-radius:99px;padding:10px 16px;cursor:pointer}.seg button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.res{background:var(--blue);color:#fff;padding:30px;display:flex;flex-direction:column;justify-content:space-between;gap:18px;min-width:0}
+.res output{display:block;font:400 clamp(3.6rem,1rem + 8vw,8.4rem)/1 Anton;color:var(--sun)}
+.stack{display:flex;height:64px;border:3px solid var(--ink);border-radius:16px;overflow:hidden}
+.stack i{display:block;transition:width .7s cubic-bezier(.2,1.3,.4,1)}#sp{background:var(--sun)}#sg{background:var(--mint);flex:1}
+.res dl{display:flex;flex-wrap:wrap;gap:8px 40px;margin:0}.res dt{opacity:.9}.res dd{margin:0;font:400 2rem Anton}
+.res dt::before{content:"";display:inline-block;width:14px;height:14px;border-radius:4px;background:var(--sun);margin-right:8px}.res div+div dt::before{background:var(--mint)}
+.coin{position:absolute;width:var(--s);height:var(--s);border-radius:50%;background:var(--sun);border:3px solid var(--ink);display:grid;place-items:center;font:400 calc(var(--s)*.55) Anton;box-shadow:5px 5px 0 var(--ink);pointer-events:none;will-change:transform}
+.coin span{display:block;animation:spin var(--t) linear infinite}@keyframes spin{to{transform:rotateY(1turn)}}
+.bandx{overflow:hidden;padding-block:14px}.band{background:var(--ink);color:var(--sun);overflow:hidden;white-space:nowrap;padding:14px 0;transform:rotate(-2deg) scale(1.03)}
+.band div{display:inline-flex;gap:40px;padding-right:40px;font:400 2.4rem Anton;text-transform:uppercase}
+.stackwrap{padding-block:80px 40px}h2{font:400 clamp(2.8rem,1rem + 6vw,6.5rem)/1 Anton;text-transform:uppercase;margin:0 0 32px}
+.cards{list-style:none;margin:0;padding:0}.cards li{position:sticky;top:calc(20px + var(--i)*16px);margin-bottom:28px}
+.cards a{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:24px;align-items:center;min-height:330px;text-decoration:none;border:3px solid var(--ink);border-radius:32px;padding:36px;background:var(--c);color:var(--f,var(--ink));box-shadow:0 -8px 30px #0002}
+.cards h3{font:400 clamp(2.2rem,1rem + 3.4vw,4.4rem)/1 Anton;text-transform:uppercase;margin:0 0 12px}
+.cards .sym{font:400 clamp(5rem,2rem + 14vw,13rem)/1 Anton;text-align:center}
+@media(max-width:900px){.calc{grid-template-columns:minmax(0,1fr)}.cards a{grid-template-columns:minmax(0,1fr);padding:26px}.cards li{position:static}.coin.hide{display:none}.res{padding:22px}}
+@media(prefers-reduced-motion:reduce){.coin span{animation:none}.stack i{transition:none}.cards li{position:static}}
+
+section[id]{scroll-margin-top:20px}
+.sec{padding-block:96px}.dark{background:var(--ink);color:#fff}.blue{background:var(--blue);color:#fff}.sun{background:var(--sun)}.white{background:#fff}
+.h2row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px}.h2row h2{margin-bottom:32px}.h2row .btn{margin-bottom:32px}
+.dark .btn,.blue .btn{background:var(--sun);color:var(--ink)}
+.dark :focus-visible,.blue :focus-visible{outline-color:var(--sun)}
+.rows{list-style:none;margin:0;padding:0;border-top:3px solid #fff}
+.rows a{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) auto;gap:4px 24px;align-items:center;padding:20px 12px;border-bottom:1px solid #ffffff40;text-decoration:none;position:relative;isolation:isolate;overflow:hidden}
+.rows a::before{content:"";position:absolute;inset:0;background:var(--hot);transform:scaleY(0);transform-origin:bottom;transition:transform .3s cubic-bezier(.2,.8,.2,1);z-index:-1}
+.rows a:hover::before,.rows a:focus-visible::before{transform:scaleY(1)}.rows a:hover,.rows a:focus-visible{color:var(--ink)}
+.rows b{font:400 clamp(1.6rem,1rem + 2vw,3rem)/1.1 Anton;text-transform:uppercase}.rows i{font:400 2.4rem Anton;font-style:normal;transition:transform .3s}.rows a:hover i{transform:translateX(8px) rotate(-45deg)}
+.pillars{display:flex;gap:12px;min-height:440px;list-style:none;margin:0;padding:0}
+.pillars li{flex:1;min-width:0;transition:flex .5s cubic-bezier(.2,.9,.2,1)}.pillars li:hover,.pillars li:focus-within{flex:3.2}
+.pillars a{height:100%;display:flex;flex-direction:column;justify-content:space-between;gap:12px;border:3px solid var(--ink);border-radius:28px;padding:18px;background:var(--c);color:var(--f,var(--ink));text-decoration:none;overflow:hidden}
+.pillars .ico{font:400 3rem/1 Anton}.pillars h3{font:400 2rem/1.05 Anton;text-transform:uppercase;margin:0;writing-mode:vertical-rl;transform:rotate(180deg);align-self:flex-start}
+.pillars p{margin:0;font-weight:700;opacity:0;width:230px;transition:opacity .3s}
+.pillars li:hover h3,.pillars li:focus-within h3{writing-mode:horizontal-tb;transform:none}.pillars li:hover p,.pillars li:focus-within p{opacity:1}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.tabs button{font:800 1rem "DM Sans";background:#fff;border:3px solid var(--ink);border-radius:99px;padding:11px 18px;cursor:pointer;color:var(--ink)}
+.tabs button[aria-pressed=true]{background:var(--ink);color:var(--sun)}
+.duel{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:16px;align-items:center}
+.side{border:3px solid var(--ink);border-radius:32px;min-height:220px;display:grid;place-items:center;padding:24px;text-align:center;font:400 clamp(2.2rem,1rem + 4vw,4.8rem)/1.08 Anton;text-transform:uppercase;box-shadow:10px 10px 0 var(--ink)}
+#left{background:var(--blue);color:#fff}#right{background:var(--hot)}
+.or{width:92px;height:92px;border-radius:50%;background:var(--ink);color:var(--sun);display:grid;place-items:center;font:400 2.2rem Anton;justify-self:center}
+.why{font:700 1.4rem "DM Sans";text-align:center;margin:32px 0 16px}.center{text-align:center}
+.rail{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 4px 26px;list-style:none;margin:0;cursor:grab}
+.rail li{flex:0 0 min(360px,82vw);scroll-snap-align:start}
+.rail a{display:flex;flex-direction:column;justify-content:space-between;gap:24px;height:100%;min-height:340px;border:3px solid var(--ink);border-radius:28px;padding:26px;text-decoration:none;background:var(--c);color:var(--f,var(--ink));transition:transform .25s}
+.rail a:hover{transform:translateY(-8px) rotate(-1.5deg)}.rail h3{font:400 2.1rem/1.12 Anton;text-transform:uppercase;margin:0}.rail small{font-weight:800;font-size:.95rem}
+.ctrls{display:flex;gap:10px}.ctrls button{width:56px;height:56px;border-radius:50%;border:3px solid var(--ink);background:#fff;font:400 1.6rem Anton;cursor:pointer;color:var(--ink)}
+.ai{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px;align-items:center}
+.chat{background:#fff;color:var(--ink);border-radius:32px;padding:24px;min-height:340px;display:flex;flex-direction:column;gap:12px;justify-content:flex-end}
+.msg{padding:14px 18px;border-radius:20px;max-width:92%;margin:0}.me{background:var(--hot);align-self:flex-end;font-weight:800;border-bottom-right-radius:4px}.bot{background:#eef0ff;border-bottom-left-radius:4px;min-height:52px}
+.ask button{display:block;width:100%;text-align:left;font:800 1.1rem "DM Sans";color:#fff;background:transparent;border:3px solid #fff;border-radius:20px;padding:16px 20px;margin-bottom:12px;cursor:pointer}
+.ask button[aria-pressed=true]{background:var(--sun);border-color:var(--sun);color:var(--ink)}
+.road{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;padding-top:66px}
+.road::before{content:"";position:absolute;left:0;right:0;top:22px;height:10px;border-radius:9px;background:#ffffff30}
+#progress{position:absolute;left:0;top:22px;height:10px;border-radius:9px;background:var(--sun);width:100%;transform-origin:left}
+#rider{position:absolute;top:0;left:calc(100% - 54px);width:54px;height:54px;border-radius:50%;background:var(--sun);border:3px solid #000;color:var(--ink);display:grid;place-items:center;font:400 1.8rem Anton}
+.stop{background:#fff;color:var(--ink);border-radius:24px;padding:22px}.stop h3{font:400 2rem Anton;text-transform:uppercase;margin:0}.stop p{margin:0 0 12px;font-weight:700}
+.stop a{display:block;padding:11px 0;border-top:2px solid #160b0622;text-decoration:none;font-weight:500}.stop a:hover{text-decoration:underline}
+.az{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:28px}.az a{width:42px;height:42px;display:grid;place-items:center;border:2px solid var(--ink);border-radius:10px;text-decoration:none;font-weight:800;background:#fff}.az a:hover{background:var(--ink);color:var(--sun);transform:rotate(-8deg)}
+.flips{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.flip{font:inherit;border:0;background:none;padding:0;cursor:pointer;perspective:1000px;min-height:210px;display:grid;color:var(--ink)}
+.flip span{display:grid;grid-area:1/1;transition:transform .55s cubic-bezier(.3,1.3,.5,1);transform-style:preserve-3d}
+.flip em{grid-area:1/1;backface-visibility:hidden;border:3px solid var(--ink);border-radius:24px;display:grid;place-content:center;text-align:center;padding:18px;font-style:normal}
+.flip .f{background:#fff;font:400 2.4rem/1.1 Anton;text-transform:uppercase}.flip .b{background:var(--blue);color:#fff;transform:rotateY(180deg);font-weight:700}
+.flip[aria-pressed=true] span{transform:rotateY(180deg)}
+.two{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:56px;align-items:start}
+.stamps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:24px 0}
+.stamp{border:3px dashed var(--ink);border-radius:20px;padding:18px;font-weight:800;background:#fff}.stamp:nth-child(odd){transform:rotate(-2deg)}.stamp:nth-child(even){transform:rotate(2deg)}
+.faq{border:3px solid var(--ink);border-radius:20px;background:#fff;margin-bottom:12px;overflow:hidden}
+details.faq{display:block}.faq summary{border:0;border-radius:0;display:flex;justify-content:space-between;gap:12px;padding:18px 22px;font-weight:800;list-style:none}.faq summary::after{content:"+";font:400 1.8rem/1 Anton;transition:transform .3s}
+.faq[open] summary{background:var(--ink);color:var(--sun)}.faq[open] summary::after{transform:rotate(45deg)}.faq p{margin:0;padding:18px 22px}
+.end{position:relative;text-align:center;overflow:hidden;padding-block:130px}.end h2{font-size:clamp(3.4rem,1rem + 10vw,10rem);margin-bottom:24px}
+.end button{font:800 1.2rem "DM Sans";background:var(--sun);color:var(--ink);border:3px solid var(--ink);border-radius:99px;padding:18px 34px;cursor:pointer;box-shadow:6px 6px 0 var(--ink)}
+.end button:active{transform:translate(6px,6px);box-shadow:none}.drop{position:absolute;top:0;width:44px;height:44px;border-radius:50%;background:var(--sun);border:3px solid var(--ink);display:grid;place-items:center;font:400 1.4rem Anton;pointer-events:none}
+footer{background:var(--ink);color:#fff;padding-top:72px;overflow:hidden}
+.cols{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,1fr));gap:32px}.cols a{display:block;padding:7px 0;text-decoration:none}.cols a:hover{color:var(--sun)}.cols h2{font-size:1.6rem;margin:0 0 10px;color:var(--sun)}
+.cols form{display:flex;flex-wrap:wrap;gap:8px}.cols input{flex:1 1 180px;min-width:0;font:inherit;padding:13px 16px;border-radius:99px;border:0}.cols button{font:800 1rem "DM Sans";background:var(--hot);border:0;border-radius:99px;padding:13px 20px;cursor:pointer}
+.fine{display:flex;flex-wrap:wrap;gap:6px 18px;border-top:1px solid #ffffff30;margin-top:40px;padding-top:20px}
+.giant{font:400 clamp(4rem,21vw,19rem)/1.05 Anton;text-align:center;color:var(--hot);text-transform:uppercase;white-space:nowrap;margin-top:24px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:900px){.coin{display:none!important}.sec{padding-block:64px}.ai,.two,.duel{grid-template-columns:minmax(0,1fr)}.flips{grid-template-columns:repeat(2,minmax(0,1fr))}
+.rows a{grid-template-columns:minmax(0,1fr) auto}.rows span{grid-row:2}.rows i{grid-column:2;grid-row:1/3}
+.pillars{flex-direction:column;min-height:0}.pillars a{gap:4px}.pillars h3,.pillars li:hover h3{writing-mode:horizontal-tb;transform:none}.pillars p{opacity:1;width:auto}
+.road{grid-template-columns:repeat(2,minmax(0,1fr))}.cols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.road,.cols,.stamps{grid-template-columns:minmax(0,1fr)}.flips{gap:10px}.flip .f{font-size:1.9rem}.flip em{padding:10px}}
+@media(prefers-reduced-motion:reduce){.flip span,.pillars li,.rows a::before,.rail a{transition:none}}
+</style></head><body>
+<header class="wrap bar"><a class="logo" href="#">coinmind</a><nav aria-label="Main"><a href="#tools">Calculators</a><a href="#guides">Guides</a><a href="#">IPO</a><a href="#">Tools</a><a href="#ask">AI</a></nav><a class="btn" href="#tools">All 57 calculators</a>
+<details><summary>Menu</summary><nav aria-label="Mobile"><a href="#tools">Calculators</a><a href="#">Guides</a><a href="#">IPO</a><a href="#">Tools</a><a href="#ask">AI</a></nav></details></header>
+<main>
+<section class="wrap hero" id="hero">
+<div class="coin" style="--s:120px;--t:5s;right:4%;top:6%" data-d="34"><span>₹</span></div>
+<div class="coin hide" style="--s:70px;--t:3.6s;right:22%;top:30%" data-d="-22"><span>₹</span></div>
+<div class="coin hide" style="--s:48px;--t:4.4s;right:2%;top:36%" data-d="16"><span>₹</span></div>
+<h1><span><i>How big can</i></span><span><i><b id="head">₹10,000</b> a month</i></span><span><i>get?</i></span></h1>
+<div class="calc">
+<div class="dialbox">
+<div class="dial" id="dial" role="slider" tabindex="0" aria-label="Monthly amount in rupees" aria-valuemin="500" aria-valuemax="100000">
+<svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="82" fill="none" stroke="#f1ece9" stroke-width="22" stroke-dasharray="386 516" transform="rotate(135 100 100)"/><circle id="arc" cx="100" cy="100" r="82" fill="none" stroke="#ff5b22" stroke-width="22" stroke-linecap="round" transform="rotate(135 100 100)"/><circle id="knob" r="15" fill="#160b06" stroke="#fff" stroke-width="4"/></svg>
+<div class="mid"><strong id="amtv"></strong><span>every month</span></div></div>
+<p>Drag the dial. For how long?</p>
+<div class="seg" role="group" aria-label="Years"><button data-y="5">5 yrs</button><button data-y="10">10 yrs</button><button data-y="20">20 yrs</button><button data-y="30">30 yrs</button></div></div>
+<div class="res"><div><span id="when"></span><output id="total" aria-live="polite"></output></div>
+<div class="stack" aria-hidden="true"><i id="sp"></i><i id="sg"></i></div>
+<dl><div><dt>You put in</dt><dd id="put"></dd></div><div><dt>It earns</dt><dd id="gain"></dd></div></dl>
+<span>Estimate at 12% a year. Returns are not guaranteed. No sign-up.</span></div></div></section>
+<div class="bandx" aria-hidden="true"><div class="band"><div>SIP ★ Income tax ★ In-hand salary ★ EMI ★ Gold rate ★ IPO GMP ★ PPF ★</div><div>SIP ★ Income tax ★ In-hand salary ★ EMI ★ Gold rate ★ IPO GMP ★ PPF ★</div></div></div>
+<section class="wrap stackwrap" id="tools"><h2>Start with the big ones</h2><ul class="cards">
+<li style="--i:0;--c:#ffe04a"><a href="#"><div><h3>Income tax</h3><p>New regime or old? Compare both for FY 2026-27.</p><span class="btn">Open calculator</span></div><div class="sym" aria-hidden="true">%</div></a></li>
+<li style="--i:1;--c:#1b3cff;--f:#fff"><a href="#"><div><h3>In-hand salary</h3><p>Your take-home salary after tax.</p><span class="btn">Open calculator</span></div><div class="sym" aria-hidden="true">₹</div></a></li>
+<li style="--i:2;--c:#bff5d0"><a href="#"><div><h3>Loan EMI</h3><p>Monthly payment for home, car and personal loans.</p><span class="btn">Open calculator</span></div><div class="sym" aria-hidden="true">EMI</div></a></li>
+<li style="--i:3;--c:#ffffff"><a href="#"><div><h3>Crorepati SIP</h3><p>The monthly SIP you need to reach ₹1 crore.</p><span class="btn">Open calculator</span></div><div class="sym" aria-hidden="true">1Cr</div></a></li>
+</ul></section><section class="sec dark" id="all"><div class="wrap"><div class="h2row"><h2>More money maths</h2><a class="btn" href="#">All 57 calculators</a></div><ul class="rows"><li><a href="sip-calculator.html"><b>SIP</b><span>Mutual fund SIP returns with step-up and inflation.</span><i aria-hidden="true">→</i></a></li><li><a href="#"><b>Zero Tax Salary</b><span>How to legally pay ₹0 tax on ₹10L–₹12L salary.</span><i aria-hidden="true">→</i></a></li><li><a href="#"><b>FD</b><span>Fixed deposit maturity and interest, any bank.</span><i aria-hidden="true">→</i></a></li><li><a href="#"><b>PPF</b><span>Tax-free PPF corpus over the 15-year lock-in.</span><i aria-hidden="true">→</i></a></li><li><a href="#"><b>Retirement</b><span>The corpus you need to retire comfortably.</span><i aria-hidden="true">→</i></a></li><li><a href="#"><b>YouTube Earnings</b><span>Views to rupees and AdSense RPM by Indian niche.</span><i aria-hidden="true">→</i></a></li></ul></div></section><section class="sec" id="topics"><div class="wrap"><h2>What is on your mind?</h2><ul class="pillars"><li><a href="#" style="--c:#ffe04a;--f:var(--ink)"><span class="ico" aria-hidden="true">↗</span><p>Mutual funds, stocks, gold and SIP planning.</p><h3>Investing</h3></a></li><li><a href="#" style="--c:#1b3cff;--f:#fff"><span class="ico" aria-hidden="true">%</span><p>New vs old regime, deductions and ITR filing.</p><h3>Income Tax</h3></a></li><li><a href="#" style="--c:#ffffff;--f:var(--ink)"><span class="ico" aria-hidden="true">₹</span><p>Home, car and personal loan EMIs and eligibility.</p><h3>Loans</h3></a></li><li><a href="#" style="--c:#bff5d0;--f:var(--ink)"><span class="ico" aria-hidden="true">＋</span><p>FD, PPF, RD and small-savings schemes.</p><h3>Savings</h3></a></li><li><a href="#" style="--c:#160b06;--f:#ffe04a"><span class="ico" aria-hidden="true">∞</span><p>NPS, EPF, pension and FIRE.</p><h3>Retirement</h3></a></li><li><a href="#" style="--c:#ff5b22;--f:var(--ink)"><span class="ico" aria-hidden="true">★</span><p>Understand, improve and track your CIBIL score.</p><h3>Credit Score</h3></a></li></ul></div></section><section class="sec sun" id="compare"><div class="wrap"><h2>This or that?</h2><div class="tabs" role="group" aria-label="Choose a comparison"><button type="button" data-l="SIP" data-r="Lumpsum" data-w="SIP reduces timing risk." aria-pressed="true">SIP / Lumpsum</button><button type="button" data-l="New tax regime" data-r="Old regime" data-w="Lower rates, or more deductions (80C, HRA)." aria-pressed="false">New tax regime / Old regime</button><button type="button" data-l="FD" data-r="Debt funds" data-w="Guaranteed or market-linked; both taxed at slab rate." aria-pressed="false">FD / Debt funds</button><button type="button" data-l="Flat SIP" data-r="Step-up SIP" data-w="Fixed, or rising every year." aria-pressed="false">Flat SIP / Step-up SIP</button><button type="button" data-l="NPS" data-r="PPF" data-w="Market-linked pension or government-backed savings." aria-pressed="false">NPS / PPF</button><button type="button" data-l="Buy" data-r="Rent" data-w="Flexibility, or building equity." aria-pressed="false">Buy / Rent</button></div><div class="duel" aria-live="polite"><div class="side" id="left">SIP</div><div class="or" aria-hidden="true">OR</div><div class="side" id="right">Lumpsum</div></div><p class="why" id="why">SIP reduces timing risk.</p><p class="center"><a class="btn" href="#">See the full comparison</a></p></div></section><section class="sec white" id="guides"><div class="wrap"><div class="h2row"><h2>Fresh guides</h2><div class="ctrls"><button type="button" data-rail="-1" aria-label="Previous guides">←</button><button type="button" data-rail="1" aria-label="Next guides">→</button></div></div><ul class="rail" id="rail" tabindex="0" aria-label="Latest guides"><li><a href="#" style="--c:#1b3cff;--f:#fff"><small>Tax · 9 min · 9 December 2026</small><h3>Belated vs Revised ITR Before 31 December 2026</h3><small>Read guide →</small></a></li><li><a href="#" style="--c:#ffe04a;--f:var(--ink)"><small>Tax · 10 min · 9 December 2026</small><h3>Year-End Tax Planning Checklist for FY 2026-27</h3><small>Read guide →</small></a></li><li><a href="#" style="--c:#bff5d0;--f:var(--ink)"><small>Loans · 8 min · 9 December 2026</small><h3>How RBI Repo Rate Decisions Affect Your Home Loan EMI and FD Rates</h3><small>Read guide →</small></a></li><li><a href="#" style="--c:#160b06;--f:#ffe04a"><small>Tax · 8 min · 9 December 2026</small><h3>ITR Processing Time and Refund Status: Why It Is Stuck</h3><small>Read guide →</small></a></li><li><a href="#" style="--c:#ff5b22;--f:var(--ink)"><small>Personal finance · 11 min · 9 December 2026</small><h3>SBI vs HDFC vs ICICI: FD, Home Loan and Zero-Balance</h3><small>Read guide →</small></a></li><li><a href="#" style="--c:#ffffff;--f:var(--ink)"><small>Career · 11 min · 9 December 2026</small><h3>YouTube Earnings in India: 1M Views and Subscriber Salary</h3><small>Read guide →</small></a></li></ul><a class="btn" href="#">All 176 guides</a></div></section><section class="sec blue" id="ask"><div class="wrap ai"><div class="ask"><h2>Ask it in plain words</h2><button type="button" data-a="At 12% expected returns, about ₹10,000 a month. If you raise it by 10% every year, about ₹5,000 is enough to start. This is an estimate, not advice." aria-pressed="true">How much SIP do I need for ₹1 crore in 20 years?</button><button type="button" data-a="It depends on your deductions. Put your numbers in the Income Tax Calculator to compare both regimes side by side." aria-pressed="false">Which tax regime saves more for ₹15 lakh salary?</button><button type="button" data-a="CAGR is the average yearly growth rate of an investment over a period, as if it grew steadily." aria-pressed="false">What does CAGR mean?</button><a class="btn" href="#">Ask your own question</a></div><div class="chat"><p class="msg me" id="mq">How much SIP do I need for ₹1 crore in 20 years?</p><p class="msg bot" id="ma" aria-live="polite">At 12% expected returns, about ₹10,000 a month. If you raise it by 10% every year, about ₹5,000 is enough to start. This is an estimate, not advice.</p></div></div></section><section class="sec dark" id="journey"><div class="wrap"><h2>Where are you now?</h2><div class="road"><i id="progress" aria-hidden="true"></i><span id="rider" aria-hidden="true">₹</span><div class="stop"><h3>Starting</h3><p>Just beginning</p><a href="#">Build an Emergency Fund</a><a href="#">Start Your First SIP</a><a href="#">Understand Your Salary</a></div><div class="stop"><h3>Growing</h3><p>Building wealth</p><a href="#">Diversify Beyond FDs</a><a href="#">Plan Your Retirement</a><a href="#">Step-Up Your SIP</a></div><div class="stop"><h3>Retiring</h3><p>Securing later years</p><a href="#">NPS Calculator</a><a href="#">EPF Maturity</a><a href="#">SWP Plan</a></div><div class="stop"><h3>Advanced</h3><p>Deeper planning</p><a href="#">CAGR and XIRR Explained</a><a href="#">Goal SIP Planning</a><a href="#">Compound Interest</a></div></div></div></section><section class="sec" id="words"><div class="wrap"><h2>Money words. Tap to flip.</h2><nav class="az" aria-label="Glossary A to Z"><a href="#">A</a><a href="#">B</a><a href="#">C</a><a href="#">D</a><a href="#">E</a><a href="#">F</a><a href="#">G</a><a href="#">H</a><a href="#">I</a><a href="#">J</a><a href="#">K</a><a href="#">L</a><a href="#">M</a><a href="#">N</a><a href="#">O</a><a href="#">P</a><a href="#">Q</a><a href="#">R</a><a href="#">S</a><a href="#">T</a><a href="#">U</a><a href="#">V</a><a href="#">W</a><a href="#">X</a><a href="#">Y</a><a href="#">Z</a></nav><div class="flips"><button type="button" class="flip" aria-pressed="false"><span><em class="f">SIP</em><em class="b">Investing a fixed amount at regular intervals, usually monthly.</em></span></button><button type="button" class="flip" aria-pressed="false"><span><em class="f">Mutual Fund</em><em class="b">Money from many investors, managed by a professional.</em></span></button><button type="button" class="flip" aria-pressed="false"><span><em class="f">PPF</em><em class="b">Government-backed savings, 15-year lock-in, tax-free interest.</em></span></button><button type="button" class="flip" aria-pressed="false"><span><em class="f">NPS</em><em class="b">A retirement scheme that builds a pension.</em></span></button><button type="button" class="flip" aria-pressed="false"><span><em class="f">EPF</em><em class="b">You and your employer each put in 12% of basic salary monthly.</em></span></button><button type="button" class="flip" aria-pressed="false"><span><em class="f">ELSS</em><em class="b">Tax-saving equity fund with a three-year lock-in.</em></span></button><button type="button" class="flip" aria-pressed="false"><span><em class="f">NAV</em><em class="b">The per-unit price of a mutual fund.</em></span></button><button type="button" class="flip" aria-pressed="false"><span><em class="f">ETF</em><em class="b">A basket of securities that trades like a share.</em></span></button></div></div></section><section class="sec sun" id="trust"><div class="wrap two"><div><h2>Who checks this?</h2><p><b>MD Sahil</b>, CA (Final) candidate, founder and lead analyst of CoinMind, New Delhi.</p><div class="stamps"><div class="stamp">Checked against primary sources</div><div class="stamp">Plain English, no jargon</div><div class="stamp">Reviewed every quarter</div><div class="stamp">RBI, SEBI and IT Department cited</div></div><p>No investment advice. No data collection.</p><a class="btn" href="#">Editorial policy</a></div><div><h2>Good questions</h2><details class="faq"><summary>Are CoinMind calculators really free?</summary><p>Yes. No subscription, no sign-up, no hidden charges.</p></details><details class="faq"><summary>Are the formulas accurate and up to date?</summary><p>They follow RBI, SEBI and Income Tax Department guidelines and are updated within 48 hours of every Union Budget and regulatory change.</p></details><details class="faq"><summary>Do you store my financial data?</summary><p>No. Calculations run in your browser. Your numbers never leave your device.</p></details><details class="faq"><summary>Who is CoinMind for?</summary><p>Anyone in India, the US or the UK who wants to make smarter money decisions.</p></details><details class="faq"><summary>Do you offer financial advice?</summary><p>No. CoinMind gives educational tools and information only.</p></details><details class="faq"><summary>How often are calculators updated?</summary><p>Within 48 hours of any regulatory change, Union Budget or RBI policy announcement that affects a calculation.</p></details><details class="faq"><summary>Does CoinMind work on mobile?</summary><p>Yes, on phone, tablet and desktop.</p></details><details class="faq"><summary>Can I trust the numbers?</summary><p>Formulas are tested against official sources such as AMFI data, standard amortisation and the Income Tax Act.</p></details></div></div></section><section class="end" id="end"><div class="wrap"><h2>Run your own numbers</h2><p><b>Free. Private. No sign-up.</b></p><p><button type="button" id="rain">Make it rain, then calculate</button></p><p><a href="#all" style="display:inline-block;padding:12px"><b>Or browse the calculators</b></a></p></div></section></main><footer><div class="wrap"><div class="cols"><div><h2>coinmind</h2><p>Smarter money decisions, made simple.</p><a href="mailto:contact@coinmind.in">contact@coinmind.in</a><p>Made in India</p></div><div><h2>Explore</h2><a href="#">Calculators</a><a href="#">Guides and Articles</a><a href="#">Research and Rates</a><a href="#">Comparisons</a><a href="#">IPOs</a><a href="#">Finance Today</a><a href="#">Glossary</a></div><div><h2>Company</h2><a href="#">About</a><a href="#">About the Author</a><a href="#">Methodology</a><a href="#">Editorial Policy</a><a href="#">Corrections</a><a href="#">Contact</a></div><div><h2>Newsletter</h2><p>New calculators and updates.</p><form onsubmit="return false"><label class="sr" for="mail">Email address</label><input id="mail" type="email" placeholder="Email address"><button type="button">Subscribe</button></form></div></div><nav class="fine" aria-label="Legal"><a href="#">Privacy Policy</a><a href="#">Terms of Service</a><a href="#">Disclaimer</a><a href="#">Affiliate Disclosure</a><a href="#">Official Sources</a><a href="#">Sitemap</a></nav><p>CoinMind provides educational tools and information, not financial advice.</p></div><div class="giant" aria-hidden="true">coinmind</div></footer>
+<script type="module">
+import {reduce,inr,words,sip,roller} from './common.js';
+const $=id=>document.getElementById(id),MIN=500,MAX=100000,LEN=386;
+let P=10000,Y=20;const total=roller($('total'));
+function update(){
+ const d=sip(P,Y,12).at(-1),k=(P-MIN)/(MAX-MIN),t=Math.sqrt(k);
+ $('head').textContent=$('amtv').textContent=inr(P);$('when').textContent='In '+Y+' years it could be';
+ total(d.value);$('put').textContent=words(d.put);$('gain').textContent=words(d.value-d.put);$('sp').style.width=(d.put/d.value*100)+'%';
+ $('arc').setAttribute('stroke-dasharray',`${t*LEN} 999`);const a=(135+t*270)*Math.PI/180;$('knob').setAttribute('cx',100+82*Math.cos(a));$('knob').setAttribute('cy',100+82*Math.sin(a));
+ $('dial').setAttribute('aria-valuenow',P);$('dial').setAttribute('aria-valuetext',inr(P));
+ document.querySelectorAll('[data-y]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.y===Y));
+}
+const set=v=>{const s=v<20000?500:v<50000?1000:2500;P=Math.min(MAX,Math.max(MIN,Math.round(v/s)*s));update()};
+const dial=$('dial');
+function point(e){const r=dial.getBoundingClientRect();let a=Math.atan2(e.clientY-r.top-r.height/2,e.clientX-r.left-r.width/2)*180/Math.PI;a=(a-135+720)%360;if(a>270)a=a>315?0:270;const t=a/270;set(MIN+t*t*(MAX-MIN))}
+dial.addEventListener('pointerdown',e=>{dial.setPointerCapture(e.pointerId);point(e)});
+dial.addEventListener('pointermove',e=>{if(dial.hasPointerCapture(e.pointerId))point(e)});
+dial.addEventListener('keydown',e=>{const m={ArrowRight:500,ArrowUp:500,ArrowLeft:-500,ArrowDown:-500,PageUp:5000,PageDown:-5000}[e.key];if(m){e.preventDefault();P=Math.min(MAX,Math.max(MIN,P+m));update()}});
+document.querySelectorAll('[data-y]').forEach(b=>b.onclick=()=>{Y=+b.dataset.y;update()});
+update();
+if(!reduce){
+ $('hero').addEventListener('pointermove',e=>{const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;document.querySelectorAll('.coin').forEach(c=>c.style.translate=`${x*c.dataset.d*2}px ${y*c.dataset.d*2}px`)});
+ try{const {animate,stagger,inView}=await import('https://cdn.jsdelivr.net/npm/motion@11.18.2/+esm');
+  animate('h1 i',{y:['105%','0%']},{delay:stagger(.12),duration:.75,ease:[.2,.9,.2,1]});
+  animate('.coin',{scale:[0,1],rotate:[-60,0]},{delay:stagger(.15,{startDelay:.4}),type:'spring',bounce:.55});
+  animate('.band>div',{x:['0%','-100%']},{duration:24,repeat:Infinity,ease:'linear'});
+  inView('.cards a',e=>{animate((e.target||e).querySelector('.sym'),{scale:[.4,1],rotate:[-18,0]},{type:'spring',bounce:.5,duration:.9})},{amount:.4});
+ }catch(e){console.warn('motion off',e)}
+}
+// ---- homepage sections
+const press=(list,b)=>list.forEach(x=>x.setAttribute('aria-pressed',x===b));
+let anim=null;
+const tabs=document.querySelectorAll('.tabs button');
+tabs.forEach(b=>b.onclick=()=>{press(tabs,b);$('left').textContent=b.dataset.l;$('right').textContent=b.dataset.r;$('why').textContent=b.dataset.w;
+ if(anim){anim('#left',{x:[-80,0],rotate:[-5,0]},{type:'spring',bounce:.5});anim('#right',{x:[80,0],rotate:[5,0]},{type:'spring',bounce:.5});anim('.or',{scale:[0,1],rotate:[-180,0]},{type:'spring'})}});
+let typing;const asks=document.querySelectorAll('.ask button');
+asks.forEach(b=>b.onclick=()=>{press(asks,b);clearInterval(typing);$('mq').textContent=b.textContent;const t=b.dataset.a,o=$('ma');
+ if(reduce){o.textContent=t;return}let i=0;o.setAttribute('aria-busy','true');typing=setInterval(()=>{o.textContent=t.slice(0,i+=3);if(i>=t.length){clearInterval(typing);o.removeAttribute('aria-busy')}},24)});
+document.querySelectorAll('[data-rail]').forEach(b=>b.onclick=()=>$('rail').scrollBy({left:b.dataset.rail*380,behavior:reduce?'auto':'smooth'}));
+document.querySelectorAll('.flip').forEach(b=>b.onclick=()=>b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true'));
+$('rain').onclick=()=>{if(reduce||!anim)return;const box=$('end');for(let i=0;i<36;i++){const c=document.createElement('span');c.className='drop';c.textContent='\u20b9';c.style.left=Math.random()*(box.clientWidth-50)+'px';box.append(c);
+ anim(c,{y:[-60,box.clientHeight+60],rotate:[0,Math.random()*720-360]},{duration:1.2+Math.random(),delay:Math.random()*.6,ease:'easeIn'}).finished.then(()=>c.remove())}};
+if(!reduce){try{const {animate,inView,scroll,stagger}=await import('https://cdn.jsdelivr.net/npm/motion@11.18.2/+esm');anim=animate;
+ document.querySelectorAll('h2').forEach(h=>inView(h,()=>{animate(h,{y:[50,0],rotate:[2,0],opacity:[0,1]},{duration:.6,ease:[.2,.9,.2,1]})},{amount:.3}));
+ [['.rows','li',{x:[-60,0],opacity:[0,1]}],['.pillars','li',{y:[90,0],opacity:[0,1]}],['.rail','li',{x:[120,0],opacity:[0,1]}],['.flips','.flip',{scale:[.6,1],opacity:[0,1]}],['.stamps','.stamp',{scale:[1.8,1],opacity:[0,1]}],['.road','.stop',{y:[60,0],opacity:[0,1]}]]
+ .forEach(([box,item,k])=>{const el=document.querySelector(box);inView(el,()=>{animate(el.querySelectorAll(item),k,{delay:stagger(.07),duration:.55,ease:[.2,.9,.2,1]})},{amount:.2})});
+ const road=document.querySelector('.road');
+ scroll(p=>{$('progress').style.transform=`scaleX(${p})`;$('rider').style.left=`calc((100% - 54px) * ${p})`;$('rider').style.rotate=p*720+'deg'},{target:road,offset:['start 90%','center 45%']});
+ animate('.giant',{x:['-4%','4%']},{duration:6,repeat:Infinity,repeatType:'mirror',ease:'easeInOut'});
+}catch(e){console.warn('motion off',e)}}
+</script></body></html>
