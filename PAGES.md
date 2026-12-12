@@ -1,6 +1,6 @@
 # Pages on the live site (480, from its sitemap)
 
-Tick a page when it is built. Three are done.
+Tick a page when it is built. 16 sample pages are built, one for each type.
 
 ## main pages (32)
 
@@ -9,7 +9,7 @@ Tick a page when it is built. Three are done.
 - [ ] [/affiliate-disclosure](https://coinmind.in/affiliate-disclosure)
 - [ ] [/budgeting](https://coinmind.in/budgeting)
 - [ ] [/comparisons](https://coinmind.in/comparisons)
-- [ ] [/contact](https://coinmind.in/contact)
+- [x] [/contact](https://coinmind.in/contact) → `info-page.html`
 - [ ] [/corrections](https://coinmind.in/corrections)
 - [ ] [/credit-score](https://coinmind.in/credit-score)
 - [ ] [/disclaimer](https://coinmind.in/disclaimer)
@@ -30,7 +30,7 @@ Tick a page when it is built. Three are done.
 - [ ] [/retirement](https://coinmind.in/retirement)
 - [ ] [/savings](https://coinmind.in/savings)
 - [ ] [/silver-rate](https://coinmind.in/silver-rate)
-- [ ] [/sip](https://coinmind.in/sip)
+- [x] [/sip](https://coinmind.in/sip) → `topic-hub.html`
 - [ ] [/sources](https://coinmind.in/sources)
 - [ ] [/tax-regime-break-even](https://coinmind.in/tax-regime-break-even)
 - [ ] [/terms](https://coinmind.in/terms)
@@ -256,7 +256,7 @@ Tick a page when it is built. Three are done.
 - [ ] [/glossary/secured-vs-unsecured-loan](https://coinmind.in/glossary/secured-vs-unsecured-loan)
 - [ ] [/glossary/senior-citizen-savings](https://coinmind.in/glossary/senior-citizen-savings)
 - [ ] [/glossary/simple-interest](https://coinmind.in/glossary/simple-interest)
-- [ ] [/glossary/sip](https://coinmind.in/glossary/sip)
+- [x] [/glossary/sip](https://coinmind.in/glossary/sip) → `glossary-term.html`
 - [ ] [/glossary/sip-full-form](https://coinmind.in/glossary/sip-full-form)
 - [ ] [/glossary/sovereign-gold-bond](https://coinmind.in/glossary/sovereign-gold-bond)
 - [ ] [/glossary/standard-deduction](https://coinmind.in/glossary/standard-deduction)
@@ -273,7 +273,7 @@ Tick a page when it is built. Three are done.
 
 ## in-hand-salary (65)
 
-- [ ] [/in-hand-salary/10-lpa](https://coinmind.in/in-hand-salary/10-lpa)
+- [x] [/in-hand-salary/10-lpa](https://coinmind.in/in-hand-salary/10-lpa) → `in-hand-salary.html`
 - [ ] [/in-hand-salary/10.5-lpa](https://coinmind.in/in-hand-salary/10.5-lpa)
 - [ ] [/in-hand-salary/100-lpa](https://coinmind.in/in-hand-salary/100-lpa)
 - [ ] [/in-hand-salary/11-lpa](https://coinmind.in/in-hand-salary/11-lpa)
@@ -341,7 +341,7 @@ Tick a page when it is built. Three are done.
 
 ## calculators (58)
 
-- [ ] [/calculators](https://coinmind.in/calculators)
+- [x] [/calculators](https://coinmind.in/calculators) → `calculator-list.html`
 - [ ] [/calculators/8th-pay-commission](https://coinmind.in/calculators/8th-pay-commission)
 - [ ] [/calculators/age-calculator](https://coinmind.in/calculators/age-calculator)
 - [ ] [/calculators/cagr](https://coinmind.in/calculators/cagr)
@@ -418,7 +418,7 @@ Tick a page when it is built. Three are done.
 - [ ] [/gold-rate/kochi](https://coinmind.in/gold-rate/kochi)
 - [ ] [/gold-rate/kolkata](https://coinmind.in/gold-rate/kolkata)
 - [ ] [/gold-rate/lucknow](https://coinmind.in/gold-rate/lucknow)
-- [ ] [/gold-rate/mumbai](https://coinmind.in/gold-rate/mumbai)
+- [x] [/gold-rate/mumbai](https://coinmind.in/gold-rate/mumbai) → `gold-rate.html`
 - [ ] [/gold-rate/nagpur](https://coinmind.in/gold-rate/nagpur)
 - [ ] [/gold-rate/noida](https://coinmind.in/gold-rate/noida)
 - [ ] [/gold-rate/patna](https://coinmind.in/gold-rate/patna)
@@ -432,7 +432,7 @@ Tick a page when it is built. Three are done.
 
 - [ ] [/ai-tools/bharatgpt](https://coinmind.in/ai-tools/bharatgpt)
 - [ ] [/ai-tools/chatgpt](https://coinmind.in/ai-tools/chatgpt)
-- [ ] [/ai-tools/claude](https://coinmind.in/ai-tools/claude)
+- [x] [/ai-tools/claude](https://coinmind.in/ai-tools/claude) → `ai-tool.html`
 - [ ] [/ai-tools/cursor](https://coinmind.in/ai-tools/cursor)
 - [ ] [/ai-tools/deepseek](https://coinmind.in/ai-tools/deepseek)
 - [ ] [/ai-tools/doubao](https://coinmind.in/ai-tools/doubao)
@@ -470,7 +470,7 @@ Tick a page when it is built. Three are done.
 - [ ] [/ipos/reliance-jio-ipo](https://coinmind.in/ipos/reliance-jio-ipo)
 - [ ] [/ipos/sme-ipo](https://coinmind.in/ipos/sme-ipo)
 - [ ] [/ipos/upcoming-ipo](https://coinmind.in/ipos/upcoming-ipo)
-- [ ] [/ipos/zepto-ipo](https://coinmind.in/ipos/zepto-ipo)
+- [x] [/ipos/zepto-ipo](https://coinmind.in/ipos/zepto-ipo) → `ipo.html`
 
 ## comparisons (13)
 
@@ -484,7 +484,7 @@ Tick a page when it is built. Three are done.
 - [ ] [/comparisons/old-vs-new-tax-regime](https://coinmind.in/comparisons/old-vs-new-tax-regime)
 - [ ] [/comparisons/ppf-vs-fd](https://coinmind.in/comparisons/ppf-vs-fd)
 - [ ] [/comparisons/ppf-vs-nps](https://coinmind.in/comparisons/ppf-vs-nps)
-- [ ] [/comparisons/sip-vs-fd](https://coinmind.in/comparisons/sip-vs-fd)
+- [x] [/comparisons/sip-vs-fd](https://coinmind.in/comparisons/sip-vs-fd) → `comparison.html`
 - [ ] [/comparisons/sip-vs-lumpsum](https://coinmind.in/comparisons/sip-vs-lumpsum)
 - [ ] [/comparisons/term-vs-ulip-vs-endowment](https://coinmind.in/comparisons/term-vs-ulip-vs-endowment)
 
@@ -501,22 +501,22 @@ Tick a page when it is built. Three are done.
 - [ ] [/news/rbi-repo-rate-pause-emi-fd-impact](https://coinmind.in/news/rbi-repo-rate-pause-emi-fd-impact)
 - [ ] [/news/sebi-mutual-fund-rule-changes-explained](https://coinmind.in/news/sebi-mutual-fund-rule-changes-explained)
 - [ ] [/news/should-gold-be-part-of-your-portfolio](https://coinmind.in/news/should-gold-be-part-of-your-portfolio)
-- [ ] [/news/upi-new-rules-2026-what-changes](https://coinmind.in/news/upi-new-rules-2026-what-changes)
+- [x] [/news/upi-new-rules-2026-what-changes](https://coinmind.in/news/upi-new-rules-2026-what-changes) → `news-article.html`
 
 ## research (4)
 
 - [ ] [/research/epf-rate-history](https://coinmind.in/research/epf-rate-history)
 - [ ] [/research/income-tax-slabs-history](https://coinmind.in/research/income-tax-slabs-history)
-- [ ] [/research/ppf-rate-history](https://coinmind.in/research/ppf-rate-history)
+- [x] [/research/ppf-rate-history](https://coinmind.in/research/ppf-rate-history) → `research-data.html`
 - [ ] [/research/rbi-repo-rate-history](https://coinmind.in/research/rbi-repo-rate-history)
 
 ## tools (4)
 
 - [ ] [/tools/are-you-rich](https://coinmind.in/tools/are-you-rich)
-- [ ] [/tools/budget-planner](https://coinmind.in/tools/budget-planner)
+- [x] [/tools/budget-planner](https://coinmind.in/tools/budget-planner) → `tool.html`
 - [ ] [/tools/invoice-generator](https://coinmind.in/tools/invoice-generator)
 - [ ] [/tools/scientific-calculator](https://coinmind.in/tools/scientific-calculator)
 
 ## authors (1)
 
-- [ ] [/authors/sahil](https://coinmind.in/authors/sahil)
+- [x] [/authors/sahil](https://coinmind.in/authors/sahil) → `author.html`

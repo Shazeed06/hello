@@ -11,10 +11,31 @@ This folder is a redesign **mockup** of https://coinmind.in/. The goal is to com
 `python -m http.server 8000`, then open http://localhost:8000/
 
 ## How to build a page
-- Blog or guide: copy `blog-template.html` and replace every `{{...}}`.
-- Calculator: copy `sip-calculator.html`; change the inputs, the formula and the content.
-- Other pages: use `theme.css` and the header and footer from any finished page.
-- Keep one layout per page type. Do not redesign what is already approved.
+1. Find the page type in the table below and copy that file.
+2. Keep the layout and the `<link>` lines (`theme.css`, `blog.css`, `pages.css`). Replace the title, description, canonical, JSON-LD, text, numbers and widget data with the new live page's own.
+3. Blog guides can also start from `blog-template.html`.
+4. The mockups are samples: they show some of each live page's controls and cards, not all. Carry over everything the live page has.
+
+## Which mockup to copy
+
+| Page type | Copy this file | Built from live page |
+|---|---|---|
+| Homepage | `index.html` | `/` |
+| Calculator | `sip-calculator.html` | `/calculators/sip` |
+| Blog guide | `blog.html` | `/blog/sip-to-become-crorepati` |
+| Glossary term | `glossary-term.html` | `/glossary/sip` |
+| In-hand salary | `in-hand-salary.html` | `/in-hand-salary/10-lpa` |
+| Gold rate by city | `gold-rate.html` | `/gold-rate/mumbai` |
+| AI tool review | `ai-tool.html` | `/ai-tools/claude` |
+| IPO | `ipo.html` | `/ipos/zepto-ipo` |
+| Comparison | `comparison.html` | `/comparisons/sip-vs-fd` |
+| News story | `news-article.html` | `/news/upi-new-rules-2026-what-changes` |
+| Data history (research) | `research-data.html` | `/research/ppf-rate-history` |
+| Tool | `tool.html` | `/tools/budget-planner` |
+| Author | `author.html` | `/authors/sahil` |
+| List of pages (calculators, blog, glossary, news, tools) | `calculator-list.html` | `/calculators` |
+| Topic hub (SIP, loans, tax, gold ...) | `topic-hub.html` | `/sip` |
+| Contact and text pages (about, privacy, terms ...) | `info-page.html` | `/contact` |
 
 ## Do not lose Google traffic
 - Keep each page's live URL, title, meta description, canonical, H1, text, FAQ and JSON-LD.

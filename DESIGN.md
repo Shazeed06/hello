@@ -43,6 +43,14 @@ Homepage-only and calculator-only styles are inside the `<style>` block of `inde
 
 **Warning:** `index.html` uses `.side` for its large comparison boxes. Do not reuse that name (the blog sidebar uses `.gside`).
 
+## Page-type blocks (`pages.css`)
+
+| Class | What it is |
+|---|---|
+| `.stackp`, `.panel` + `.t-sun` / `.t-mint` / `.t-ink` | Page sections in a column |
+| `.wbox` | Blue box for the interactive part |
+| `.duo`, `.tiles`, `.tile`, `.cardgrid`, `.picks`, `.pill` | Two columns, fact tiles, link cards, toggle buttons |
+
 ## Motion
 
 - Library: Motion (motion.dev) 11.18.2 from jsDelivr, as used in `index.html`.
