@@ -5,16 +5,16 @@ import { ToolPageLayout } from "@/components/ToolPageLayout";
 
 export const metadata: Metadata = {
   robots: { index: false, follow: true },
-  title: { absolute: "Image to PDF - Convert JPG & PNG to PDF Free" },
+  title: { absolute: "Image to PDF: Convert JPG & PNG to PDF Free" },
   description:
-    "Free image to PDF converter. Combine JPG and PNG images into one PDF right in your browser - no upload, no sign-up, your files stay private.",
+    "Free image to PDF converter. Combine JPG and PNG images into one PDF right in your browser, no upload, no sign-up, your files stay private.",
   alternates: { canonical: "/tools/image-to-pdf" },
   openGraph: {
     type: "website",
     url: "https://coinmind.in/tools/image-to-pdf",
     siteName: site.name,
     locale: "en_IN",
-    title: "Image to PDF - Convert JPG & PNG to PDF Free",
+    title: "Image to PDF: Convert JPG & PNG to PDF Free",
     description:
       "Combine JPG and PNG images into a single PDF, entirely in your browser. No upload, no sign-up.",
     images: [

@@ -2,9 +2,10 @@ import { calcMeta } from "@/lib/seo";
 import { calculators } from "@/lib/data";
 import CompoundInterestCalculator from "@/components/calc/CompoundInterestCalculator";
 import CalcPage from "@/components/calc/CalcPage";
+import { Formula, Eq, Pow } from "@/components/calc/Formula";
 
 const CALC = calculators.find((c) => c.slug === "compound-interest")!;
-export const metadata = calcMeta("compound-interest", CALC.title + " - Daily, Monthly & Yearly", CALC.blurb);
+export const metadata = calcMeta("compound-interest", CALC.title + ": Daily, Monthly & Yearly", CALC.blurb);
 
 export default function Page() {
   return (
@@ -19,7 +20,9 @@ export default function Page() {
         body: (
           <>
             <p>The formula is:</p>
-            <p className="rounded-xl bg-paper-2 px-4 py-3 font-mono text-sm text-ink">A = P × (1 + r/n)^(n × t)</p>
+            <Formula>
+              <Eq name="A">P × (1 + r/n)<Pow>n × t</Pow></Eq>
+            </Formula>
             <p>
               Where <strong>P</strong> is the principal, <strong>r</strong> the annual rate, <strong>n</strong> the number of times interest compounds per year, and <strong>t</strong> the number of years. More frequent compounding and more time both increase your final amount.
             </p>

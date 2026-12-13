@@ -46,7 +46,7 @@ export const morePosts: Post[] = [
     slug: "best-ai-tools-for-students",
     title: "Best AI Tools for Students in 2026",
     excerpt:
-      "An honest roundup of the AI tools genuinely worth using as a student in 2026 - for research, writing, math, notes, coding and citations.",
+      "An honest roundup of the AI tools genuinely worth using as a student in 2026, for research, writing, math, notes, coding and citations.",
     category: "AI",
     readMinutes: 8,
     date: "Jul 16, 2026",
@@ -59,7 +59,7 @@ export const morePosts: Post[] = [
     slug: "best-ai-tools-for-business",
     title: "Best AI Tools for Small Business in 2026",
     excerpt:
-      "An honest, practical roundup of the best AI tools for small businesses, freelancers and marketers in 2026 - what's free, what's worth paying for.",
+      "An honest, practical roundup of the best AI tools for small businesses, freelancers and marketers in 2026, what's free, what's worth paying for.",
     category: "AI",
     readMinutes: 8,
     date: "Jul 16, 2026",
@@ -72,7 +72,7 @@ export const morePosts: Post[] = [
     slug: "home-loan-vs-rent",
     title: "Home Loan vs Rent: The Real Math",
     excerpt:
-      "An honest, numbers-first look at buying with a home loan versus renting and investing the difference - and when renting is the smarter money move.",
+      "An honest, numbers-first look at buying with a home loan versus renting and investing the difference, and when renting is the smarter money move.",
     category: "Loans",
     readMinutes: 8,
     date: "Jul 16, 2026",

@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   alternates: { canonical: `${site.url}/ipos/jio-ipo-allotment-status` },
   openGraph: {
     locale: "en_IN",
-    title: "Jio IPO Allotment Status — How to Check on Official Portals",
+    title: "Jio IPO Allotment Status: How to Check on Official Portals",
     description:
       "Step-by-step guide to checking Reliance Jio IPO allotment status on official registrar, BSE, and NSE portals once allotment is finalised.",
     url: `${site.url}/ipos/jio-ipo-allotment-status`,
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Jio IPO Allotment Status — How to Check on Official Portals",
+    title: "Jio IPO Allotment Status: How to Check on Official Portals",
     description:
       "Step-by-step guide to checking Reliance Jio IPO allotment status on official registrar, BSE, and NSE portals once allotment is finalised.",
     images: ["/opengraph-image"],
@@ -67,7 +67,7 @@ const FAQS = [
   },
   {
     q: "What happens if an IPO application is not allotted?",
-    a: "Under SEBI's T+3 IPO settlement cycle, blocked ASBA funds or UPI mandates are released automatically after basis of allotment finalisation — your bank never debits funds for unallotted lots.",
+    a: "Under SEBI's T+3 IPO settlement cycle, blocked ASBA funds or UPI mandates are released automatically after basis of allotment finalisation, your bank never debits funds for unallotted lots.",
   },
   {
     q: "How is retail IPO allotment decided when an issue is oversubscribed?",
@@ -79,7 +79,7 @@ export default function JioIpoAllotmentStatusPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
-    headline: "Jio IPO Allotment Status — How to Check on Official Portals",
+    headline: "Jio IPO Allotment Status: How to Check on Official Portals",
     description:
       "Step-by-step instructions to verify IPO allotment status via BSE, NSE, and official SEBI registrars once an IPO issue closes.",
     url: `${site.url}/ipos/jio-ipo-allotment-status`,
@@ -186,7 +186,7 @@ export default function JioIpoAllotmentStatusPage() {
           </div>
 
           <section className="space-y-4">
-            <h2 className="font-display text-xl sm:text-2xl text-ink">Jio IPO Allotment — FAQs</h2>
+            <h2 className="font-display text-xl sm:text-2xl text-ink">Jio IPO Allotment: FAQs</h2>
             <FaqAccordion items={FAQS} />
           </section>
 

@@ -2,9 +2,10 @@ import { calcMeta } from "@/lib/seo";
 import { calculators } from "@/lib/data";
 import CapitalGainsCalculator from "@/components/calc/CapitalGainsCalculator";
 import CalcPage from "@/components/calc/CalcPage";
+import { Formula, Eq } from "@/components/calc/Formula";
 
 const CALC = calculators.find((c) => c.slug === "capital-gains")!;
-export const metadata = calcMeta("capital-gains", CALC.title + " - LTCG & STCG", CALC.blurb);
+export const metadata = calcMeta("capital-gains", CALC.title + ": LTCG & STCG", CALC.blurb);
 
 export default function Page() {
   return (
@@ -19,9 +20,9 @@ export default function Page() {
         body: (
           <>
             <p>Your capital gain is the sale price minus the purchase cost:</p>
-            <p className="rounded-xl bg-paper-2 px-4 py-3 font-mono text-sm text-ink">
-              Capital gain = Sale price &minus; Purchase price
-            </p>
+            <Formula>
+              <Eq name="Capital gain">Sale price − Purchase price</Eq>
+            </Formula>
             <p>
               The holding period then decides the category. For listed equity and
               equity mutual funds, holding for more than 12 months makes the gain{" "}

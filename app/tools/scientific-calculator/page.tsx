@@ -4,7 +4,7 @@ import { ToolPageLayout } from "@/components/ToolPageLayout";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "Scientific Calculator - Free Online" },
+  title: { absolute: "Scientific Calculator: Free Online" },
   description:
     "Free online scientific calculator with sin, cos, tan, log, ln, powers, roots, factorial, π and e. Keyboard support, runs 100% in your browser.",
   alternates: { canonical: "/tools/scientific-calculator" },
@@ -12,9 +12,9 @@ export const metadata: Metadata = {
     type: "website",
     siteName: site.name,
     url: "https://coinmind.in/tools/scientific-calculator",
-    title: "Scientific Calculator - Free Online",
+    title: "Scientific Calculator: Free Online",
     description:
-      "Online scientific calculator with trig, logs, powers, roots and factorial. Keyboard support and Deg/Rad toggle - runs entirely in your browser.",
+      "Online scientific calculator with trig, logs, powers, roots and factorial. Keyboard support and Deg/Rad toggle, runs entirely in your browser.",
     locale: "en_IN",
     images: [
       {

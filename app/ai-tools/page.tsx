@@ -7,23 +7,20 @@ import { AI_TOOLS } from "@/lib/seo";
 
 export const metadata: Metadata = AI_TOOLS;
 
-const regions: { key: Region; label: string; flag: string; note: string }[] = [
+const regions: { key: Region; label: string; note: string }[] = [
   {
     key: "USA",
     label: "United States",
-    flag: "🇺🇸",
     note: "The biggest, most capable general-purpose tools, and most of the household names.",
   },
   {
     key: "China",
     label: "China",
-    flag: "🇨🇳",
     note: "Fast-rising models that are often open-source and dramatically cheaper to run.",
   },
   {
     key: "India",
     label: "India",
-    flag: "🇮🇳",
     note: "Home-grown AI built around Indian languages, context and sovereign deployment.",
   },
 ];
@@ -60,7 +57,7 @@ export default function Page() {
             href={`#${r.key.toLowerCase()}`}
             className="inline-flex items-center gap-2 rounded-full border border-line-strong bg-card px-4 py-2 text-sm font-medium text-ink hover:border-forest hover:text-forest transition-colors"
           >
-            <span>{r.flag}</span> {r.label}
+            {r.label}
             <span className="text-ink-faint">
               ({aiTools.filter((t) => t.region === r.key).length})
             </span>
@@ -74,7 +71,7 @@ export default function Page() {
           <section key={r.key} id={r.key.toLowerCase()} className="mb-16 scroll-mt-24">
             <div className="border-b border-line pb-4">
               <h2 className="font-display text-3xl text-ink flex items-center gap-3">
-                <span aria-hidden>{r.flag}</span> {r.label}
+                {r.label}
               </h2>
               <p className="mt-2 text-ink-soft max-w-3xl">{r.note}</p>
             </div>
@@ -95,7 +92,7 @@ export default function Page() {
                       </p>
                     </div>
                     <span className="inline-flex items-center gap-1 rounded-full bg-paper-2 px-3 py-1.5 text-sm font-semibold text-ink shrink-0">
-                      <IconStar className="h-4 w-4 text-brass" />
+                      <IconStar className="h-4 w-4 text-ink" />
                       {t.rating.toFixed(1)}
                     </span>
                   </div>
@@ -107,7 +104,7 @@ export default function Page() {
                   <ul className="mt-4 space-y-2">
                     {t.benefits.map((b) => (
                       <li key={b} className="flex items-start gap-2.5 text-sm text-ink-soft">
-                        <IconCheck className="mt-0.5 h-4 w-4 shrink-0 text-forest" />
+                        <IconCheck className="mt-0.5 h-4 w-4 shrink-0 text-ink" />
                         {b}
                       </li>
                     ))}

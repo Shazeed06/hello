@@ -232,7 +232,7 @@ export default async function SilverRatePage() {
         {/* FAQ Section */}
         <section className="space-y-4 border-t border-border pt-8">
           <h2 className="text-xl sm:text-2xl font-bold text-text flex items-center gap-2">
-            <HelpCircle className="h-5 w-5 text-brand" />
+            <HelpCircle className="h-5 w-5 text-ink" />
             Frequently Asked Questions (FAQs)
           </h2>
           <FaqAccordion items={faqs} />

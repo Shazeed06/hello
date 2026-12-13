@@ -17,7 +17,7 @@ export default function Page() {
     <CalcPage
       slug="take-home-salary"
       title="Take-Home Salary Calculator"
-      subtitle="A free CTC to in-hand salary calculator for India - turn your annual CTC into a real monthly take-home figure in seconds."
+      subtitle="A free CTC to in-hand salary calculator for India, turn your annual CTC into a real monthly take-home figure in seconds."
       quickAnswer={{
         title: "FY 2026-27 Take-Home Formula (New Regime + ₹75,000 Standard Deduction)",
         text: "Under India's New Tax Regime for FY 2026-27, salaries up to ₹12.75L pay ₹0 income tax after the ₹75,000 standard deduction and Section 87A rebate. Enter any CTC below to see monthly bank credit after 12% employee EPF and professional tax.",

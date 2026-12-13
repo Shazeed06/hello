@@ -1,4 +1,5 @@
-﻿import type { Metadata } from "next";
+import { CheckCircle2, XCircle } from "lucide-react";
+import type { Metadata } from "next";
 import Link from "next/link";
 import { site } from "@/lib/site";
 import FaqAccordion from "@/components/FaqAccordion";
@@ -45,8 +46,8 @@ const BSE_STEPS = [
 ];
 
 const REGISTRAR_STEPS = [
-  "Identify the IPO's registrar - it is named in the RHP and on the BSE issue page (common ones are MUFG Intime/Link Intime and KFintech).",
-  "Open that registrar's official IPO allotment page directly (type the known URL or reach it from the BSE issue page - avoid search-ad links).",
+  "Identify the IPO's registrar: it is named in the RHP and on the BSE issue page (common ones are MUFG Intime/Link Intime and KFintech).",
+  "Open that registrar's official IPO allotment page directly (type the known URL or reach it from the BSE issue page, avoid search-ad links).",
   "Select the specific IPO from the company dropdown.",
   "Choose to search by PAN, Application Number, or Demat/Client ID.",
   "Enter your details, complete the captcha and submit to view your allotment status.",
@@ -74,15 +75,15 @@ const FAQS = [
   },
   {
     q: "What are the IPO registrars in India?",
-    a: "A registrar (RTA) processes IPO applications and finalises the allotment. The most common ones are MUFG Intime India (formerly Link Intime) and KFin Technologies (KFintech), along with others such as Bigshare and Cameo. Each IPO names its registrar in the RHP and on the BSE issue page - always use that official registrar's site to check your status.",
+    a: "A registrar (RTA) processes IPO applications and finalises the allotment. The most common ones are MUFG Intime India (formerly Link Intime) and KFin Technologies (KFintech), along with others such as Bigshare and Cameo. Each IPO names its registrar in the RHP and on the BSE issue page, always use that official registrar's site to check your status.",
   },
   {
     q: "Why didn't I get an IPO allotment?",
-    a: "When an IPO is oversubscribed in the retail category, allotment is decided by a computerised lottery, so not every valid applicant receives shares. The more a category is oversubscribed, the lower the chance of getting even one lot. A technical rejection - such as multiple applications on the same PAN, a wrong demat ID, or an insufficient bank balance to block - can also mean no allotment.",
+    a: "When an IPO is oversubscribed in the retail category, allotment is decided by a computerised lottery, so not every valid applicant receives shares. The more a category is oversubscribed, the lower the chance of getting even one lot. A technical rejection, such as multiple applications on the same PAN, a wrong demat ID, or an insufficient bank balance to block, can also mean no allotment.",
   },
   {
     q: "When is IPO money refunded if I'm not allotted?",
-    a: "Because IPO applications use ASBA (Application Supported by Blocked Amount) or UPI, your money is only blocked, never actually debited, unless you are allotted shares. If you get no allotment, the block is released automatically - typically within a day or two of the basis of allotment being finalised. For UPI applications, the mandate is simply revoked.",
+    a: "Because IPO applications use ASBA (Application Supported by Blocked Amount) or UPI, your money is only blocked, never actually debited, unless you are allotted shares. If you get no allotment, the block is released automatically, typically within a day or two of the basis of allotment being finalised. For UPI applications, the mandate is simply revoked.",
   },
   {
     q: "How is allotment decided in oversubscription?",
@@ -90,7 +91,7 @@ const FAQS = [
   },
   {
     q: "Can I check IPO allotment status by PAN?",
-    a: "Yes. Both the BSE allotment page and the registrar websites let you search by PAN, which is the easiest option if you do not have your application number handy. Enter your PAN, select the correct IPO from the dropdown, complete the captcha and submit. Only enter your PAN on the official BSE or registrar site - never on a third-party page that asks for it.",
+    a: "Yes. Both the BSE allotment page and the registrar websites let you search by PAN, which is the easiest option if you do not have your application number handy. Enter your PAN, select the correct IPO from the dropdown, complete the captcha and submit. Only enter your PAN on the official BSE or registrar site, never on a third-party page that asks for it.",
   },
 ];
 
@@ -105,7 +106,7 @@ export default function IpoAllotmentStatusPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
-    headline: "IPO Allotment Status - How to Check Online in India",
+    headline: "IPO Allotment Status: How to Check Online in India",
     description:
       "Step-by-step guide to check IPO allotment status via BSE, the registrars and your broker app, plus the T+ timeline and ASBA unblock process.",
     url: `${site.url}/ipos/ipo-allotment-status`,
@@ -169,7 +170,7 @@ export default function IpoAllotmentStatusPage() {
             IPO Allotment Status: How to Check
           </h1>
           <p className="mt-3 text-text-muted max-w-[680px] leading-relaxed">
-            After you apply for any IPO in India, you can check whether shares were allotted to you online - for free - on the <strong className="text-text">BSE website</strong>, the IPO&apos;s <strong className="text-text">registrar</strong>, or your <strong className="text-text">broker app</strong>. This is the generic, step-by-step guide that works for every IPO.
+            After you apply for any IPO in India, you can check whether shares were allotted to you online, for free, on the <strong className="text-text">BSE website</strong>, the IPO&apos;s <strong className="text-text">registrar</strong>, or your <strong className="text-text">broker app</strong>. This is the generic, step-by-step guide that works for every IPO.
           </p>
           <p className="mt-2 text-xs text-text-muted">Last updated: {todayFormatted}</p>
         </div>
@@ -195,7 +196,7 @@ export default function IpoAllotmentStatusPage() {
           {/* Method 1: BSE */}
           <div className="rounded-2xl border border-border bg-white p-5">
             <h2 className="font-bold text-text mb-3">Method 1: Check on the BSE Website</h2>
-            <p className="text-sm text-text-muted mb-3">BSE lets you check allotment for any IPO (mainboard or SME) regardless of which registrar handled it - the simplest universal option.</p>
+            <p className="text-sm text-text-muted mb-3">BSE lets you check allotment for any IPO (mainboard or SME) regardless of which registrar handled it, the simplest universal option.</p>
             <ol className="space-y-2">
               {BSE_STEPS.map((step, i) => (
                 <li key={i} className="flex gap-3 text-sm text-text-muted">
@@ -218,7 +219,7 @@ export default function IpoAllotmentStatusPage() {
               ))}
             </ol>
             <p className="text-xs text-text-muted mt-3">
-              <strong>Caution:</strong> Always reach the registrar through its official site or the BSE issue page. Fake &quot;allotment&quot; pages that ask for your PAN, demat, OTP or bank details are a common scam around popular IPOs - a genuine allotment check never needs your banking password or OTP.
+              <strong>Caution:</strong> Always reach the registrar through its official site or the BSE issue page. Fake &quot;allotment&quot; pages that ask for your PAN, demat, OTP or bank details are a common scam around popular IPOs, a genuine allotment check never needs your banking password or OTP.
             </p>
           </div>
 
@@ -238,21 +239,21 @@ export default function IpoAllotmentStatusPage() {
                 </li>
               ))}
             </ol>
-            <p className="text-xs text-text-muted mt-3">NSE needs a one-time free registration with your PAN before you can look up an application - BSE and the registrar do not.</p>
+            <p className="text-xs text-text-muted mt-3">NSE needs a one-time free registration with your PAN before you can look up an application: BSE and the registrar do not.</p>
           </div>
 
           {/* Method 4: Broker */}
           <div className="rounded-2xl border border-border bg-white p-5">
             <h2 className="font-bold text-text mb-3">Method 4: Check in Your Broker App</h2>
             <p className="text-sm text-text-muted">
-              Most brokers (Zerodha, Groww, Angel One, Upstox, etc.) show your IPO application and allotment result in their IPO/Orders section once allotment is finalised. You will also get an SMS/email from CDSL or NSDL when shares are credited to your demat account - a reliable confirmation that you were allotted.
+              Most brokers (Zerodha, Groww, Angel One, Upstox, etc.) show your IPO application and allotment result in their IPO/Orders section once allotment is finalised. You will also get an SMS/email from CDSL or NSDL when shares are credited to your demat account, a reliable confirmation that you were allotted.
             </p>
           </div>
 
           {/* Which registrar */}
           <div className="rounded-2xl border border-border bg-white p-5">
             <h2 className="font-bold text-text mb-3">Which Registrar Handles Which IPO?</h2>
-            <p className="text-sm text-text-muted mb-4">Every IPO appoints one registrar (also called an RTA - Registrar and Transfer Agent) to process applications and finalise allotment. You do not choose it - it is fixed for each issue and named in the RHP and on the BSE issue page. The common ones:</p>
+            <p className="text-sm text-text-muted mb-4">Every IPO appoints one registrar (also called an RTA: Registrar and Transfer Agent) to process applications and finalise allotment. You do not choose it, it is fixed for each issue and named in the RHP and on the BSE issue page. The common ones:</p>
             <div className="overflow-x-auto rounded-xl border border-border">
               <table className="w-full text-sm">
                 <thead>
@@ -286,13 +287,13 @@ export default function IpoAllotmentStatusPage() {
                 </li>
               ))}
             </ol>
-            <p className="text-xs text-text-muted mt-2">&quot;T&quot; is the day the IPO closes. Indian IPOs now follow a compressed timeline (often T+3 to listing), but the exact days vary per issue - always confirm from the RHP or exchange schedule.</p>
+            <p className="text-xs text-text-muted mt-2">&quot;T&quot; is the day the IPO closes. Indian IPOs now follow a compressed timeline (often T+3 to listing), but the exact days vary per issue, always confirm from the RHP or exchange schedule.</p>
           </div>
 
           {/* Allotted vs not */}
           <div className="grid sm:grid-cols-2 gap-4">
             <div className="rounded-2xl border border-sky-200 bg-sky-50 p-5">
-              <h2 className="font-bold text-sky-800 mb-2">✅ If you are allotted</h2>
+              <h2 className="font-bold text-sky-800 mb-2"><CheckCircle2 className="mr-1.5 inline h-4 w-4" aria-hidden="true" />If you are allotted</h2>
               <ul className="space-y-1.5 text-sm text-sky-800">
                 <li className="flex gap-2"><span>•</span>The blocked amount is debited only for the shares allotted to you.</li>
                 <li className="flex gap-2"><span>•</span>Shares are credited to your demat a day before listing.</li>
@@ -300,10 +301,10 @@ export default function IpoAllotmentStatusPage() {
               </ul>
             </div>
             <div className="rounded-2xl border border-red-200 bg-red-50 p-5">
-              <h2 className="font-bold text-red-800 mb-2">❌ If you are not allotted</h2>
+              <h2 className="font-bold text-red-800 mb-2"><XCircle className="mr-1.5 inline h-4 w-4" aria-hidden="true" />If you are not allotted</h2>
               <ul className="space-y-1.5 text-sm text-red-800">
                 <li className="flex gap-2"><span>•</span>Your ASBA blocked amount is released/unblocked automatically.</li>
-                <li className="flex gap-2"><span>•</span>For UPI applications, the mandate is revoked - no money is debited.</li>
+                <li className="flex gap-2"><span>•</span>For UPI applications, the mandate is revoked, no money is debited.</li>
                 <li className="flex gap-2"><span>•</span>You can still buy the shares from the open market after listing.</li>
               </ul>
             </div>
@@ -311,7 +312,7 @@ export default function IpoAllotmentStatusPage() {
 
           {/* FAQ */}
           <section className="space-y-4">
-            <h2 className="font-display text-xl sm:text-2xl text-ink">IPO Allotment Status - FAQs</h2>
+            <h2 className="font-display text-xl sm:text-2xl text-ink">IPO Allotment Status: FAQs</h2>
             <FaqAccordion items={FAQS} />
           </section>
 

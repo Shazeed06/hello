@@ -67,15 +67,15 @@ export default async function Page({
     },
     {
       q: `Is diesel cheaper than petrol in ${name}?`,
-      a: `Yes. Diesel at ${fmt(diesel)}/litre is ₹${(petrol - diesel).toFixed(2)} cheaper than petrol (${fmt(petrol)}/litre) in ${name}. This gap, combined with diesel engines' higher mileage (~20–25% better than petrol), makes the per-km fuel cost significantly lower for diesel vehicles.`,
+      a: `Yes. Diesel at ${fmt(diesel)}/litre is ₹${(petrol - diesel).toFixed(2)} cheaper than petrol (${fmt(petrol)}/litre) in ${name}. This gap, combined with diesel engines' higher mileage (~20 to 25% better than petrol), makes the per-km fuel cost significantly lower for diesel vehicles.`,
     },
     {
       q: "Why is diesel priced differently across Indian cities?",
-      a: `Diesel prices differ across cities because of state VAT (Value Added Tax) and local body taxes, which vary significantly. The central excise duty is uniform at about ₹15.80/litre across India, but state VAT ranges from 10% to 30%+ — this creates price differences of ₹5–₹15/litre between states. ${state}'s local tax structure sets the ${name} rate at ${fmt(diesel)}/litre.`,
+      a: `Diesel prices differ across cities because of state VAT (Value Added Tax) and local body taxes, which vary significantly. The central excise duty is uniform at about ₹15.80/litre across India, but state VAT ranges from 10% to 30%+, this creates price differences of ₹5 to ₹15/litre between states. ${state}'s local tax structure sets the ${name} rate at ${fmt(diesel)}/litre.`,
     },
     {
       q: "Who should buy a diesel car in India?",
-      a: `Diesel makes financial sense if you drive more than 1,500 km/month. The per-km fuel saving (typically ₹1–₹2) must offset the higher purchase price (₹1–₹2 lakh premium for diesel) and higher maintenance costs. Frequent highway drivers and commercial users benefit most. With BS6 emission norms, newer diesel engines are cleaner but still costlier to maintain than petrol or CNG alternatives.`,
+      a: `Diesel makes financial sense if you drive more than 1,500 km/month. The per-km fuel saving (typically ₹1 to ₹2) must offset the higher purchase price (₹1 to ₹2 lakh premium for diesel) and higher maintenance costs. Frequent highway drivers and commercial users benefit most. With BS6 emission norms, newer diesel engines are cleaner but still costlier to maintain than petrol or CNG alternatives.`,
     },
     {
       q: "How is diesel price calculated in India?",
@@ -83,11 +83,11 @@ export default async function Page({
     },
     {
       q: "What is the difference between regular diesel and premium diesel?",
-      a: `Premium diesel (sold as HSD Hi+ by IOC, Speed D by BPCL, Power D by HPCL) has a higher cetane number (50+ vs 42 for regular), better lubrication additives, and detergent properties. It can improve fuel efficiency by 3–5% in well-maintained engines, reduce engine deposits, and extend injector life. The price premium is typically ₹5–₹8/litre. For most vehicles, regular diesel is fine; premium is worth it only if your injector maintenance intervals allow it.`,
+      a: `Premium diesel (sold as HSD Hi+ by IOC, Speed D by BPCL, Power D by HPCL) has a higher cetane number (50+ vs 42 for regular), better lubrication additives, and detergent properties. It can improve fuel efficiency by 3 to 5% in well-maintained engines, reduce engine deposits, and extend injector life. The price premium is typically ₹5 to ₹8/litre. For most vehicles, regular diesel is fine; premium is worth it only if your injector maintenance intervals allow it.`,
     },
     {
       q: `How does diesel price in ${name} compare to petrol?`,
-      a: `In ${name}, petrol is ${fmt(petrol)}/litre versus diesel at ${fmt(diesel)}/litre — a difference of ${fmt(petrol - diesel)}/litre. On a car getting 20 km/l on diesel vs 15 km/l on petrol (typical comparison), the per-km cost is ₹${(diesel / 20).toFixed(2)} for diesel vs ₹${(petrol / 15).toFixed(2)} for petrol — a saving of ₹${((petrol / 15) - (diesel / 20)).toFixed(2)} per km, or about ₹${Math.round(((petrol / 15) - (diesel / 20)) * 1500)}/month on 1,500 km of driving.`,
+      a: `In ${name}, petrol is ${fmt(petrol)}/litre versus diesel at ${fmt(diesel)}/litre: a difference of ${fmt(petrol - diesel)}/litre. On a car getting 20 km/l on diesel vs 15 km/l on petrol (typical comparison), the per-km cost is ₹${(diesel / 20).toFixed(2)} for diesel vs ₹${(petrol / 15).toFixed(2)} for petrol: a saving of ₹${((petrol / 15) - (diesel / 20)).toFixed(2)} per km, or about ₹${Math.round(((petrol / 15) - (diesel / 20)) * 1500)}/month on 1,500 km of driving.`,
     },
   ];
 
@@ -123,7 +123,7 @@ export default async function Page({
           Diesel Price Today in {name}
         </h1>
         <p className="mt-3 text-lg text-ink-soft leading-relaxed">
-          Current diesel rate in {name}, {state} — {todayFull}.
+          Current diesel rate in {name}, {state}: {todayFull}.
         </p>
       </header>
 
@@ -213,7 +213,7 @@ export default async function Page({
 
       {/* FAQ */}
       <section className="mt-12">
-        <h2 className="font-display text-2xl text-ink">Diesel price in {name} — FAQs</h2>
+        <h2 className="font-display text-2xl text-ink">Diesel price in {name}: FAQs</h2>
         <FaqAccordion items={faqs} className="mt-5" />
       </section>
 
@@ -227,7 +227,7 @@ export default async function Page({
               href={`/diesel-price/${c.slug}`}
               className="inline-flex items-center rounded-full border border-line bg-card px-4 py-2 text-sm text-ink-soft hover:border-forest hover:text-forest transition-colors"
             >
-              {c.name} — {fmt(c.diesel)}
+              {c.name}: {fmt(c.diesel)}
             </Link>
           ))}
         </div>

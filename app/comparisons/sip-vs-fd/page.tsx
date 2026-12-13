@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   openGraph: {
     locale: "en_IN",
     title: "SIP vs FD: Which is Better? (2026) | CoinMind",
-    description: "SIP vs FD: real return comparison, post-tax analysis, liquidity and risk - everything an Indian investor needs to decide.",
+    description: "SIP vs FD: real return comparison, post-tax analysis, liquidity and risk, everything an Indian investor needs to decide.",
     url: `${site.url}/comparisons/sip-vs-fd`,
     images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: site.name }],
   },
@@ -22,12 +22,12 @@ export const metadata: Metadata = {
 const COMPARISON_TABLE = [
   { param: "Returns (historical)", sip: "10-12% CAGR (equity MF, 10 yr avg)", fd: "6.5-7.5% p.a. (major banks, 2026)" },
   { param: "Returns (inflation-adjusted)", sip: "~4-6% real return", fd: "0-1% real return (after 6% inflation)" },
-  { param: "Risk", sip: "Market risk - value can fall short-term", fd: "Zero risk - principal guaranteed (up to ₹5L/bank by DICGC)" },
+  { param: "Risk", sip: "Market risk: value can fall short-term", fd: "Zero risk: principal guaranteed (up to ₹5L/bank by DICGC)" },
   { param: "Tax on returns", sip: "LTCG 12.5% above ₹1.25L/yr (held >1 yr); STCG 20% if sold within 1 yr", fd: "Interest taxed as income at slab rate (up to 30% + cess)" },
   { param: "Effective post-tax return (30% slab)", sip: "~10.5% (after 12.5% LTCG on gains)", fd: "~4.9% (after 30% tax on 7% FD)" },
   { param: "Liquidity", sip: "Redeemable any time; 1% exit load within 1 yr (most equity funds)", fd: "Premature withdrawal allowed; 1% penalty on rate" },
   { param: "Minimum investment", sip: "₹100/month", fd: "₹1,000 (most banks)" },
-  { param: "Inflation protection", sip: "Yes - equity historically beats inflation", fd: "No - FD returns often lag inflation net of tax" },
+  { param: "Inflation protection", sip: "Yes: equity historically beats inflation", fd: "No: FD returns often lag inflation net of tax" },
   { param: "Suitable horizon", sip: "5+ years (equity needs time to smooth volatility)", fd: "1 month to 10 years" },
   { param: "80C benefit", sip: "ELSS only (3-yr lock-in)", fd: "5-year tax-saving FD (5-yr lock-in)" },
 ];
@@ -35,11 +35,11 @@ const COMPARISON_TABLE = [
 const SIP_FD_FAQS = [
   {
     q: "How much more does ₹10,000/month in SIP earn than an FD over 10 years?",
-    a: "On ₹12 lakh total invested over 10 years, an equity SIP at 11% CAGR grows to ~₹21.87 lakh (₹9.87L gain), compared to ~₹17.31 lakh (₹5.31L gain) in a 7% FD — plus SIPs benefit from lower LTCG tax (12.5% above ₹1.25L/yr).",
+    a: "On ₹12 lakh total invested over 10 years, an equity SIP at 11% CAGR grows to ~₹21.87 lakh (₹9.87L gain), compared to ~₹17.31 lakh (₹5.31L gain) in a 7% FD, plus SIPs benefit from lower LTCG tax (12.5% above ₹1.25L/yr).",
   },
   {
     q: "When should I choose a Fixed Deposit instead of an equity SIP?",
-    a: "Choose an FD when your goal is within 1–3 years (such as an emergency fund or house down payment) or when guaranteed principal safety matters more than inflation-beating returns.",
+    a: "Choose an FD when your goal is within 1 to 3 years (such as an emergency fund or house down payment) or when guaranteed principal safety matters more than inflation-beating returns.",
   },
 ];
 
@@ -67,7 +67,7 @@ export default function SipVsFdPage() {
 
       <h1 className="font-display text-3xl sm:text-4xl text-ink mt-4">SIP vs FD: Which is Better in 2026?</h1>
       <p className="mt-3 text-ink-soft max-w-2xl">
-        A data-driven comparison of Systematic Investment Plans (mutual fund SIPs) and Fixed Deposits - the two most popular savings instruments in India.
+        A data-driven comparison of Systematic Investment Plans (mutual fund SIPs) and Fixed Deposits, the two most popular savings instruments in India.
       </p>
       <p className="mt-1 text-xs text-ink-faint">Last updated: September 2026 · Sources: AMFI, RBI, Income Tax Dept</p>
 
@@ -77,7 +77,7 @@ export default function SipVsFdPage() {
       <div className="mt-8 rounded-2xl border border-forest/30 bg-forest-soft p-5">
         <p className="text-sm font-semibold text-forest-deep">Quick verdict</p>
         <p className="mt-1 text-sm text-forest-deep">
-          For goals <strong>5+ years away</strong>, SIP in a diversified equity mutual fund typically delivers 2-3× more wealth than an FD, especially after tax. For goals <strong>under 3 years</strong> or when capital safety is non-negotiable, FD wins - guaranteed returns and zero volatility.
+          For goals <strong>5+ years away</strong>, SIP in a diversified equity mutual fund typically delivers 2-3× more wealth than an FD, especially after tax. For goals <strong>under 3 years</strong> or when capital safety is non-negotiable, FD wins, guaranteed returns and zero volatility.
         </p>
       </div>
 

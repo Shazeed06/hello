@@ -5,17 +5,17 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   robots: { index: false, follow: true },
-  title: { absolute: "Password Generator - Strong Random Passwords" },
+  title: { absolute: "Password Generator: Strong Random Passwords" },
   description:
-    "Free password generator. Create strong, random passwords in your browser - choose length, symbols, numbers and case. Nothing is ever uploaded or stored.",
+    "Free password generator. Create strong, random passwords in your browser, choose length, symbols, numbers and case. Nothing is ever uploaded or stored.",
   alternates: { canonical: "/tools/password-generator" },
   openGraph: {
     type: "website",
     siteName: site.name,
     url: "https://coinmind.in/tools/password-generator",
-    title: "Password Generator - Strong Random Passwords",
+    title: "Password Generator: Strong Random Passwords",
     description:
-      "Create strong, random passwords in your browser with the Web Crypto API. 100% private - passwords never leave your device.",
+      "Create strong, random passwords in your browser with the Web Crypto API. 100% private: passwords never leave your device.",
     locale: "en_IN",
     images: [
       {

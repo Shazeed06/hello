@@ -5,20 +5,20 @@ import Link from "next/link";
 import FaqAccordion from "@/components/FaqAccordion";
 
 export const metadata: Metadata = {
-  title: { absolute: "Income Tax Slabs FY 2026-27 & History (2014–2026): Old vs New" },
+  title: { absolute: "Income Tax Slabs FY 2026-27 & History (2014-2026): Old vs New" },
   description: "Current FY 2026-27 New Tax Regime slabs (₹0 tax up to ₹12 lakh) plus complete Indian income tax slab history since FY 2014-15.",
   keywords: ["income tax slabs fy 2026-27", "new tax regime slabs 2026", "income tax slab history india", "old vs new tax slabs"],
   alternates: { canonical: `${site.url}/research/income-tax-slabs-history` },
   openGraph: {
     locale: "en_IN",
-    title: "Income Tax Slab History India - New & Old Regime Since 2014",
+    title: "Income Tax Slab History India: New & Old Regime Since 2014",
     description: "Complete income tax slab history for India: new regime slabs for every year since FY 2020-21, and old regime history since FY 2014-15. Official data.",
     url: `${site.url}/research/income-tax-slabs-history`,
     images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: site.name }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Income Tax Slab History India - New & Old Regime Since 2014",
+    title: "Income Tax Slab History India: New & Old Regime Since 2014",
     description: "Complete income tax slab history for India: new regime slabs for every year since FY 2020-21, and old regime history since FY 2014-15. Official data.",
     images: ["/opengraph-image"],
   },
@@ -27,18 +27,18 @@ export const metadata: Metadata = {
 const TAX_HISTORY_FAQS = [
   {
     q: "What are the current New Tax Regime slabs for FY 2026-27?",
-    a: "For FY 2026-27: Up to ₹4L is Nil, ₹4–8L is 5%, ₹8–12L is 10%, ₹12–16L is 15%, ₹16–20L is 20%, ₹20–24L is 25%, and above ₹24L is 30%. With Section 87A rebate (up to ₹60,000) and ₹75,000 standard deduction, salaried income up to ₹12.75 lakh pays zero tax.",
+    a: "For FY 2026-27: Up to ₹4L is Nil, ₹4 to 8L is 5%, ₹8 to 12L is 10%, ₹12 to 16L is 15%, ₹16 to 20L is 20%, ₹20 to 24L is 25%, and above ₹24L is 30%. With Section 87A rebate (up to ₹60,000) and ₹75,000 standard deduction, salaried income up to ₹12.75 lakh pays zero tax.",
   },
   {
     q: "Did Old Tax Regime slabs change in FY 2026-27?",
-    a: "No. Old Tax Regime slabs (Nil up to ₹2.5L, 5% for ₹2.5–5L, 20% for ₹5–10L, 30% above ₹10L) have remained unchanged since FY 2014-15.",
+    a: "No. Old Tax Regime slabs (Nil up to ₹2.5L, 5% for ₹2.5 to 5L, 20% for ₹5 to 10L, 30% above ₹10L) have remained unchanged since FY 2014-15.",
   },
 ];
 
 export default function IncomeTaxSlabsHistoryPage() {
   const schema = graph([
     article(
-      "Income Tax Slabs FY 2026-27 & History (2014–2026)",
+      "Income Tax Slabs FY 2026-27 & History (2014-2026)",
       "New and old tax regime slabs in India from FY 2014-15 through FY 2026-27.",
       "2026-11-25"
     ),
@@ -63,7 +63,7 @@ export default function IncomeTaxSlabsHistoryPage() {
 
       {/* New regime history */}
       <section className="mt-10">
-        <h2 className="font-display text-2xl text-ink">New Regime - Slab History</h2>
+        <h2 className="font-display text-2xl text-ink">New Regime: Slab History</h2>
         <p className="mt-2 text-sm text-ink-soft">The new tax regime was introduced in Budget 2020 (FY 2020-21). It became the default regime from FY 2023-24, and was significantly revised in Budget 2025 (FY 2025-26).</p>
 
         {/* FY 2025-26 and 2026-27 */}
@@ -77,11 +77,11 @@ export default function IncomeTaxSlabsHistoryPage() {
               <tbody>
                 {[
                   { range: "Up to ₹4 lakh", rate: "Nil" },
-                  { range: "₹4 lakh - ₹8 lakh", rate: "5%" },
-                  { range: "₹8 lakh - ₹12 lakh", rate: "10%" },
-                  { range: "₹12 lakh - ₹16 lakh", rate: "15%" },
-                  { range: "₹16 lakh - ₹20 lakh", rate: "20%" },
-                  { range: "₹20 lakh - ₹24 lakh", rate: "25%" },
+                  { range: "₹4 lakh to ₹8 lakh", rate: "5%" },
+                  { range: "₹8 lakh to ₹12 lakh", rate: "10%" },
+                  { range: "₹12 lakh to ₹16 lakh", rate: "15%" },
+                  { range: "₹16 lakh to ₹20 lakh", rate: "20%" },
+                  { range: "₹20 lakh to ₹24 lakh", rate: "25%" },
                   { range: "Above ₹24 lakh", rate: "30%" },
                 ].map((s, i) => (
                   <tr key={s.range} className={i % 2 === 0 ? "bg-card" : "bg-paper-2"}>
@@ -106,10 +106,10 @@ export default function IncomeTaxSlabsHistoryPage() {
               <tbody>
                 {[
                   { range: "Up to ₹3 lakh", rate: "Nil" },
-                  { range: "₹3 lakh - ₹6 lakh", rate: "5%" },
-                  { range: "₹6 lakh - ₹9 lakh", rate: "10%" },
-                  { range: "₹9 lakh - ₹12 lakh", rate: "15%" },
-                  { range: "₹12 lakh - ₹15 lakh", rate: "20%" },
+                  { range: "₹3 lakh to ₹6 lakh", rate: "5%" },
+                  { range: "₹6 lakh to ₹9 lakh", rate: "10%" },
+                  { range: "₹9 lakh to ₹12 lakh", rate: "15%" },
+                  { range: "₹12 lakh to ₹15 lakh", rate: "20%" },
                   { range: "Above ₹15 lakh", rate: "30%" },
                 ].map((s, i) => (
                   <tr key={s.range} className={i % 2 === 0 ? "bg-card" : "bg-paper-2"}>
@@ -134,11 +134,11 @@ export default function IncomeTaxSlabsHistoryPage() {
               <tbody>
                 {[
                   { range: "Up to ₹2.5 lakh", rate: "Nil" },
-                  { range: "₹2.5 lakh - ₹5 lakh", rate: "5%" },
-                  { range: "₹5 lakh - ₹7.5 lakh", rate: "10%" },
-                  { range: "₹7.5 lakh - ₹10 lakh", rate: "15%" },
-                  { range: "₹10 lakh - ₹12.5 lakh", rate: "20%" },
-                  { range: "₹12.5 lakh - ₹15 lakh", rate: "25%" },
+                  { range: "₹2.5 lakh to ₹5 lakh", rate: "5%" },
+                  { range: "₹5 lakh to ₹7.5 lakh", rate: "10%" },
+                  { range: "₹7.5 lakh to ₹10 lakh", rate: "15%" },
+                  { range: "₹10 lakh to ₹12.5 lakh", rate: "20%" },
+                  { range: "₹12.5 lakh to ₹15 lakh", rate: "25%" },
                   { range: "Above ₹15 lakh", rate: "30%" },
                 ].map((s, i) => (
                   <tr key={s.range} className={i % 2 === 0 ? "bg-card" : "bg-paper-2"}>
@@ -149,13 +149,13 @@ export default function IncomeTaxSlabsHistoryPage() {
               </tbody>
             </table>
           </div>
-          <p className="mt-2 text-xs text-ink-faint">Original new regime - no standard deduction, no exemptions, no most deductions. Optional (old regime was default).</p>
+          <p className="mt-2 text-xs text-ink-faint">Original new regime: no standard deduction, no exemptions, no most deductions. Optional (old regime was default).</p>
         </div>
       </section>
 
       {/* Old regime */}
       <section className="mt-12">
-        <h2 className="font-display text-2xl text-ink">Old Regime - Current Slabs</h2>
+        <h2 className="font-display text-2xl text-ink">Old Regime: Current Slabs</h2>
         <p className="mt-2 text-sm text-ink-soft">The old regime slabs have not changed since FY 2014-15. Only the basic exemption limit has stayed at ₹2.5 lakh (₹3L for 60+, ₹5L for 80+).</p>
         <div className="mt-4 rounded-xl border border-line overflow-hidden">
           <table className="w-full text-sm">
@@ -163,8 +163,8 @@ export default function IncomeTaxSlabsHistoryPage() {
           <tbody>
             {[
               { range: "Up to ₹2.5 lakh (₹3L for 60+, ₹5L for 80+)", rate: "Nil" },
-              { range: "₹2.5 lakh - ₹5 lakh", rate: "5%" },
-              { range: "₹5 lakh - ₹10 lakh", rate: "20%" },
+              { range: "₹2.5 lakh to ₹5 lakh", rate: "5%" },
+              { range: "₹5 lakh to ₹10 lakh", rate: "20%" },
               { range: "Above ₹10 lakh", rate: "30%" },
             ].map((s, i) => (
               <tr key={s.range} className={i % 2 === 0 ? "bg-card" : "bg-paper-2"}>

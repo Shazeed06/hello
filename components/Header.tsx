@@ -74,8 +74,9 @@ export default function Header() {
   const isActive = (href: string) =>
     href === "/" ? pathname === "/" : pathname.startsWith(href);
 
-  const menuIsActive = (m: NavMenu) =>
-    isActive(m.href) || m.items.some((i) => isActive(i.href));
+  // Only one menu is lit: the section that owns the page, else the first menu that links to it.
+  const activeMenu =
+    navMenus.find((m) => isActive(m.href)) ?? navMenus.find((m) => m.items.some((i) => isActive(i.href)));
 
   const openNow = (label: string) => {
     if (closeTimer.current) clearTimeout(closeTimer.current);
@@ -88,82 +89,83 @@ export default function Header() {
 
   return (
     <>
-      <header className="sticky top-0 z-50 border-b border-line bg-white/95 backdrop-blur-xl">
-        <div className="container-main flex h-[68px] w-full items-center gap-4 sm:h-[74px]">
-          {/* Logo */}
-          <Link href="/" aria-label="CoinMind home" className="group shrink-0">
-            <span className="inline-flex items-center gap-2.5">
-              <LogoMark className="h-8 w-8 shrink-0" />
-              <span className="text-[1.3rem] font-extrabold lowercase leading-none tracking-tight">
-                coinmind
+      <header className="sticky top-0 z-50 border-b border-line bg-white">
+        <div className="container-main">
+          <div className="flex h-[63px] items-center lg:h-[71px]">
+            {/* Logo */}
+            <Link href="/" aria-label="CoinMind home" className="shrink-0 rounded-md">
+              <span className="inline-flex items-center gap-2">
+                <LogoMark className="h-9 w-9 shrink-0" />
+                <span className="text-[1.35rem] font-extrabold lowercase leading-none tracking-tight text-ink lg:text-[1.5rem]">
+                  coinmind
+                </span>
               </span>
-            </span>
-          </Link>
-
-          {/* Desktop nav */}
-          <nav ref={navRef} className="ml-6 hidden items-center gap-0.5 md:flex" aria-label="Main navigation">
-            {navMenus.map((m) => {
-              const open = openMenu === m.label;
-              const active = menuIsActive(m);
-              return (
-                <div key={m.label} className="relative" onMouseEnter={() => openNow(m.label)} onMouseLeave={closeSoon}>
-                  <Link
-                    href={m.href}
-                    aria-expanded={open}
-                    aria-haspopup="true"
-                    onFocus={() => openNow(m.label)}
-                    data-nav-trigger={m.label}
-                    className={`inline-flex items-center gap-1.5 rounded-full px-3.5 py-2 text-sm font-medium transition-colors ${
-                      active || open ? "bg-[#f5f4f1] text-[#0e0e10]" : "text-[#45454d] hover:bg-[#f5f4f1] hover:text-[#0e0e10]"
-                    }`}
-                  >
-                    {m.label}
-                    <ChevronDown className={`h-3.5 w-3.5 opacity-70 transition-transform duration-200 ${open ? "rotate-180" : ""}`} aria-hidden="true" />
-                  </Link>
-                  {open && <MenuPanel menu={m} isActive={isActive} onEnter={() => openNow(m.label)} onLeave={closeSoon} />}
-                </div>
-              );
-            })}
-          </nav>
-
-          {/* Desktop right */}
-          <div className="ml-auto hidden items-center gap-2.5 md:flex">
-            <button
-              onClick={() => setSearchOpen(true)}
-              className="inline-flex items-center gap-2 rounded-full border border-line px-4 py-[7px] text-sm text-[#5b5b64] transition-colors hover:border-[#d6d3cc] hover:text-[#2b2b30]"
-              aria-label="Search calculators, guides, tools…"
-            >
-              <Search className="h-3.5 w-3.5" />
-              <span className="hidden lg:inline">Search calculators, guides, tools…</span>
-              <ShortcutHint />
-            </button>
-            <Link
-              href="/calculators"
-              className="inline-flex items-center gap-1.5 rounded-full bg-ink px-5 py-2.5 text-sm font-semibold text-white transition-transform hover:scale-105"
-            >
-              Free Calculators
             </Link>
-          </div>
 
-          {/* Mobile right */}
-          <div className="ml-auto flex items-center gap-1 md:hidden">
-            <button type="button" onClick={() => setSearchOpen(true)} className="inline-flex h-10 w-10 items-center justify-center rounded-lg text-[#45454d] hover:bg-[#f5f4f1] hover:text-[#0e0e10]" aria-label="Open search">
-              <Search className="h-5 w-5" />
-            </button>
-            <button type="button" onClick={() => setMenuOpen((v) => !v)} className="inline-flex h-10 w-10 items-center justify-center rounded-lg text-[#2b2b30] hover:bg-[#f5f4f1]" aria-label={menuOpen ? "Close menu" : "Open menu"} aria-expanded={menuOpen}>
-              {menuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
-            </button>
+            {/* Desktop nav */}
+            <nav ref={navRef} className="ml-10 hidden items-center gap-1 lg:flex xl:ml-14 xl:gap-3" aria-label="Main navigation">
+              {navMenus.map((m) => {
+                const open = openMenu === m.label;
+                const active = m === activeMenu;
+                return (
+                  <div key={m.label} className="relative" onMouseEnter={() => openNow(m.label)} onMouseLeave={closeSoon}>
+                    <Link
+                      href={m.href}
+                      aria-expanded={open}
+                      aria-haspopup="true"
+                      onFocus={() => openNow(m.label)}
+                      data-nav-trigger={m.label}
+                      className={`inline-flex h-11 items-center rounded-lg px-2.5 text-[15px] text-ink transition-colors ${
+                        active ? "font-bold" : "font-medium"
+                      } ${open ? "bg-paper-2" : "hover:bg-paper-2"}`}
+                    >
+                      {m.label}
+                    </Link>
+                    {open && <MenuPanel menu={m} isActive={isActive} onEnter={() => openNow(m.label)} onLeave={closeSoon} />}
+                  </div>
+                );
+              })}
+            </nav>
+
+            {/* Desktop right */}
+            <div className="ml-auto hidden items-center gap-4 lg:flex">
+              <button
+                type="button"
+                onClick={() => setSearchOpen(true)}
+                className="inline-flex h-11 w-11 items-center justify-center rounded-full text-ink transition-colors hover:bg-paper-2"
+                aria-label="Search calculators, guides, tools…"
+                title="Search (Ctrl K)"
+              >
+                <Search className="h-[22px] w-[22px]" />
+              </button>
+              <Link
+                href="/calculators"
+                className="inline-flex h-11 items-center whitespace-nowrap rounded-[10px] bg-ink px-5 text-sm font-bold !text-white transition-opacity hover:opacity-85"
+              >
+                Free calculators
+              </Link>
+            </div>
+
+            {/* Mobile right */}
+            <div className="ml-auto flex items-center gap-1 lg:hidden">
+              <button type="button" onClick={() => setSearchOpen(true)} className="inline-flex h-12 w-12 items-center justify-center rounded-full text-ink hover:bg-paper-2" aria-label="Open search">
+                <Search className="h-[22px] w-[22px]" />
+              </button>
+              <button type="button" onClick={() => setMenuOpen((v) => !v)} className="inline-flex h-12 w-12 items-center justify-center rounded-full text-ink hover:bg-paper-2" aria-label={menuOpen ? "Close menu" : "Open menu"} aria-expanded={menuOpen}>
+                {menuOpen ? <X className="h-[26px] w-[26px]" /> : <Menu className="h-[26px] w-[26px]" />}
+              </button>
+            </div>
           </div>
         </div>
       </header>
 
       {/* Mobile drawer */}
       {menuOpen && (
-        <div className="fixed inset-0 top-[66px] sm:top-[72px] z-40 overflow-y-auto bg-white md:hidden">
+        <div className="fixed inset-0 top-[64px] z-40 overflow-y-auto bg-white lg:hidden">
           <nav className="container-main flex flex-col gap-2 py-5 pb-20">
             {navMenus.map((m) => {
               const expanded = mobileSection === m.label;
-              const active = menuIsActive(m);
+              const active = m === activeMenu;
               return (
                 <div key={m.label} className={`overflow-hidden rounded-xl border ${active ? "border-[#8a5c00]/40 bg-[#f5f4f1]/40" : "border-[#e7e5e0]"}`}>
                   <button onClick={() => setMobileSection(expanded ? null : m.label)} aria-expanded={expanded} className="flex w-full items-center justify-between px-4 py-4 text-left">
@@ -258,11 +260,11 @@ function MenuPanel({
       ref={wrapRef}
       onMouseEnter={onEnter}
       onMouseLeave={onLeave}
-      className="fixed z-50"
-      style={{ top: "74px", left: pos.left, width: pos.width }}
+      className="site-menu fixed z-50 text-ink"
+      style={{ top: "72px", left: pos.left, width: pos.width }}
     >
-      <div className="absolute inset-x-0 -top-3 h-3" aria-hidden="true" />
-      <div className="relative rounded-2xl border border-[#e7e5e0] bg-white shadow-[0_24px_70px_-24px_rgba(14,14,16,0.4)]">
+      <div className="absolute inset-x-0 -top-6 h-6" aria-hidden="true" />
+      <div className="relative rounded-3xl border border-[#e7e5e0] bg-white shadow-[0_28px_70px_-24px_rgba(14,14,16,0.45)]">
         <span className="absolute -top-2 z-10 h-4 w-4 rotate-45 rounded-[3px] border-l border-t border-[#e7e5e0] bg-white" style={{ left: pos.caret - 8 }} aria-hidden="true" />
         <div className="p-3">
           <div className="mb-1.5 flex items-center justify-between px-2.5 py-1">
@@ -288,11 +290,11 @@ function MenuPanel({
                       href={item.href}
                       className={`group flex items-start gap-3 rounded-xl px-2.5 py-2.5 transition-colors ${active ? "bg-[#f5f4f1]" : "hover:bg-[#f5f4f1]"}`}
                     >
-                      <span className="mt-0.5 grid h-9 w-9 shrink-0 place-items-center rounded-lg" style={{ backgroundColor: `${color}14`, color }}>
+                      <span className="mt-0.5 grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-[#f5f4f1] transition-colors group-hover:bg-gold" style={{ color }}>
                         <Icon className="h-[18px] w-[18px]" />
                       </span>
                       <span className="min-w-0">
-                        <span className={`block truncate text-[13.5px] font-semibold ${active ? "text-[#8a5c00]" : "text-[#8a5c00]"}`}>{item.label}</span>
+                        <span className={`block truncate text-[13.5px] font-semibold ${active ? "text-[#8a5c00]" : "text-[#0e0e10]"}`}>{item.label}</span>
                         {item.desc && <span className="block truncate text-[12px] text-[#5b5b64]">{item.desc}</span>}
                       </span>
                     </Link>
@@ -304,19 +306,6 @@ function MenuPanel({
         </div>
       </div>
     </div>
-  );
-}
-
-function ShortcutHint() {
-  const [isMac, setIsMac] = useState<boolean | null>(null);
-  useEffect(() => {
-    setIsMac(/Mac|iPhone|iPad/.test(navigator.platform || navigator.userAgent));
-  }, []);
-  if (isMac === null) return null;
-  return (
-    <span className="hidden rounded border border-[#e7e5e0] bg-white px-1.5 py-0.5 font-mono text-[11px] text-[#5b5b64] lg:inline">
-      {isMac ? "⌘K" : "Ctrl K"}
-    </span>
   );
 }
 

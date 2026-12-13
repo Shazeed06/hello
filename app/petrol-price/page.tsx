@@ -5,8 +5,8 @@ import { FUEL_CITIES } from "@/lib/fuel-data";
 import { graph, breadcrumb, collectionPage } from "@/lib/ld";
 
 export const metadata: Metadata = {
-  title: { absolute: "Petrol Price Today in India - All Cities (2026)" },
-  description: "Petrol price today in all major Indian cities — Delhi, Mumbai, Chennai, Kolkata, Bangalore and 15+ more. Current fuel rates per litre, price breakdown, and FAQs.",
+  title: { absolute: "Petrol Price Today in India: All Cities (2026)" },
+  description: "Petrol price today in all major Indian cities: Delhi, Mumbai, Chennai, Kolkata, Bangalore and 15+ more. Current fuel rates per litre, price breakdown, and FAQs.",
   robots: { index: false, follow: true },
   alternates: { canonical: `${site.url}/petrol-price` },
   openGraph: {
@@ -91,10 +91,10 @@ export default function Page() {
       <section className="mt-12 rounded-2xl border border-line bg-paper-2 p-6">
         <h2 className="font-display text-lg text-ink">Why petrol prices differ across cities</h2>
         <p className="mt-3 text-sm text-ink-soft leading-relaxed">
-          Petrol prices in India vary by ₹5–₹20/litre across cities due to state Value Added Tax (VAT). States like Rajasthan, Maharashtra, and Telangana levy higher VAT, while Delhi and Chandigarh have lower rates. The central excise duty (around ₹19.90/litre) is uniform across India. Oil marketing companies (IOC, BPCL, HPCL) revise prices based on international crude oil costs; in practice, prices have been stable for extended periods.
+          Petrol prices in India vary by ₹5 to ₹20/litre across cities due to state Value Added Tax (VAT). States like Rajasthan, Maharashtra, and Telangana levy higher VAT, while Delhi and Chandigarh have lower rates. The central excise duty (around ₹19.90/litre) is uniform across India. Oil marketing companies (IOC, BPCL, HPCL) revise prices based on international crude oil costs; in practice, prices have been stable for extended periods.
         </p>
         <p className="mt-3 text-sm text-ink-soft leading-relaxed">
-          For daily commuters, the per-kilometre fuel cost matters more than the per-litre price. A car getting 15 km/l in Hyderabad (₹107.41/L) costs ₹7.16/km — compared to ₹6.31/km in Delhi (₹94.72/L), a difference of less than one rupee per kilometre.
+          For daily commuters, the per-kilometre fuel cost matters more than the per-litre price. A car getting 15 km/l in Hyderabad (₹107.41/L) costs ₹7.16/km, compared to ₹6.31/km in Delhi (₹94.72/L), a difference of less than one rupee per kilometre.
         </p>
       </section>
 

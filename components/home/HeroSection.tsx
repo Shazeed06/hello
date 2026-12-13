@@ -1,7 +1,8 @@
 import Link from "next/link";
-import Coin from "./Coin";
+import HeroCoin from "./HeroCoin";
 import SipDial from "./SipDial";
 import s from "./home.module.css";
+import h from "./hero.module.css";
 
 // The highest-intent pages, as quick jumps under the hero.
 const QUICK = [
@@ -19,30 +20,33 @@ const QUICK = [
 export default function HeroSection() {
   return (
     <>
-      <section className={`${s.wrap} ${s.hero}`}>
-        <div>
-          <h1>
-            <span>India’s Smartest Personal Finance</span>{" "}
-            <span>Calculators &amp; Tools</span>
-          </h1>
-          <p className={s.lead}>
-            Calculate SIP returns, take-home salary after tax (FY 2026-27), loan EMI, live gold rates, and IPO GMP in seconds. Accurate, private, and 100% free with no sign-up.
-          </p>
-          {/* A plain GET form, so search works without client JavaScript. */}
-          <form action="/search" method="GET" role="search" className={s.find}>
-            <label htmlFor="hero-search" className="sr-only">Search calculators, guides and tools</label>
-            <input id="hero-search" name="q" type="search" placeholder="Search calculators… SIP, home loan, income tax" />
-            <button type="submit">Search</button>
-          </form>
-          <div className={s.acts}>
-            <Link href="/calculators" className={s.btn}>Explore all calculators</Link>
-            <Link href="/blog" className={s.textLink}>Read guides</Link>
+      <section className={h.hero} data-no-reveal>
+        <div className={`${s.wrap} ${h.inner}`}>
+          <div>
+            <p className={h.badge}>100% Free · No sign-up · Made for India</p>
+            <h1>
+              <span>India’s Smartest</span>{" "}
+              <span>Personal Finance</span>{" "}
+              <span><span className={h.mark}>Calculators &amp; Tools</span></span>
+            </h1>
+            <p className={h.lead}>
+              Calculate SIP returns, take-home salary after tax (FY 2026-27), loan EMI, live gold rates, and IPO GMP in seconds. Accurate, private, and 100% free with no sign-up.
+            </p>
+            {/* A plain GET form, so search works without client JavaScript. */}
+            <form action="/search" method="GET" role="search" className={h.find}>
+              <label htmlFor="hero-search" className="sr-only">Search calculators, guides and tools</label>
+              <input id="hero-search" name="q" type="search" placeholder="Search calculators… SIP, home loan, income tax" />
+              <button type="submit">Search</button>
+            </form>
+            <div className={h.acts}>
+              <Link href="/calculators" className={s.btn}>Explore all calculators</Link>
+              <Link href="/blog" className={s.textLink}>Read guides</Link>
+            </div>
           </div>
-          <p className={s.tag}>100% Free · No sign-up · Made for India</p>
+          <HeroCoin />
         </div>
-        <Coin />
       </section>
-      <p className={`${s.wrap} ${s.popular}`}>
+      <p className={`${s.wrap} ${h.popular}`}>
         <b>Popular:</b>
         {QUICK.map((q) => <Link key={q.label} href={q.href}>{q.label}</Link>)}
       </p>

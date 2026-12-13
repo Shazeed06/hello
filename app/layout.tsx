@@ -10,6 +10,7 @@ import AdSense from "@/components/AdSense";
 import { GtmScript, GtmNoScript } from "@/components/Gtm";
 import SiteJsonLd from "@/components/SiteJsonLd";
 import ChromeGate from "@/components/ChromeGate";
+import SoftScroll from "@/components/motion/SoftScroll";
 import Clarity from "@/components/Clarity";
 
 const onest = Onest({
@@ -22,7 +23,7 @@ const onest = Onest({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: `${site.name} - ${site.tagline}`,
+    default: `${site.name} | ${site.tagline}`,
     template: `%s · ${site.name}`,
   },
   description: site.description,
@@ -47,7 +48,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     siteName: site.name,
-    title: `${site.name} - ${site.tagline}`,
+    title: `${site.name} | ${site.tagline}`,
     description: site.description,
     locale: "en_IN",
     images: [
@@ -56,7 +57,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `${site.name} - ${site.tagline}`,
+    title: `${site.name} | ${site.tagline}`,
     description: site.description,
     images: ["/twitter-image"],
   },
@@ -96,7 +97,7 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className={`${onest.variable} h-full`}>
+    <html lang="en" className={`${onest.variable} h-full`} data-scroll-behavior="smooth">
       <head>
         <meta name="apple-mobile-web-app-capable" content="yes" />
         <link rel="preconnect" href="https://www.googletagmanager.com" />
@@ -119,6 +120,7 @@ export default function RootLayout({
         <GtmNoScript id={site.gtmId} />
         <SiteJsonLd />
         <ChromeGate><Header /></ChromeGate>
+        <ChromeGate><SoftScroll /></ChromeGate>
         <main id="main-content" className="flex-1">{children}</main>
         <ChromeGate><Footer /></ChromeGate>
         <ChromeGate><CookieConsent /></ChromeGate>

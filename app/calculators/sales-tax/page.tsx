@@ -2,6 +2,7 @@ import { calcMeta } from "@/lib/seo";
 import { calculators } from "@/lib/data";
 import SalesTaxCalculator from "@/components/calc/SalesTaxCalculator";
 import CalcPage from "@/components/calc/CalcPage";
+import { Formula, Eq } from "@/components/calc/Formula";
 
 const CALC = calculators.find((c) => c.slug === "sales-tax")!;
 export const metadata = calcMeta(
@@ -27,10 +28,10 @@ export default function Page() {
               on. Removing tax reverses this by dividing the gross total by one
               plus the rate:
             </p>
-            <p className="rounded-xl bg-paper-2 px-4 py-3 font-mono text-sm text-ink">
-              add: total = net × (1 + rate ÷ 100) · remove: net = total ÷ (1 +
-              rate ÷ 100)
-            </p>
+            <Formula>
+              <Eq name="add: total">net × (1 + rate ÷ 100)</Eq>
+              <Eq name="remove: net">total ÷ (1 + rate ÷ 100)</Eq>
+            </Formula>
             <p>
               For example, adding 20% VAT to a $100 net price gives $20 of tax
               and a $120 total. Working backwards, a $120 gross total at 20%

@@ -2,9 +2,10 @@ import { calcMeta } from "@/lib/seo";
 import { calculators } from "@/lib/data";
 import TdsCalculator from "@/components/calc/TdsCalculator";
 import CalcPage from "@/components/calc/CalcPage";
+import { Formula, Eq } from "@/components/calc/Formula";
 
 const CALC = calculators.find((c) => c.slug === "tds")!;
-export const metadata = calcMeta("tds", CALC.title + " - Tax Deducted at Source", CALC.blurb);
+export const metadata = calcMeta("tds", CALC.title + ": Tax Deducted at Source", CALC.blurb);
 
 export default function Page() {
   return (
@@ -22,9 +23,9 @@ export default function Page() {
               For most sections, TDS is a flat percentage of the payment,
               deducted at the time the amount is paid or credited:
             </p>
-            <p className="rounded-xl bg-paper-2 px-4 py-3 font-mono text-sm text-ink">
-              TDS = Payment amount &times; TDS rate for the section
-            </p>
+            <Formula>
+              <Eq name="TDS">Payment amount × TDS rate for the section</Eq>
+            </Formula>
             <p>
               For example, a &#8377;1,00,000 professional fee under Section 194J
               at 10% means &#8377;10,000 is deducted and &#8377;90,000 is paid

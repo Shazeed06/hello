@@ -255,7 +255,7 @@ export default function CreditScoreSimulator() {
               href="/calculators/emi"
               className="inline-flex items-center justify-center gap-1 rounded-xl border border-border bg-bg-alt px-3 py-2 text-xs font-semibold text-text hover:border-brand hover:text-brand"
             >
-              <CheckCircle2 className="h-3.5 w-3.5 text-brand" /> EMI Calc
+              <CheckCircle2 className="h-3.5 w-3.5 text-ink" /> EMI Calc
             </Link>
           </div>
         </div>

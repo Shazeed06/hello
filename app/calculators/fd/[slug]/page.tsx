@@ -35,7 +35,7 @@ export async function generateMetadata({
   const label = fdLabel(amount);
   return {
     title: { absolute: `FD on ${label}: Maturity Amount at 6-8% Interest (2026)` },
-    description: `Fixed deposit of ${label} - how much you get at 6%, 6.5%, 7%, 7.5% and 8% for 1 to 10 years. See maturity and interest for each rate and tenure.`,
+    description: `Fixed deposit of ${label}, how much you get at 6%, 6.5%, 7%, 7.5% and 8% for 1 to 10 years. See maturity and interest for each rate and tenure.`,
     robots: { index: false, follow: true },
     alternates: { canonical: `/calculators/fd/${slug}` },
     openGraph: {
@@ -43,7 +43,7 @@ export async function generateMetadata({
       url: `${site.url}/calculators/fd/${slug}`,
       siteName: site.name,
       locale: "en_IN",
-      title: `FD of ${label} - Full Maturity Breakdown`,
+      title: `FD of ${label}: Full Maturity Breakdown`,
       description: `See exactly how a ${label} fixed deposit grows at common bank FD rates from 6% to 8% over 1, 2, 3, 5 and 10 years with quarterly compounding.`,
       images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: `FD ${label} maturity` }],
     },
@@ -226,7 +226,7 @@ export default async function Page({
 
       <section className="mt-8 rounded-2xl border border-line bg-card p-6 sm:p-7">
         <h2 className="font-display text-xl text-ink flex items-center gap-2">
-          <IconCalculator className="h-5 w-5 text-brass" />
+          <IconCalculator className="h-5 w-5 text-ink" />
           Maturity at different tenures
         </h2>
         <div className="mt-5 overflow-x-auto">
@@ -263,7 +263,7 @@ export default async function Page({
 
       <section className="mt-8">
         <h2 className="font-display text-xl text-ink">
-          {label} FD - Interest Earned at 7% p.a.
+          {label} FD: Interest Earned at 7% p.a.
         </h2>
         <div className="mt-4 space-y-1">
           {rows.map(({ years, avg }) => (
@@ -322,7 +322,7 @@ export default async function Page({
       {/* FAQ */}
       <section className="mt-12">
         <h2 className="font-display text-2xl text-ink">
-          FD of {label} - frequently asked questions
+          FD of {label}, frequently asked questions
         </h2>
         <FaqAccordion items={faqs} className="mt-5" />
       </section>
@@ -339,7 +339,7 @@ export default async function Page({
               href={`/calculators/fd/${fdSlug(a)}`}
               className="inline-flex items-center gap-1.5 rounded-full border border-line bg-card px-4 py-2 text-sm text-ink-soft hover:border-forest hover:text-forest transition-colors"
             >
-              <IconCheck className="h-3.5 w-3.5 text-forest" />
+              <IconCheck className="h-3.5 w-3.5 text-ink" />
               {fdLabel(a)}
             </Link>
           ))}

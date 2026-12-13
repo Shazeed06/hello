@@ -665,7 +665,7 @@ export default function InvoiceGenerator() {
                           className="border-b border-[#eef0f7] align-top"
                         >
                           <td className="py-2.5 pr-3 text-[13px] text-[#0e0e10]">
-                            {it.description || "-"}
+                            {it.description || "N/A"}
                           </td>
                           <td className="py-2.5 text-right text-[13px] tabular-nums text-[#3a3a40]">
                             {num(it.qty)}

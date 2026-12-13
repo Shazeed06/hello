@@ -90,7 +90,7 @@ export default function Footer() {
               </span>
             </Link>
             <p className="mt-5 max-w-[300px] text-sm leading-relaxed text-white/80">
-              Smarter money decisions, made simple. Free calculators, guides and tools for every Indian financial decision — accurate, private and no sign-up.
+              Smarter money decisions, made simple. Free calculators, guides and tools for every Indian financial decision, accurate, private and no sign-up.
             </p>
             <a
               href={`mailto:${site.email}`}
@@ -98,7 +98,7 @@ export default function Footer() {
             >
               {site.email}
             </a>
-            <p className="mt-3 text-sm text-white/80">Made in India 🇮🇳</p>
+            <p className="mt-3 text-sm text-white/80">Made in India</p>
           </div>
 
           {/* Quick Links */}
@@ -133,12 +133,12 @@ export default function Footer() {
           <div className="lg:col-span-4">
             <p className="text-2xl font-bold leading-tight text-white">Subscribe to our newsletter</p>
             <p className="mt-2 text-sm text-white/80">
-              New calculators, finance insights and guides — straight to your inbox.
+              New calculators, finance insights and guides, straight to your inbox.
             </p>
 
             {status === "done" ? (
               <p className="mt-5 rounded-full bg-white/15 px-5 py-3.5 text-sm text-white">
-                You&apos;re subscribed — thanks for joining.
+                You&apos;re subscribed: thanks for joining.
               </p>
             ) : (
               <form onSubmit={subscribe} className="mt-5" noValidate>

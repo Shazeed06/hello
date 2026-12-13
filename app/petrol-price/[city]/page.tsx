@@ -63,11 +63,11 @@ export default async function Page({
     },
     {
       q: `Why is petrol more expensive in ${name} than Delhi?`,
-      a: `Petrol prices vary across Indian cities primarily due to state VAT (Value Added Tax) and local body taxes. States like ${state} levy different rates. The central government's excise duty is uniform across India, but state VAT, which can range from 15% to 35%, creates price differences of ₹5–₹20/litre between cities.`,
+      a: `Petrol prices vary across Indian cities primarily due to state VAT (Value Added Tax) and local body taxes. States like ${state} levy different rates. The central government's excise duty is uniform across India, but state VAT, which can range from 15% to 35%, creates price differences of ₹5 to ₹20/litre between cities.`,
     },
     {
       q: "How is the petrol price calculated in India?",
-      a: `The retail price of petrol in India is the sum of: (1) the base price linked to international crude oil prices, (2) central excise duty (currently around ₹19.90/litre), (3) state VAT (varies by state, typically 20–35%), (4) dealer commission, and (5) freight and other charges. When international crude prices rise or fall, oil companies adjust the base price, which flows through to the retail price.`,
+      a: `The retail price of petrol in India is the sum of: (1) the base price linked to international crude oil prices, (2) central excise duty (currently around ₹19.90/litre), (3) state VAT (varies by state, typically 20 to 35%), (4) dealer commission, and (5) freight and other charges. When international crude prices rise or fall, oil companies adjust the base price, which flows through to the retail price.`,
     },
     {
       q: "How often does petrol price change in India?",
@@ -75,15 +75,15 @@ export default async function Page({
     },
     {
       q: "How can I save fuel costs?",
-      a: `Practical fuel-saving tips: (1) Maintain tyre pressure at recommended levels — under-inflated tyres cut mileage by 2–3%. (2) Avoid aggressive acceleration and braking. (3) Use engine oil recommended by the manufacturer. (4) Turn off AC at low speeds. (5) Avoid idling for more than 30 seconds. (6) Keep the vehicle serviced — a clogged air filter alone can increase consumption by 10%. (7) Use a petrol credit card that gives cashback on fuel purchases.`,
+      a: `Practical fuel-saving tips: (1) Maintain tyre pressure at recommended levels, under-inflated tyres cut mileage by 2 to 3%. (2) Avoid aggressive acceleration and braking. (3) Use engine oil recommended by the manufacturer. (4) Turn off AC at low speeds. (5) Avoid idling for more than 30 seconds. (6) Keep the vehicle serviced, a clogged air filter alone can increase consumption by 10%. (7) Use a petrol credit card that gives cashback on fuel purchases.`,
     },
     {
       q: "What is the difference between regular petrol and premium petrol?",
-      a: `Regular petrol has an octane rating of 87–91, while premium petrol (sold as Speed, Power, or XP100 by different companies) has an octane rating of 95–100. Higher octane resists engine knock and can improve performance and mileage in high-compression engines. For most vehicles, regular petrol is sufficient; premium is recommended only if your car's manual specifies it. The price difference is typically ₹5–₹10/litre.`,
+      a: `Regular petrol has an octane rating of 87 to 91, while premium petrol (sold as Speed, Power, or XP100 by different companies) has an octane rating of 95 to 100. Higher octane resists engine knock and can improve performance and mileage in high-compression engines. For most vehicles, regular petrol is sufficient; premium is recommended only if your car's manual specifies it. The price difference is typically ₹5 to ₹10/litre.`,
     },
     {
       q: `Is diesel cheaper than petrol in ${name}?`,
-      a: `Yes. The current diesel price in ${name} is ${fmt(diesel)} per litre, compared to ${fmt(petrol)} for petrol — a difference of ${fmt(petrol - diesel)} per litre. Diesel cars generally offer better mileage too, making the per-kilometre cost significantly lower. However, diesel vehicles carry a higher purchase price and stricter emission norms.`,
+      a: `Yes. The current diesel price in ${name} is ${fmt(diesel)} per litre, compared to ${fmt(petrol)} for petrol: a difference of ${fmt(petrol - diesel)} per litre. Diesel cars generally offer better mileage too, making the per-kilometre cost significantly lower. However, diesel vehicles carry a higher purchase price and stricter emission norms.`,
     },
   ];
 
@@ -119,7 +119,7 @@ export default async function Page({
           Petrol Price Today in {name}
         </h1>
         <p className="mt-3 text-lg text-ink-soft leading-relaxed">
-          Reference petrol rate in {name}, {state} — last verified {updatedDate} (check IOCL/BPCL/HPCL pump display for today&apos;s live station rate).
+          Reference petrol rate in {name}, {state}, last verified {updatedDate} (check IOCL/BPCL/HPCL pump display for today&apos;s live station rate).
         </p>
       </header>
 
@@ -175,7 +175,7 @@ export default async function Page({
         <h2 className="font-display text-lg text-ink">How petrol price in {name} is calculated</h2>
         <div className="mt-4 space-y-2 text-sm">
           {[
-            ["Base price (linked to crude oil)", "~₹57–60/L"],
+            ["Base price (linked to crude oil)", "~₹57 to 60/L"],
             ["Central excise duty", "~₹19.90/L"],
             [`${state} VAT & local levies`, `~₹${(petrol - 80).toFixed(2)}/L`],
             ["Dealer commission", "~₹3.86/L"],
@@ -195,7 +195,7 @@ export default async function Page({
 
       {/* FAQ */}
       <section className="mt-12">
-        <h2 className="font-display text-2xl text-ink">Petrol price in {name} — FAQs</h2>
+        <h2 className="font-display text-2xl text-ink">Petrol price in {name}: FAQs</h2>
         <FaqAccordion items={faqs} className="mt-5" />
       </section>
 
@@ -209,7 +209,7 @@ export default async function Page({
               href={`/petrol-price/${c.slug}`}
               className="inline-flex items-center rounded-full border border-line bg-card px-4 py-2 text-sm text-ink-soft hover:border-forest hover:text-forest transition-colors"
             >
-              {c.name} — {fmt(c.petrol)}
+              {c.name}: {fmt(c.petrol)}
             </Link>
           ))}
         </div>

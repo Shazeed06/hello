@@ -1,5 +1,6 @@
 "use client";
 
+import { Video, Lightbulb, Copy } from "lucide-react";
 import { useState, useMemo, useCallback, useRef } from "react";
 import { Currency, currencyMeta, formatCurrency, formatCompact } from "@/lib/format";
 import { CurrencyToggle, Field, Stat } from "./shared";
@@ -195,7 +196,7 @@ Calculate your earnings at https://coinmind.in/calculators/youtube-earnings`;
   ]);
 
   return (
-    <div className="grid lg:grid-cols-[1.2fr_0.8fr] gap-6">
+    <div className="calc-grid grid lg:grid-cols-[1.2fr_0.8fr] gap-6 items-start">
       {/* Input Form */}
       <div className="rounded-2xl border border-line bg-card p-6 sm:p-7">
         <div className="flex items-center justify-between gap-4 flex-wrap">
@@ -218,9 +219,9 @@ Calculate your earnings at https://coinmind.in/calculators/youtube-earnings`;
                   : "border-line bg-paper text-ink-soft hover:border-line-strong hover:text-ink"
               }`}
             >
-              🎥 Long-form Videos
+              <Video className="mr-1.5 inline h-4 w-4" aria-hidden="true" />Long-form Videos
               <span className="block text-xs font-normal text-ink-faint mt-0.5">
-                Avg. ₹40 - ₹400+ RPM
+                Avg. ₹40 to ₹400+ RPM
               </span>
             </button>
             <button
@@ -234,7 +235,7 @@ Calculate your earnings at https://coinmind.in/calculators/youtube-earnings`;
             >
               YouTube Shorts
               <span className="block text-xs font-normal text-ink-faint mt-0.5">
-                Avg. ₹1.5 - ₹4 RPM
+                Avg. ₹1.5 to ₹4 RPM
               </span>
             </button>
           </div>
@@ -441,7 +442,7 @@ Calculate your earnings at https://coinmind.in/calculators/youtube-earnings`;
           {/* Reality Check Callout for 1 Million Views */}
           <div className="mt-5 rounded-xl border border-line bg-card p-4 text-xs leading-relaxed text-ink-soft">
             <strong className="text-ink font-semibold block mb-1">
-              💡 1 Million Views Reality Check:
+              <Lightbulb className="mr-1.5 inline h-4 w-4" aria-hidden="true" />1 Million Views Reality Check:
             </strong>
             For 1 Million views in {selectedNiche.name.split(",")[0]}, YouTube AdSense in India
             typically pays{" "}
@@ -458,7 +459,7 @@ Calculate your earnings at https://coinmind.in/calculators/youtube-earnings`;
             onClick={handleCopy}
             className="inline-flex items-center gap-1.5 rounded-lg border border-line-strong bg-card px-3 py-2 text-xs font-medium text-ink-soft hover:text-forest hover:border-forest transition-colors"
           >
-            📋 Copy earnings report
+            <Copy className="mr-1.5 inline h-4 w-4" aria-hidden="true" />Copy earnings report
           </button>
           <Link
             href="/blog/youtube-earnings-per-million-views-india"

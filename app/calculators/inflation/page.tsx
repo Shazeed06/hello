@@ -3,9 +3,10 @@ import { calculators } from "@/lib/data";
 import Link from "next/link";
 import InflationCalculator from "@/components/calc/InflationCalculator";
 import CalcPage from "@/components/calc/CalcPage";
+import { Formula, Eq, Pow } from "@/components/calc/Formula";
 
 const CALC = calculators.find((c) => c.slug === "inflation")!;
-export const metadata = calcMeta("inflation", CALC.title + " - Future Value of Money", CALC.blurb);
+export const metadata = calcMeta("inflation", CALC.title + ": Future Value of Money", CALC.blurb);
 
 export default function Page() {
   return (
@@ -20,9 +21,9 @@ export default function Page() {
         body: (
           <>
             <p>The calculator uses the compound-growth formula:</p>
-            <p className="rounded-xl bg-paper-2 px-4 py-3 font-mono text-sm text-ink">
-              Future cost = P × (1 + i)^t
-            </p>
+            <Formula>
+              <Eq name="Future cost">P × (1 + i)<Pow>t</Pow></Eq>
+            </Formula>
             <p>
               Where <strong>P</strong> is today&rsquo;s amount, <strong>i</strong>{" "}
               is the annual inflation rate, and <strong>t</strong> is the number of

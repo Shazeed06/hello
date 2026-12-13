@@ -5,7 +5,7 @@ import { ToolPageLayout } from "@/components/ToolPageLayout";
 
 export const metadata: Metadata = {
   robots: { index: false, follow: true },
-  title: { absolute: "Resize Image - Free Online Image Resizer (JPG/PNG)" },
+  title: { absolute: "Resize Image: Free Online Image Resizer (JPG/PNG)" },
   description:
     "Free image resizer: set new width and height in pixels or by percent, lock the aspect ratio, and download as JPG, PNG or WebP. 100% in your browser.",
   alternates: { canonical: "/tools/resize-image" },
@@ -13,9 +13,9 @@ export const metadata: Metadata = {
     type: "website",
     siteName: site.name,
     url: "https://coinmind.in/tools/resize-image",
-    title: "Resize Image - Free Online Image Resizer (JPG/PNG)",
+    title: "Resize Image: Free Online Image Resizer (JPG/PNG)",
     description:
-      "Change image width and height in pixels or by percentage, lock the aspect ratio, and download. 100% private - nothing is uploaded.",
+      "Change image width and height in pixels or by percentage, lock the aspect ratio, and download. 100% private: nothing is uploaded.",
     locale: "en_IN",
     images: [
       {

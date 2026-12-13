@@ -3,9 +3,10 @@ import { calculators } from "@/lib/data";
 import Link from "next/link";
 import StepUpSipCalculator from "@/components/calc/StepUpSipCalculator";
 import CalcPage from "@/components/calc/CalcPage";
+import { Formula, Eq } from "@/components/calc/Formula";
 
 const CALC = calculators.find((c) => c.slug === "step-up-sip")!;
-export const metadata = calcMeta("step-up-sip", "Step Up SIP Calculator India - Free Top-Up SIP Returns", CALC.blurb);
+export const metadata = calcMeta("step-up-sip", "Step Up SIP Calculator India: Free Top-Up SIP Returns", CALC.blurb);
 
 export default function Page() {
   return (
@@ -24,9 +25,9 @@ export default function Page() {
               month your running balance earns the monthly rate of return and
               your SIP contribution is added on top:
             </p>
-            <p className="rounded-xl bg-paper-2 px-4 py-3 font-mono text-sm text-ink">
-              balance = balance × (1 + i) + monthly SIP
-            </p>
+            <Formula>
+              <Eq name="balance">balance × (1 + i) + monthly SIP</Eq>
+            </Formula>
             <p>
               Here <strong>i</strong> is the monthly rate of return (annual rate
               &divide; 12). After every 12 months, your monthly SIP is increased

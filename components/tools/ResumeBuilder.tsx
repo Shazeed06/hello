@@ -293,7 +293,7 @@ export default function ResumeBuilder() {
         }));
       } else if (json.reply) {
         apply(json.reply.trim());
-        setAiNote((n) => ({ ...n, [target]: "Updated with AI ✨" }));
+        setAiNote((n) => ({ ...n, [target]: "Updated with AI" }));
       } else {
         setAiNote((n) => ({
           ...n,
@@ -325,11 +325,11 @@ export default function ResumeBuilder() {
       <style>{`
         .resume-paper {
           width: 100%;
-          max-width: 794px;         /* 210mm @ 96dpi — true A4 width */
+          max-width: 794px;         /* 210mm @ 96dpi, true A4 width */
           aspect-ratio: 210 / 297;  /* true A4 shape; grows taller if the
                                        content runs past one page */
           margin-inline: auto;
-          padding: 48px 56px;       /* ~13–15mm reading margins */
+          padding: 48px 56px;       /* ~13 to 15mm reading margins */
         }
         @media (max-width: 480px) {
           .resume-paper { padding: 28px 24px; aspect-ratio: auto; }
@@ -720,7 +720,7 @@ export default function ResumeBuilder() {
         <div className="resume-preview-col w-full lg:sticky lg:top-4 lg:max-h-[calc(100vh-2rem)] lg:overflow-y-auto lg:pr-1">
           <div className="no-print mb-2 flex items-center justify-between gap-3">
             <p className="text-xs font-semibold uppercase tracking-wide text-ink-faint">
-              Live preview — A4
+              Live preview: A4
             </p>
             <p className="text-xs text-ink-faint">Updates as you type</p>
           </div>
@@ -804,7 +804,7 @@ export default function ResumeBuilder() {
                             {(exp.start || exp.end) && (
                               <p className="shrink-0 text-[12px] font-medium text-[#5b5b64]">
                                 {exp.start}
-                                {exp.start && exp.end ? " - " : ""}
+                                {exp.start && exp.end ? " to " : ""}
                                 {exp.end}
                               </p>
                             )}

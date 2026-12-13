@@ -5,7 +5,7 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   robots: { index: false, follow: true },
-  title: { absolute: "Unit Converter - Length, Weight, Temperature" },
+  title: { absolute: "Unit Converter: Length, Weight, Temperature" },
   description:
     "Free online unit converter for length, weight, temperature, area, volume, speed, time and digital storage. Instant, accurate and 100% private in your browser.",
   alternates: { canonical: "/tools/unit-converter" },
@@ -13,9 +13,9 @@ export const metadata: Metadata = {
     type: "website",
     siteName: site.name,
     url: "https://coinmind.in/tools/unit-converter",
-    title: "Unit Converter - Length, Weight, Temperature",
+    title: "Unit Converter: Length, Weight, Temperature",
     description:
-      "Convert length, weight, temperature, area, volume, speed, time and data units instantly - free and private in your browser.",
+      "Convert length, weight, temperature, area, volume, speed, time and data units instantly, free and private in your browser.",
     locale: "en_IN",
     images: [
       {

@@ -353,7 +353,7 @@ export default function Page() {
           href="/calculators/zero-tax-salary"
           className="inline-flex items-center gap-2 text-forest font-medium hover:underline"
         >
-          Check how to pay ₹0 tax on ₹10L - ₹12L salary
+          Check how to pay ₹0 tax on ₹10L to ₹12L salary
           <IconArrow className="h-4 w-4" />
         </Link>
       </section>

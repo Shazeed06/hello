@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ReactNode } from "react";
+import { ReactNode, Fragment } from "react";
 import FaqAccordion, { type FaqAccordionItem } from "@/components/FaqAccordion";
 
 // Minimal, dependency-free markdown renderer for article bodies.
@@ -253,6 +253,17 @@ function renderStandardBlock(block: string, key: string | number): ReactNode {
     );
   }
 
+  // A lead-in line followed by "- item" lines: show the items as a real list.
+  const isItem = (l: string) => /^[-*]\s+/.test(l);
+  if (lines.some(isItem)) {
+    const parts: string[][] = [];
+    lines.forEach((l, j) => {
+      if (j > 0 && isItem(l) === isItem(lines[j - 1])) parts[parts.length - 1].push(l);
+      else parts.push([l]);
+    });
+    return <Fragment key={key}>{parts.map((part, j) => renderStandardBlock(part.join("\n"), `${key}-${j}`))}</Fragment>;
+  }
+
   return (
     <p key={key} className="text-[17px] leading-[1.78] mb-5 text-text/90">
       {renderInline(trimmed.replace(/\n/g, " "))}
@@ -292,7 +303,7 @@ function parseFaqBlocks(faqBlocks: string[]): FaqAccordionItem[] {
     q: e.q,
     a:
       e.answerBlocks.length === 1 &&
-      !/^([-*]|\d+\.)\s/.test(e.answerBlocks[0]) &&
+      !/^([-*]|\d+\.)\s/m.test(e.answerBlocks[0]) &&
       !e.answerBlocks[0].startsWith("> ") ? (
         <p>{renderInline(e.answerBlocks[0].replace(/\n/g, " "))}</p>
       ) : (

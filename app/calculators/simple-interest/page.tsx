@@ -2,9 +2,10 @@ import { calcMeta } from "@/lib/seo";
 import { calculators } from "@/lib/data";
 import SimpleInterestCalculator from "@/components/calc/SimpleInterestCalculator";
 import CalcPage from "@/components/calc/CalcPage";
+import { Formula, Eq, Frac } from "@/components/calc/Formula";
 
 const CALC = calculators.find((c) => c.slug === "simple-interest")!;
-export const metadata = calcMeta("simple-interest", CALC.title + " - Interest & Amount", CALC.blurb);
+export const metadata = calcMeta("simple-interest", CALC.title + ": Interest & Amount", CALC.blurb);
 
 export default function Page() {
   return (
@@ -19,9 +20,9 @@ export default function Page() {
         body: (
           <>
             <p>The formula is:</p>
-            <p className="rounded-xl bg-paper-2 px-4 py-3 font-mono text-sm text-ink">
-              SI = (P × R × T) / 100
-            </p>
+            <Formula>
+              <Eq name="SI"><Frac top="P × R × T" bottom="100" /></Eq>
+            </Formula>
             <p>
               Where <strong>P</strong> is the principal, <strong>R</strong> is
               the annual interest rate, and <strong>T</strong> is the time in

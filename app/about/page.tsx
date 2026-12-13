@@ -41,7 +41,7 @@ export default function Page() {
             style={{ color: "#ffffff" }}
             className="text-3xl sm:text-4xl font-bold tracking-tight max-w-[640px] leading-[1.15]"
           >
-            We build tools that help you understand your money - without the jargon, sales pitch, or paywall.
+            We build tools that help you understand your money, without the jargon, sales pitch, or paywall.
           </h1>
           <p className="mt-4 text-slate-400 max-w-[560px] leading-relaxed">
             Free calculators, guides and tools for every Indian financial decision. Every formula is documented, every source is cited, no login required.
@@ -66,7 +66,7 @@ export default function Page() {
             <div className="rounded-2xl border border-border bg-white p-6 shadow-sm">
               <div className="flex items-center gap-3 mb-4">
                 <div className="h-9 w-9 rounded-xl bg-brand/10 flex items-center justify-center">
-                  <Users className="h-5 w-5 text-brand" />
+                  <Users className="h-5 w-5 text-ink" />
                 </div>
                 <h2 className="text-lg font-bold text-text">Who runs CoinMind</h2>
               </div>
@@ -75,7 +75,7 @@ export default function Page() {
                 <Link href={`/authors/sahil`} className="text-brand font-medium hover:underline underline-offset-2">
                   {site.author.fullName}
                 </Link>
-                , who is pursuing the Chartered Accountancy (CA) Final. Every calculator, guide and comparison is researched, written and fact-checked by a human - AI is a research and drafting aid only and never publishes content unedited.
+                , who is pursuing the Chartered Accountancy (CA) Final. Every calculator, guide and comparison is researched, written and fact-checked by a human: AI is a research and drafting aid only and never publishes content unedited.
               </p>
               <p className="text-text-muted leading-relaxed mt-3">
                 Based in {site.author.location}. Self-funded, independent. We take no investment, sponsorship or paid placement from any financial product or company.
@@ -100,7 +100,7 @@ export default function Page() {
             <div className="rounded-2xl border border-border bg-white p-6 shadow-sm space-y-3">
               <h2 className="text-lg font-bold text-text">Privacy by Design: Zero Gated Tools & Client-Side Execution</h2>
               <p className="text-text-muted leading-relaxed">
-                Our calculators—including our SIP, EMI, Income Tax, HRA, and PPF calculators—run directly inside your web browser using modern client-side JavaScript. When you enter your salary, rent, loan balance, or monthly SIP amount, that information stays strictly inside your browser. We do not store, log, or transmit your confidential financial inputs to any remote server or marketing database.
+                Our calculators, including our SIP, EMI, Income Tax, HRA, and PPF calculators, run directly inside your web browser using modern client-side JavaScript. When you enter your salary, rent, loan balance, or monthly SIP amount, that information stays strictly inside your browser. We do not store, log, or transmit your confidential financial inputs to any remote server or marketing database.
               </p>
               <p className="text-text-muted leading-relaxed">
                 There are no mandatory accounts, no credit card requirements, no paywalls, and no locked PDF downloads on CoinMind. Every feature is accessible to all visitors free of charge.
@@ -111,7 +111,7 @@ export default function Page() {
             <div className="rounded-2xl border border-border bg-white p-6 shadow-sm space-y-4">
               <div className="flex items-center gap-3">
                 <div className="h-9 w-9 rounded-xl bg-brand/10 flex items-center justify-center">
-                  <Calculator className="h-5 w-5 text-brand" />
+                  <Calculator className="h-5 w-5 text-ink" />
                 </div>
                 <h2 className="text-lg font-bold text-text">How Our Calculators Are Built and Verified</h2>
               </div>
@@ -138,7 +138,7 @@ export default function Page() {
             <div className="rounded-2xl border border-border bg-white p-6 shadow-sm">
               <div className="flex items-center gap-3 mb-4">
                 <div className="h-9 w-9 rounded-xl bg-accent/10 flex items-center justify-center">
-                  <Shield className="h-5 w-5 text-accent" />
+                  <Shield className="h-5 w-5 text-ink" />
                 </div>
                 <h2 className="text-lg font-bold text-text">How We Fund CoinMind</h2>
               </div>
@@ -157,7 +157,7 @@ export default function Page() {
             <div className="rounded-2xl border border-border bg-white p-6 shadow-sm">
               <div className="flex items-center gap-3 mb-4">
                 <div className="h-9 w-9 rounded-xl bg-brand/10 flex items-center justify-center">
-                  <BookOpen className="h-5 w-5 text-brand" />
+                  <BookOpen className="h-5 w-5 text-ink" />
                 </div>
                 <h2 className="text-lg font-bold text-text">Open Transparency & Corrections</h2>
               </div>
@@ -180,7 +180,7 @@ export default function Page() {
             {/* Disclaimer */}
             <div className="rounded-2xl border border-amber-200 bg-amber-50 p-5">
               <div className="flex items-start gap-3">
-                <Shield className="h-5 w-5 text-amber-500 shrink-0 mt-0.5" />
+                <Shield className="h-5 w-5 text-ink shrink-0 mt-0.5" />
                 <div>
                   <p className="font-semibold text-amber-900">{site.author.sebiDisclaimer}</p>
                   <p className="mt-1 text-sm text-amber-800">

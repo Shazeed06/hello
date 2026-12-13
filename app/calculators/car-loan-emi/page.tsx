@@ -3,9 +3,10 @@ import { calculators } from "@/lib/data";
 import Link from "next/link";
 import EmiCalculator from "@/components/calc/EmiCalculator";
 import CalcPage from "@/components/calc/CalcPage";
+import { Formula, Eq, Frac, Pow } from "@/components/calc/Formula";
 
 const CALC = calculators.find((c) => c.slug === "car-loan-emi")!;
-export const metadata = calcMeta("car-loan-emi", CALC.title + " - Monthly Car Loan EMI", CALC.blurb);
+export const metadata = calcMeta("car-loan-emi", CALC.title + ": Monthly Car Loan EMI", CALC.blurb);
 
 export default function Page() {
   return (
@@ -23,9 +24,9 @@ export default function Page() {
               The calculator uses the standard reducing-balance EMI formula that
               banks and NBFCs apply to auto loans:
             </p>
-            <p className="rounded-xl bg-paper-2 px-4 py-3 font-mono text-sm text-ink">
-              M = P × r × (1 + r)ⁿ / [ (1 + r)ⁿ − 1 ]
-            </p>
+            <Formula>
+              <Eq name="M"><Frac top={<>P × r × (1 + r)<Pow>n</Pow></>} bottom={<>(1 + r)<Pow>n</Pow> − 1</>} /></Eq>
+            </Formula>
             <p>
               Where <strong>M</strong> is the monthly EMI, <strong>P</strong> is
               the loan amount (car price minus your down payment),{" "}

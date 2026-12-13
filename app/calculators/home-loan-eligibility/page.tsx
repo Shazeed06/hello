@@ -3,9 +3,10 @@ import { calculators } from "@/lib/data";
 import Link from "next/link";
 import HomeLoanEligibilityCalculator from "@/components/calc/HomeLoanEligibilityCalculator";
 import CalcPage from "@/components/calc/CalcPage";
+import { Formula, Eq, Frac, Pow } from "@/components/calc/Formula";
 
 const CALC = calculators.find((c) => c.slug === "home-loan-eligibility")!;
-export const metadata = calcMeta("home-loan-eligibility", CALC.title + " - How Much Can I Get?", CALC.blurb);
+export const metadata = calcMeta("home-loan-eligibility", CALC.title + ": How Much Can I Get?", CALC.blurb);
 
 export default function Page() {
   return (
@@ -24,16 +25,16 @@ export default function Page() {
               the share of your income lenders permit for repayments (your FOIR)
               and subtracts the EMIs you already pay.
             </p>
-            <p className="rounded-xl bg-paper-2 px-4 py-3 font-mono text-sm text-ink">
-              Max EMI = income × FOIR − existing EMIs
-            </p>
+            <Formula>
+              <Eq name="Max EMI">income × FOIR − existing EMIs</Eq>
+            </Formula>
             <p>
               It then reverses the standard EMI formula to find the loan principal
               that EMI can service over your chosen tenure:
             </p>
-            <p className="rounded-xl bg-paper-2 px-4 py-3 font-mono text-sm text-ink">
-              Loan = EMI × [ 1 − (1 + r)⁻ⁿ ] / r
-            </p>
+            <Formula>
+              <Eq name="Loan">EMI × <Frac top={<>1 − (1 + r)<Pow>−n</Pow></>} bottom="r" /></Eq>
+            </Formula>
             <p>
               Where <strong>r</strong> is the monthly interest rate (annual rate ÷
               12 ÷ 100) and <strong>n</strong> is the number of monthly

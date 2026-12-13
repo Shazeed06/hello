@@ -2,9 +2,10 @@ import { calcMeta } from "@/lib/seo";
 import { calculators } from "@/lib/data";
 import MortgageCalculator from "@/components/calc/MortgageCalculator";
 import CalcPage from "@/components/calc/CalcPage";
+import { Formula, Eq, Frac, Pow } from "@/components/calc/Formula";
 
 const CALC = calculators.find((c) => c.slug === "mortgage")!;
-export const metadata = calcMeta("mortgage", CALC.title + " - Monthly Payment & Interest", CALC.blurb);
+export const metadata = calcMeta("mortgage", CALC.title + ": Monthly Payment & Interest", CALC.blurb);
 
 export default function Page() {
   return (
@@ -23,9 +24,9 @@ export default function Page() {
               minus your down payment. It then applies the standard amortising
               mortgage formula:
             </p>
-            <p className="rounded-xl bg-paper-2 px-4 py-3 font-mono text-sm text-ink">
-              M = P &times; i &times; (1 + i)^n / ((1 + i)^n &minus; 1)
-            </p>
+            <Formula>
+              <Eq name="M"><Frac top={<>P × i × (1 + i)<Pow>n</Pow></>} bottom={<>(1 + i)<Pow>n</Pow> − 1</>} /></Eq>
+            </Formula>
             <p>
               Here <strong>M</strong> is the monthly payment, <strong>P</strong>{" "}
               is the loan amount, <strong>i</strong> is the monthly interest rate

@@ -26,7 +26,7 @@ export async function GET() {
   const fdCount = FD_SLUGS.length;
 
   const lines = [
-    `# CoinMind - AI Training & Overview File`,
+    `# CoinMind: AI Training & Overview File`,
     `# https://${new URL(base).host}`,
     ``,
     `## About`,

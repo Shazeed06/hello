@@ -126,7 +126,7 @@ export default function CapitalGainsCalculator() {
   const gainKept = showDonut ? result.gain - result.tax : 0;
 
   return (
-    <div className="grid lg:grid-cols-[1fr_0.9fr] gap-6">
+    <div className="calc-grid grid lg:grid-cols-[1fr_0.9fr] gap-6">
       <div className="rounded-2xl border border-line bg-card p-6 sm:p-7">
         <h2 className="font-display text-xl text-ink">
           Sale details
@@ -239,7 +239,7 @@ export default function CapitalGainsCalculator() {
           <Stat label="Classification" value={result.classification} accent="brass" />
           <Stat
             label="Exemption applied"
-            value={result.exemption > 0 ? formatCurrency(result.exemption) : "-"}
+            value={result.exemption > 0 ? formatCurrency(result.exemption) : "N/A"}
             accent="brass"
           />
           <Stat
@@ -254,7 +254,7 @@ export default function CapitalGainsCalculator() {
           />
           <Stat
             label="Net proceeds"
-            value={result.slabBased ? "-" : formatCurrency(Number.isFinite(result.net) ? result.net : sell)}
+            value={result.slabBased ? "N/A" : formatCurrency(Number.isFinite(result.net) ? result.net : sell)}
             accent="forest"
           />
         </div>

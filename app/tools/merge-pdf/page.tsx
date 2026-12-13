@@ -5,18 +5,18 @@ import { ToolPageLayout } from "@/components/ToolPageLayout";
 
 export const metadata: Metadata = {
   robots: { index: false, follow: true },
-  title: { absolute: "Merge PDF - Combine PDF Files Online Free" },
+  title: { absolute: "Merge PDF: Combine PDF Files Online Free" },
   description:
-    "Free merge PDF tool. Combine multiple PDF files into one, reorder and remove pages, entirely in your browser - no upload, no sign-up, fully private.",
+    "Free merge PDF tool. Combine multiple PDF files into one, reorder and remove pages, entirely in your browser, no upload, no sign-up, fully private.",
   alternates: { canonical: "/tools/merge-pdf" },
   openGraph: {
     type: "website",
     url: "https://coinmind.in/tools/merge-pdf",
     siteName: site.name,
     locale: "en_IN",
-    title: "Merge PDF - Combine PDF Files Online Free",
+    title: "Merge PDF: Combine PDF Files Online Free",
     description:
-      "Free online tool to combine multiple PDF files into one document, entirely in your browser - reorder pages, then download. No upload, no sign-up, 100% private.",
+      "Free online tool to combine multiple PDF files into one document, entirely in your browser, reorder pages, then download. No upload, no sign-up, 100% private.",
     images: [
       {
         url: "/opengraph-image",

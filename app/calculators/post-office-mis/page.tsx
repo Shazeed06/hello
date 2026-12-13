@@ -2,9 +2,10 @@ import { calcMeta } from "@/lib/seo";
 import { calculators } from "@/lib/data";
 import PostOfficeMisCalculator from "@/components/calc/PostOfficeMisCalculator";
 import CalcPage from "@/components/calc/CalcPage";
+import { Formula, Eq } from "@/components/calc/Formula";
 
 const CALC = calculators.find((c) => c.slug === "post-office-mis")!;
-export const metadata = calcMeta("post-office-mis", CALC.title + " - Monthly Income Scheme", CALC.blurb);
+export const metadata = calcMeta("post-office-mis", CALC.title + ": Monthly Income Scheme", CALC.blurb);
 
 export default function Page() {
   return (
@@ -26,9 +27,9 @@ export default function Page() {
               returns your principal untouched at the end of the 5-year term. The
               mis calculator post office view works out each figure like this:
             </p>
-            <p className="rounded-xl bg-paper-2 px-4 py-3 font-mono text-sm text-ink">
-              Monthly income = P &times; r/100 &divide; 12
-            </p>
+            <Formula>
+              <Eq name="Monthly income">P × r/100 ÷ 12</Eq>
+            </Formula>
             <p>
               Where <strong>P</strong> is your deposit and <strong>r</strong> is
               the annual interest rate (a current rate, set and revised by the

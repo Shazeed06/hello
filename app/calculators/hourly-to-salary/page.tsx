@@ -2,11 +2,12 @@ import { calcMeta } from "@/lib/seo";
 import { calculators } from "@/lib/data";
 import HourlyToSalaryCalculator from "@/components/calc/HourlyToSalaryCalculator";
 import CalcPage from "@/components/calc/CalcPage";
+import { Formula, Eq } from "@/components/calc/Formula";
 
 const CALC = calculators.find((c) => c.slug === "hourly-to-salary")!;
 export const metadata = calcMeta(
   "hourly-to-salary",
-  "Hourly to Salary Calculator - Annual & Monthly Pay",
+  "Hourly to Salary Calculator: Annual & Monthly Pay",
   "Free hourly to salary calculator: convert an hourly wage into annual, monthly, weekly and daily pay from your hours and weeks worked."
 );
 
@@ -27,10 +28,10 @@ export default function Page() {
               week to get weekly pay, then multiply by the weeks you work to get
               the annual salary:
             </p>
-            <p className="rounded-xl bg-paper-2 px-4 py-3 font-mono text-sm text-ink">
-              annual = hourly wage × hours per week × weeks per year · monthly =
-              annual ÷ 12
-            </p>
+            <Formula>
+              <Eq name="annual">hourly wage × hours per week × weeks per year</Eq>
+              <Eq name="monthly">annual ÷ 12</Eq>
+            </Formula>
             <p>
               For example, $25 an hour at 40 hours a week over 52 weeks is
               $52,000 a year, or about $4,333 a month. Using 52 weeks assumes you

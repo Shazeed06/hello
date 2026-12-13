@@ -5,7 +5,7 @@ import Link from "next/link";
 
 export const metadata = calcMeta(
   "zero-tax-salary",
-  "Zero Tax Salary Calculator India (2026): Pay ₹0 Tax on ₹10L - ₹12L CTC",
+  "Zero Tax Salary Calculator India (2026): Pay ₹0 Tax on ₹10L to ₹12L CTC",
   "Discover how to legally pay ₹0 income tax on ₹10 Lakh and ₹12 Lakh salary in India. Compare New vs Old Regime with 80C, 80D, NPS, and HRA exemptions.",
   "Tax"
 );
@@ -79,7 +79,7 @@ export default function Page() {
                   </tr>
                   <tr className="bg-forest/5 font-semibold text-forest">
                     <td className="p-3">Net Taxable Income</td>
-                    <td className="p-3">₹10,00,000 - ₹5,00,000 Deductions</td>
+                    <td className="p-3">₹10,00,000 to ₹5,00,000 Deductions</td>
                     <td className="p-3 text-right text-base">₹5,00,000</td>
                   </tr>
                   <tr className="bg-paper-2 font-bold text-ink">
@@ -102,9 +102,9 @@ export default function Page() {
               <li><strong>Section 80C:</strong> ₹1,50,000 (EPF + ELSS / PPF)</li>
               <li><strong>Section 80CCD(1B) NPS:</strong> ₹50,000</li>
               <li><strong>Section 80D Health Insurance:</strong> ₹50,000 (Self + Senior Citizen Parents)</li>
-              <li><strong>Section 24(b) Home Loan Interest:</strong> Up to ₹2,00,000 (or higher HRA exemption up to ₹2.5L - ₹3L)</li>
+              <li><strong>Section 24(b) Home Loan Interest:</strong> Up to ₹2,00,000 (or higher HRA exemption up to ₹2.5L to ₹3L)</li>
               <li><strong>Section 10(13A) HRA:</strong> ₹2,50,000 (rent receipts submitted to employer)</li>
-              <li><strong>Net Taxable Income:</strong> ₹12,00,000 - ₹7,00,000 = <strong>₹5,00,000 → ₹0 Tax!</strong></li>
+              <li><strong>Net Taxable Income:</strong> ₹12,00,000 − ₹7,00,000 = <strong>₹5,00,000 → ₹0 Tax!</strong></li>
             </ul>
 
             <h3 className="text-lg font-bold text-ink mt-6 mb-2">

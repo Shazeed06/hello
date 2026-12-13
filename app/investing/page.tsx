@@ -3,7 +3,7 @@ import HubPage from "@/components/HubPage";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "Investing in India - Mutual Funds, Stocks, Gold & ETFs Guide" },
+  title: { absolute: "Investing in India: Mutual Funds, Stocks, Gold & ETFs Guide" },
   description: "Learn how to invest in India. Compare mutual funds, stocks, gold, ETFs, and fixed-income options. Free calculators for SIP, lumpsum, SWP, CAGR, and more.",
   alternates: { canonical: `${site.url}/investing` },
   openGraph: {
@@ -11,13 +11,13 @@ export const metadata: Metadata = {
     locale: "en_IN",
     url: `${site.url}/investing`,
     siteName: "CoinMind",
-    title: "Investing in India - Mutual Funds, Stocks, Gold & ETFs Guide",
+    title: "Investing in India: Mutual Funds, Stocks, Gold & ETFs Guide",
     description: "Learn how to invest in India. Compare mutual funds, stocks, gold, ETFs, and fixed-income options. Free calculators for SIP, lumpsum, SWP, CAGR, and more.",
     images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "CoinMind" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Investing in India - Mutual Funds, Stocks, Gold & ETFs Guide",
+    title: "Investing in India: Mutual Funds, Stocks, Gold & ETFs Guide",
     description: "Learn how to invest in India. Compare mutual funds, stocks, gold, ETFs, and fixed-income options. Free calculators for SIP, lumpsum, SWP, CAGR, and more.",
     images: ["/opengraph-image"],
   },

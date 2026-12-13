@@ -126,7 +126,7 @@ export default function CalcActions({ title, url }: { title: string; url: string
         <div className="mt-3 rounded-xl border border-line bg-paper-2 p-4">
           <div className="flex items-center justify-between gap-3">
             <p className="text-xs font-semibold uppercase tracking-wide text-ink-faint">
-              Embed this calculator — free
+              Embed this calculator: free
             </p>
             <button
               type="button"
@@ -140,7 +140,7 @@ export default function CalcActions({ title, url }: { title: string; url: string
             {embedCode}
           </pre>
           <p className="mt-2 text-xs text-ink-faint">
-            Paste the whole snippet on your site. Free to use — the small credit line keeps the widget free.
+            Paste the whole snippet on your site. Free to use: the small credit line keeps the widget free.
           </p>
         </div>
       )}

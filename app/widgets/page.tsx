@@ -1,9 +1,10 @@
-﻿import type { Metadata } from "next";
+import { PenLine, Building2, Newspaper } from "lucide-react";
+import type { Metadata } from "next";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: { absolute: "Free Embeddable Financial Widgets: SIP, EMI & FD Calculators" },
-  description: "Embed free financial calculators on your website. SIP calculator widget, EMI calculator widget, FD calculator widget - free for bloggers, advisors and publishers.",
+  description: "Embed free financial calculators on your website. SIP calculator widget, EMI calculator widget, FD calculator widget, free for bloggers, advisors and publishers.",
   alternates: { canonical: `${site.url}/widgets` },
   openGraph: {
     locale: "en_IN",
@@ -18,9 +19,9 @@ type WidgetDef = { slug: string; title: string; desc: string; href: string; heig
 
 const WIDGETS: WidgetDef[] = [
   { slug: "sip", title: "SIP Calculator Widget", desc: "Let your readers calculate SIP returns without leaving your page.", href: "/calculators/sip", height: 500 },
-  { slug: "emi", title: "EMI Calculator Widget", desc: "Home loan, car loan and personal loan EMI - all in one embeddable widget.", href: "/calculators/emi", height: 500 },
+  { slug: "emi", title: "EMI Calculator Widget", desc: "Home loan, car loan and personal loan EMI, all in one embeddable widget.", href: "/calculators/emi", height: 500 },
   { slug: "fd", title: "FD Calculator Widget", desc: "Fixed deposit maturity and interest calculator for your readers.", href: "/calculators/fd", height: 460 },
-  { slug: "income-tax", title: "Income Tax Calculator Widget", desc: "New vs old regime comparison - the most-searched finance tool in India.", href: "/calculators/income-tax", height: 560 },
+  { slug: "income-tax", title: "Income Tax Calculator Widget", desc: "New vs old regime comparison, the most-searched finance tool in India.", href: "/calculators/income-tax", height: 560 },
   { slug: "ppf", title: "PPF Calculator Widget", desc: "Public Provident Fund maturity and tax-free interest for your readers.", href: "/calculators/ppf", height: 500 },
   { slug: "nps", title: "NPS Calculator Widget", desc: "National Pension System corpus and annuity projection.", href: "/calculators/nps", height: 520 },
   { slug: "lumpsum", title: "Lumpsum Calculator Widget", desc: "One-time mutual fund investment growth with compounding.", href: "/calculators/lumpsum", height: 480 },
@@ -45,19 +46,19 @@ export default function WidgetsPage() {
         <p className="text-xs font-semibold uppercase tracking-wider text-brass mb-2">Free Widgets</p>
         <h1 className="font-display text-3xl sm:text-4xl text-ink">Embed Financial Calculators Free</h1>
         <p className="mt-3 text-ink-soft max-w-2xl">
-          Add accurate, mobile-friendly financial calculators to your blog, website or landing page. Free forever - just copy and paste the iframe code below.
+          Add accurate, mobile-friendly financial calculators to your blog, website or landing page. Free forever: just copy and paste the iframe code below.
         </p>
       </div>
 
       {/* Use cases */}
       <div className="grid sm:grid-cols-3 gap-4 mb-10">
         {[
-          { icon: "✍️", title: "Finance bloggers", desc: "Keep readers on your page longer with interactive tools." },
-          { icon: "🏢", title: "Financial advisors", desc: "Offer calculators on your website without building them." },
-          { icon: "📰", title: "Publishers", desc: "Enhance articles with real-time calculations." },
+          { icon: PenLine, title: "Finance bloggers", desc: "Keep readers on your page longer with interactive tools." },
+          { icon: Building2, title: "Financial advisors", desc: "Offer calculators on your website without building them." },
+          { icon: Newspaper, title: "Publishers", desc: "Enhance articles with real-time calculations." },
         ].map((uc) => (
           <div key={uc.title} className="rounded-xl border border-line bg-card p-4">
-            <div className="text-2xl mb-2">{uc.icon}</div>
+            <uc.icon className="mb-2 h-8 w-8 text-ink" aria-hidden="true" />
             <h3 className="font-semibold text-ink text-sm">{uc.title}</h3>
             <p className="text-xs text-ink-faint mt-1">{uc.desc}</p>
           </div>
@@ -77,7 +78,7 @@ export default function WidgetsPage() {
               </code>
             </div>
             <p className="mt-3 text-xs text-ink-faint">
-              Paste the whole snippet — the small credit line below the calculator is a normal link that keeps the widget free. The calculator updates automatically when rates change.
+              Paste the whole snippet: the small credit line below the calculator is a normal link that keeps the widget free. The calculator updates automatically when rates change.
             </p>
           </section>
         ))}
@@ -87,7 +88,7 @@ export default function WidgetsPage() {
       <div className="mt-10 rounded-2xl border border-amber-200 dark:border-amber-800 bg-amber-50 dark:bg-amber-950/20 p-6 text-sm text-amber-900 dark:text-amber-200">
         <h2 className="font-semibold mb-2">Widget terms of use</h2>
         <ul className="space-y-1 list-disc list-inside">
-          <li>Free to use on any website - personal, commercial, or nonprofit.</li>
+          <li>Free to use on any website, personal, commercial, or nonprofit.</li>
           <li>Do not modify the widget source or remove the CoinMind attribution.</li>
           <li>Do not embed on pages that mislead users about the widget&apos;s origin.</li>
           <li>Widgets are provided as-is; CoinMind is not liable for downstream use.</li>

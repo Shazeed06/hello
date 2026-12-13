@@ -231,7 +231,7 @@ h4 {
 /* in the components layer so that pt-* / pb-* on a section can tighten it */
 @layer components { .section-pad { padding-top: clamp(3rem, 6vw, 6rem); padding-bottom: clamp(3rem, 6vw, 6rem); } }
 .container-main {
-  max-width: 1200px;
+  max-width: 1320px;
   margin: 0 auto;
   padding-inline: clamp(1rem, 4vw, 1.5rem);
 }
@@ -808,3 +808,77 @@ input[type="range"]::-moz-range-thumb { background: var(--color-gold); border: 3
 
 /* buttons placed inside article text keep their own colour, not the link colour */
 .prose-container a.bg-ink.text-white { color: #fff; }
+
+/* ---------- calculator widget: the two boxes share one height without blank space ---------- */
+@media (min-width: 1024px) {
+  .calc-grid:not(.items-start) > * { display: flex; flex-direction: column; }
+  /* a shorter result panel centres its content */
+  .calc-grid:not(.items-start) > .calc-result { justify-content: center; }
+  /* shorter inputs spread down the box instead of leaving its bottom empty */
+  .calc-grid:not(.items-start) > :not(.calc-result) > [class*="space-y-"] { flex: 1; display: flex; flex-direction: column; justify-content: space-evenly; }
+  /* much longer input lists: the shorter result panel follows the reader instead */
+  .calc-grid.items-start > .calc-result { position: sticky; top: 88px; }
+}
+/* result figures sit two to a row when the panel is wide enough */
+.calc-result div:has(> .stat) { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); column-gap: 24px; }
+.calc-result div:has(> .stat) > * { margin: 0; }
+.calc-result div:has(> .stat) > :not(.stat) { grid-column: 1 / -1; }
+.calc-result .stat { flex-direction: column; align-items: flex-start; justify-content: flex-start; gap: 2px; padding: 10px 0; border-width: 1px 0 0; }
+
+/* ---------- formulas: large figures, stacked fractions, a legend ---------- */
+.formula { margin: 1.25rem 0; padding: 1.5rem 1.25rem; border-radius: var(--radius-card); background: #fdf8ea; border: 1px solid #f5e3ae; color: var(--color-ink); }
+.formula::before { content: "Formula" / ""; display: block; text-align: center; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--color-gold-ink); margin-bottom: 0.25rem; }
+.formula .formula-line { margin: 0; padding: 0.75rem 0; text-align: center; font-size: clamp(1.0625rem, 0.9rem + 0.7vw, 1.4rem); font-weight: 600; line-height: 2; color: var(--color-ink); overflow-wrap: anywhere; }
+.formula .formula-line + .formula-line { border-top: 1px dashed #e8d08a; }
+.formula-name { color: var(--color-gold-ink); font-weight: 800; }
+.formula-is { padding-inline: 0.25rem; color: var(--color-ink-faint); }
+.formula sup { font-size: 0.66em; line-height: 0; }
+.frac { display: inline-flex; flex-direction: column; align-items: stretch; vertical-align: middle; margin-inline: 0.3em; text-align: center; line-height: 1.6; max-width: 100%; }
+.frac > span:not(.sr-only) { padding-inline: 0.4em; }
+.frac > span:not(.sr-only) ~ span:not(.sr-only) { border-top: 2px solid currentColor; }
+.formula-where { display: grid; gap: 0.625rem; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); margin: 1rem 0 0; }
+.formula-where > div { display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; border-radius: 14px; background: #fff; }
+.formula-where dt { display: grid; place-items: center; flex: none; width: 34px; height: 34px; border-radius: 50%; background: var(--color-ink); color: var(--color-gold); font-weight: 700; }
+.formula-where dd { margin: 0; font-size: 0.875rem; line-height: 1.4; color: var(--color-ink-soft); }
+
+/* cards inside long text keep their own tight spacing and sizes */
+.prose-container .not-prose p { margin-bottom: 0; line-height: 1.55; font-size: 1rem; }
+.prose-container .not-prose p.eyebrow { font-size: 0.75rem; }
+.prose-container .not-prose p.text-xs { font-size: 0.875rem; }
+/* sidebar headings stay sidebar sized */
+aside h2.text-lg { font-size: 1.125rem; letter-spacing: -0.01em; }
+
+/* ---------- soft scroll motion (components/motion/SoftScroll.tsx) ---------- */
+.scroll-progress { position: fixed; inset: 0 0 auto 0; z-index: 60; height: 3px; background: var(--color-gold); transform-origin: left; transform: scaleX(0); pointer-events: none; }
+@supports (animation-timeline: scroll()) {
+  .scroll-progress { animation: scroll-progress linear both; animation-timeline: scroll(root); }
+}
+@keyframes scroll-progress { to { transform: scaleX(1); } }
+
+[data-reveal] { transition: opacity 0.8s ease, translate 1s cubic-bezier(0.16, 1, 0.3, 1); transition-delay: var(--reveal-delay, 0ms); }
+[data-reveal="wait"] { opacity: 0; translate: 0 36px; }
+[data-reveal] img { transition: scale 1.5s cubic-bezier(0.16, 1, 0.3, 1); }
+[data-reveal="wait"] img { scale: 1.08; }
+
+/* The top of each page settles into place. Movement only, so text paints at once. */
+@media (prefers-reduced-motion: no-preference) {
+  main h1, main h1 ~ * { animation: settle 0.9s cubic-bezier(0.16, 1, 0.3, 1) backwards; }
+  main h1 ~ * { animation-delay: 0.08s; }
+}
+@keyframes settle { from { translate: 0 18px; } }
+
+@media print { [data-reveal] { opacity: 1 !important; translate: none !important; } }
+
+/* Line icons: thin black strokes, no fills. They draw themselves on hover. */
+.calc-ic { overflow: visible; }
+.calc-ic * { fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; }
+.lucide { stroke-width: 1.4; }
+@media (prefers-reduced-motion: no-preference) {
+  a:hover .calc-ic *,
+  a:focus-visible .calc-ic * { stroke-dasharray: 1; animation: calc-draw 0.9s cubic-bezier(0.4, 0, 0.2, 1) both; }
+  [data-reveal="in"] .calc-ic * { stroke-dasharray: 1; animation: calc-draw 1.2s cubic-bezier(0.4, 0, 0.2, 1) both; }
+}
+@keyframes calc-draw {
+  from { stroke-dashoffset: 1; }
+  to { stroke-dashoffset: 0; }
+}

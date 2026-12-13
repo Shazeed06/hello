@@ -38,7 +38,7 @@ export const affiliateOffers: Record<string, AffiliateOffer> = {
   },
   insurance: {
     href: "",
-    label: "Protect your family - compare term insurance",
+    label: "Protect your family: compare term insurance",
     blurb: "Compare high-cover, low-premium term plans from leading insurers.",
     cta: "Compare plans",
   },

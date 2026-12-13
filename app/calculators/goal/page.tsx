@@ -1,11 +1,12 @@
 import { calcMeta } from "@/lib/seo";
 import CalcPage from "@/components/calc/CalcPage";
 import GoalCalculator from "@/components/calc/GoalCalculator";
+import { Formula, Eq, Frac, Pow } from "@/components/calc/Formula";
 
 export const metadata = calcMeta(
   "goal",
-  "Goal SIP Calculator India - How Much to Save for Any Goal",
-  "Calculate the monthly SIP needed to reach any financial goal - ₹25L, ₹50L, ₹1 Crore, child education, home, car - adjusted for inflation."
+  "Goal SIP Calculator India: How Much to Save for Any Goal",
+  "Calculate the monthly SIP needed to reach any financial goal, ₹25L, ₹50L, ₹1 Crore, child education, home, car, adjusted for inflation."
 );
 
 export default function Page() {
@@ -13,14 +14,14 @@ export default function Page() {
     <CalcPage
       slug="goal"
       title="Financial Goal Calculator"
-      subtitle="Find the monthly investment needed to reach any goal - house, education, car, or any target amount."
+      subtitle="Find the monthly investment needed to reach any goal, house, education, car, or any target amount."
       calculator={<GoalCalculator />}
       sources={[
-        { label: "SEBI - Investor Education and Protection Fund", href: "https://investor.sebi.gov.in" },
-        { label: "Reserve Bank of India - Inflation Series", href: "https://www.rbi.org.in" },
-        { label: "AMFI - Mutual Fund SIP Data", href: "https://www.amfiindia.com" },
+        { label: "SEBI: Investor Education and Protection Fund", href: "https://investor.sebi.gov.in" },
+        { label: "Reserve Bank of India: Inflation Series", href: "https://www.rbi.org.in" },
+        { label: "AMFI: Mutual Fund SIP Data", href: "https://www.amfiindia.com" },
       ]}
-      intro="Every financial goal - whether it is a house down payment, a child's college education, a wedding, a dream car, or simply building ₹1 crore - can be broken down into a specific monthly investment. This goal-based SIP calculator does exactly that: you tell it the target amount and time horizon, and it tells you the monthly SIP needed, adjusted for inflation if you want. It also accounts for what you have already saved towards the goal, so you only need to invest the remaining amount."
+      intro="Every financial goal, whether it is a house down payment, a child's college education, a wedding, a dream car, or simply building ₹1 crore, can be broken down into a specific monthly investment. This goal-based SIP calculator does exactly that: you tell it the target amount and time horizon, and it tells you the monthly SIP needed, adjusted for inflation if you want. It also accounts for what you have already saved towards the goal, so you only need to invest the remaining amount."
       how={{
         heading: "How the goal SIP is calculated",
         body: (
@@ -28,21 +29,21 @@ export default function Page() {
             <p>
               First, if inflation adjustment is on, the goal amount is grown to its future equivalent:
             </p>
-            <p className="rounded-xl bg-paper-2 px-4 py-3 font-mono text-sm text-ink">
-              Adjusted Goal = Goal × (1 + inflation)^years
-            </p>
+            <Formula>
+              <Eq name="Adjusted Goal">Goal × (1 + inflation)<Pow>years</Pow></Eq>
+            </Formula>
             <p>
               Any existing savings towards this goal are compounded at the expected return to get their future value, which is subtracted from the adjusted goal:
             </p>
-            <p className="rounded-xl bg-paper-2 px-4 py-3 font-mono text-sm text-ink">
-              Remaining Target = Adjusted Goal − FV(current savings)
-            </p>
+            <Formula>
+              <Eq name="Remaining Target">Adjusted Goal − FV(current savings)</Eq>
+            </Formula>
             <p>
               Finally, the monthly SIP that accumulates to the remaining target is found using the future value of an annuity formula:
             </p>
-            <p className="rounded-xl bg-paper-2 px-4 py-3 font-mono text-sm text-ink">
-              Monthly SIP = Remaining Target × r / [(1+r)^n − 1] / (1+r)
-            </p>
+            <Formula>
+              <Eq name="Monthly SIP"><Frac top="Remaining Target × r" bottom={<>(1+r)<Pow>n</Pow> − 1</>} /> ÷ (1+r)</Eq>
+            </Formula>
             <p>
               where r is the monthly interest rate and n is the number of months.
             </p>
@@ -60,15 +61,15 @@ export default function Page() {
         },
         {
           q: "Can this calculator be used for child education planning?",
-          a: "Yes - enter the estimated education cost today, set the time horizon to when your child will start college, and turn on inflation adjustment with 8-10% (education inflation is higher than CPI). This gives you the monthly SIP to start today.",
+          a: "Yes: enter the estimated education cost today, set the time horizon to when your child will start college, and turn on inflation adjustment with 8-10% (education inflation is higher than CPI). This gives you the monthly SIP to start today.",
         },
         {
           q: "What if my goal amount itself keeps changing?",
-          a: "That is normal - particularly for real estate. The inflation adjustment feature handles this: it grows your nominal goal at the inflation rate you specify, which approximates how the goal's cost grows over time.",
+          a: "That is normal: particularly for real estate. The inflation adjustment feature handles this: it grows your nominal goal at the inflation rate you specify, which approximates how the goal's cost grows over time.",
         },
         {
           q: "Can I use a step-up SIP instead of a fixed SIP?",
-          a: "This calculator uses a fixed monthly SIP. For a step-up SIP (where you increase the amount each year), use our Step-Up SIP Calculator - the required starting SIP amount will be lower.",
+          a: "This calculator uses a fixed monthly SIP. For a step-up SIP (where you increase the amount each year), use our Step-Up SIP Calculator, the required starting SIP amount will be lower.",
         },
       ]}
       extra={
@@ -95,7 +96,7 @@ export default function Page() {
             </table>
           </div>
           <p className="mt-4 text-sm text-ink-faint">
-            Notice how time does the heavy lifting: reaching ₹1 crore needs about ₹43,000 a month over 10 years but only ₹10,000 a month over 20 years — roughly a quarter as much — because compounding has longer to work. Figures assume investing at the start of each month; equity returns are not guaranteed, so treat 12% as a planning assumption, not a promise.
+            Notice how time does the heavy lifting: reaching ₹1 crore needs about ₹43,000 a month over 10 years but only ₹10,000 a month over 20 years, roughly a quarter as much, because compounding has longer to work. Figures assume investing at the start of each month; equity returns are not guaranteed, so treat 12% as a planning assumption, not a promise.
           </p>
         </div>
       }

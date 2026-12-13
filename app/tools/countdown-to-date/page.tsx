@@ -5,7 +5,7 @@ import CountdownToDate from "@/components/tools/CountdownToDate";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "Countdown to Date - Live Days, Hours & Seconds" },
+  title: { absolute: "Countdown to Date: Live Days, Hours & Seconds" },
   description:
     "Free live countdown timer to any date and time. See the days, hours, minutes and seconds remaining until New Year, a birthday or your next big event.",
   alternates: { canonical: "/tools/countdown-to-date" },
@@ -14,9 +14,9 @@ export const metadata: Metadata = {
     type: "website",
     siteName: site.name,
     url: `${site.url}/tools/countdown-to-date`,
-    title: "Countdown to Date - Live Days, Hours & Seconds",
+    title: "Countdown to Date: Live Days, Hours & Seconds",
     description:
-      "Pick any date and time and watch a live countdown of the days, hours, minutes and seconds remaining - free and private in your browser.",
+      "Pick any date and time and watch a live countdown of the days, hours, minutes and seconds remaining, free and private in your browser.",
     locale: "en_IN",
     images: [
       {

@@ -5,17 +5,17 @@ import { ToolPageLayout } from "@/components/ToolPageLayout";
 
 export const metadata: Metadata = {
   robots: { index: false, follow: true },
-  title: { absolute: "Image Converter - JPG, PNG & WebP Online Free" },
+  title: { absolute: "Image Converter: JPG, PNG & WebP Online Free" },
   description:
-    "Free online image converter. Convert between JPG, PNG and WebP instantly. 100% private - images are converted in your browser, never uploaded.",
+    "Free online image converter. Convert between JPG, PNG and WebP instantly. 100% private: images are converted in your browser, never uploaded.",
   alternates: { canonical: "/tools/image-converter" },
   openGraph: {
     type: "website",
     siteName: site.name,
     url: "https://coinmind.in/tools/image-converter",
-    title: "Image Converter - JPG, PNG & WebP Online Free",
+    title: "Image Converter: JPG, PNG & WebP Online Free",
     description:
-      "Convert images between JPG, PNG and WebP instantly. 100% private - your images never leave your browser.",
+      "Convert images between JPG, PNG and WebP instantly. 100% private: your images never leave your browser.",
     locale: "en_IN",
     images: [
       {

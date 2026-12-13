@@ -49,7 +49,7 @@ export const itrSeasonGuide: Post[] = [
     slug: "itr-refund-status-meaning",
     title: "ITR Refund Status Meanings: What Each One Actually Tells You",
     excerpt:
-      "Refund awaited, under processing, processed with no demand no refund - what every ITR refund status means, how long each lasts, and when to act.",
+      "Refund awaited, under processing, processed with no demand no refund, what every ITR refund status means, how long each lasts, and when to act.",
     category: "Tax",
     readMinutes: 9,
     date: "Jul 24, 2026",

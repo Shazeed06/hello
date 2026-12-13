@@ -2,9 +2,10 @@ import { calcMeta } from "@/lib/seo";
 import { calculators } from "@/lib/data";
 import SwpCalculator from "@/components/calc/SwpCalculator";
 import CalcPage from "@/components/calc/CalcPage";
+import { Formula, Eq } from "@/components/calc/Formula";
 
 const CALC = calculators.find((c) => c.slug === "swp")!;
-export const metadata = calcMeta("swp", CALC.title + " - Systematic Withdrawal Plan", CALC.blurb);
+export const metadata = calcMeta("swp", CALC.title + ": Systematic Withdrawal Plan", CALC.blurb);
 
 export default function Page() {
   return (
@@ -23,9 +24,9 @@ export default function Page() {
               This calculator runs the following two steps for every month of your
               plan:
             </p>
-            <p className="rounded-xl bg-paper-2 px-4 py-3 font-mono text-sm text-ink">
-              balance = balance × (1 + annualRate/12/100) − monthlyWithdrawal
-            </p>
+            <Formula>
+              <Eq name="balance">balance × (1 + annualRate/12/100) − monthlyWithdrawal</Eq>
+            </Formula>
             <p>
               Each month your remaining balance first earns one month of return
               (the annual rate divided by 12), and then your fixed withdrawal is

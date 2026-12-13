@@ -3,7 +3,7 @@ import HubPage from "@/components/HubPage";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "Budgeting & Money Management India - Free Budget Planner & Guides" },
+  title: { absolute: "Budgeting & Money Management India: Free Budget Planner & Guides" },
   description: "Take control of your money. Free budget planner, 50/30/20 rule guide, expense tracking, emergency fund calculator, and money management tips for India.",
   alternates: { canonical: `${site.url}/budgeting` },
   openGraph: {
@@ -11,13 +11,13 @@ export const metadata: Metadata = {
     locale: "en_IN",
     url: `${site.url}/budgeting`,
     siteName: "CoinMind",
-    title: "Budgeting & Money Management India - Free Budget Planner & Guides",
+    title: "Budgeting & Money Management India: Free Budget Planner & Guides",
     description: "Take control of your money. Free budget planner, 50/30/20 rule guide, expense tracking, emergency fund calculator, and money management tips for India.",
     images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "CoinMind" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Budgeting & Money Management India - Free Budget Planner & Guides",
+    title: "Budgeting & Money Management India: Free Budget Planner & Guides",
     description: "Take control of your money. Free budget planner, 50/30/20 rule guide, expense tracking, emergency fund calculator, and money management tips for India.",
     images: ["/opengraph-image"],
   },

@@ -64,7 +64,7 @@ export default function TwitterImage() {
             color: "#5b5b64",
           }}
         >
-          <span>⚡ SIP • EMI • Tax • FD • PPF • NPS</span>
+          <span>SIP • EMI • Tax • FD • PPF • NPS</span>
         </div>
       </div>
     ),

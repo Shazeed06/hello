@@ -5,7 +5,7 @@ import NumberToWords from "@/components/tools/NumberToWords";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "Number to Words Converter - Rupees, Lakh & Crore" },
+  title: { absolute: "Number to Words Converter: Rupees, Lakh & Crore" },
   description:
     "Free number to words converter for the Indian (Lakh, Crore) and International (Million, Billion) systems. Spell amounts as Rupees or Dollars. 100% private.",
   alternates: { canonical: "/tools/number-to-words" },
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     type: "website",
     siteName: site.name,
     url: `${site.url}/tools/number-to-words`,
-    title: "Number to Words Converter - Rupees, Lakh & Crore",
+    title: "Number to Words Converter: Rupees, Lakh & Crore",
     description:
       "Convert any number into words in the Indian or International system, with optional Rupees and Dollars currency wording. Runs entirely in your browser.",
     locale: "en_IN",

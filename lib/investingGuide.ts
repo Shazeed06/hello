@@ -9,7 +9,7 @@ export const investingGuide: Post[] = [
     slug: "how-to-start-investing-in-india",
     title: "How to Start Investing in India: A Beginner's Guide",
     excerpt:
-      "A simple, step-by-step guide to start investing in India in 2026 - KYC, your first SIP, choosing a fund, how much to invest, and mistakes to avoid.",
+      "A simple, step-by-step guide to start investing in India in 2026: KYC, your first SIP, choosing a fund, how much to invest, and mistakes to avoid.",
     category: "Investing",
     readMinutes: 10,
     date: "Jul 19, 2026",

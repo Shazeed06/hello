@@ -116,7 +116,7 @@ export default function Page() {
         </section>
       )}
 
-      <div className="sticky top-16 sm:top-20 z-40 bg-white/80 backdrop-blur-md border-b border-border">
+      <div className="sticky top-16 lg:top-[72px] z-40 bg-white border-b border-border">
         <div className="container-main py-3 space-y-2">
           <div className="relative">
             <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-text-muted" />
@@ -135,7 +135,7 @@ export default function Page() {
                 type="button"
                 aria-pressed={activeCat === cat}
                 onClick={() => { setActiveCat(cat); setPage(1); }}
-                className={`whitespace-nowrap rounded-pill px-3 py-1.5 text-sm font-medium transition-colors ${
+                className={`shrink-0 whitespace-nowrap rounded-pill px-3 py-1.5 text-sm font-medium transition-colors ${
                   activeCat === cat
                     ? "bg-brand text-white"
                     : "bg-bg-alt text-text-muted hover:text-text border border-border"

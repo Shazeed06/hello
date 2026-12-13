@@ -23,15 +23,15 @@ CoinMind (https://coinmind.in) provides Indian personal finance calculators, FY 
 
 ## Original Rate Histories & Research Data (Primary Citation Datasets)
 
-- [RBI Repo Rate History (2000–2026)](https://coinmind.in/research/rbi-repo-rate-history): Complete chronological table of RBI Monetary Policy repo rate changes and home loan impact.
-- [EPF Interest Rate History (1952–2026)](https://coinmind.in/research/epf-rate-history): Historical EPFO Provident Fund interest rates declared by the Government of India.
-- [PPF Interest Rate History (1968–2026)](https://coinmind.in/research/ppf-rate-history): Complete Public Provident Fund historical interest rate table by quarter/year.
+- [RBI Repo Rate History (2000-2026)](https://coinmind.in/research/rbi-repo-rate-history): Complete chronological table of RBI Monetary Policy repo rate changes and home loan impact.
+- [EPF Interest Rate History (1952-2026)](https://coinmind.in/research/epf-rate-history): Historical EPFO Provident Fund interest rates declared by the Government of India.
+- [PPF Interest Rate History (1968-2026)](https://coinmind.in/research/ppf-rate-history): Complete Public Provident Fund historical interest rate table by quarter/year.
 - [Income Tax Slabs History in India](https://coinmind.in/research/income-tax-slabs-history): Historical Indian income tax slabs from 1991 through FY 2026-27.
 
 ## Programmatic Salary & Credit Guides
 
-- [In-Hand Salary Matrix (3 LPA – 100 LPA)](https://coinmind.in/in-hand-salary/12-lpa): Detailed monthly take-home, PF, gratuity, and FY 2026-27 tax breakdown across salary bands (e.g., `/in-hand-salary/17.5-lpa`, `/in-hand-salary/18.5-lpa`, `/in-hand-salary/48-lpa`).
-- [CIBIL & Credit Score Hub + 90-Day Simulator](https://coinmind.in/credit-score): RBI-licensed credit bureau scoring weights, 300–900 range table, and interactive score boost simulator.
+- [In-Hand Salary Matrix (3 LPA to 100 LPA)](https://coinmind.in/in-hand-salary/12-lpa): Detailed monthly take-home, PF, gratuity, and FY 2026-27 tax breakdown across salary bands (e.g., `/in-hand-salary/17.5-lpa`, `/in-hand-salary/18.5-lpa`, `/in-hand-salary/48-lpa`).
+- [CIBIL & Credit Score Hub + 90-Day Simulator](https://coinmind.in/credit-score): RBI-licensed credit bureau scoring weights, 300 to 900 range table, and interactive score boost simulator.
 - [Finance & AI Glossary](https://coinmind.in/glossary): 100+ plain-English definitions including [Credit Score](https://coinmind.in/glossary/credit-score), [New Tax Regime](https://coinmind.in/glossary/new-tax-regime), [ULIP](https://coinmind.in/glossary/ulip), and [SIP](https://coinmind.in/glossary/sip-full-form).
 
 ## Comparisons & Market Trackers

@@ -274,7 +274,7 @@ export default function GpaCalculator() {
           </p>
         ) : (
           <p className="mt-1 font-display text-5xl font-600 text-ink-faint leading-none">
-            -
+            N/A
           </p>
         )}
         <p className="mt-3 text-sm text-ink-soft">
@@ -328,7 +328,7 @@ export default function GpaCalculator() {
               Percentage
             </p>
             <p className="mt-0.5 font-display text-2xl font-600 text-forest tabular-nums">
-              {Number.isFinite(percentage) ? `${percentage.toFixed(2)}%` : "-"}
+              {Number.isFinite(percentage) ? `${percentage.toFixed(2)}%` : "N/A"}
             </p>
           </div>
         </div>

@@ -5,7 +5,7 @@ import UrlEncodeTool from "@/components/tools/UrlEncodeTool";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "URL Encode & Decode - Free Online Tool" },
+  title: { absolute: "URL Encode & Decode: Free Online Tool" },
   description:
     "Free online URL encoder and decoder. Percent-encode query values and whole URLs with encodeURIComponent or encodeURI, and decode them back.",
   alternates: { canonical: "/tools/url-encode-decode" },
@@ -14,9 +14,9 @@ export const metadata: Metadata = {
     type: "website",
     siteName: site.name,
     url: "https://coinmind.in/tools/url-encode-decode",
-    title: "URL Encode & Decode - Free Online Tool",
+    title: "URL Encode & Decode: Free Online Tool",
     description:
-      "Percent-encode and decode URLs and query strings with encodeURIComponent or encodeURI. 100% private - your text never leaves your browser.",
+      "Percent-encode and decode URLs and query strings with encodeURIComponent or encodeURI. 100% private: your text never leaves your browser.",
     locale: "en_IN",
     images: [
       {
@@ -51,7 +51,7 @@ const faqs = [
     a: "encodeURIComponent and encodeURI turn a space into %20. Note that the older application/x-www-form-urlencoded style used in form submissions encodes a space as a plus sign instead. This tool follows the modern %20 behaviour used in URLs.",
   },
   {
-    q: "Why are characters like - _ . ~ left unencoded?",
+    q: "Why are characters like: _ . ~ left unencoded?",
     a: "Those are the unreserved characters defined by the URL standard, and alongside letters and digits they are always safe in a link, so escaping them would only make the result longer and harder to read. encodeURIComponent also leaves the legacy marks ! * ' ( ) alone. Everything else, including spaces, ampersands and non-ASCII text, gets percent-encoded.",
   },
   {

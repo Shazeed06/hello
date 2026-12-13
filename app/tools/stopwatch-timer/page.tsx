@@ -5,18 +5,18 @@ import StopwatchTimer from "@/components/tools/StopwatchTimer";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "Online Stopwatch & Countdown Timer - Free Tool" },
+  title: { absolute: "Online Stopwatch & Countdown Timer: Free Tool" },
   description:
-    "Free online stopwatch and countdown timer. Time laps with a precise stopwatch, or set a countdown timer with an alarm beep - all in your browser.",
+    "Free online stopwatch and countdown timer. Time laps with a precise stopwatch, or set a countdown timer with an alarm beep, all in your browser.",
   alternates: { canonical: "/tools/stopwatch-timer" },
   robots: { index: false, follow: true },
   openGraph: {
     type: "website",
     siteName: site.name,
     url: `${site.url}/tools/stopwatch-timer`,
-    title: "Online Stopwatch & Countdown Timer - Free Tool",
+    title: "Online Stopwatch & Countdown Timer: Free Tool",
     description:
-      "A precise stopwatch with lap times plus a countdown timer with an alarm - free, private and instant, right in your browser.",
+      "A precise stopwatch with lap times plus a countdown timer with an alarm, free, private and instant, right in your browser.",
     locale: "en_IN",
     images: [
       {

@@ -6,7 +6,7 @@ import { site } from "@/lib/site";
 // /manifest.webmanifest and auto-injects <link rel="manifest">.
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: `${site.name} - Free finance calculators, tools & AI`,
+    name: `${site.name}: Free finance calculators, tools & AI`,
     short_name: site.name,
     description: site.description,
     start_url: "/",

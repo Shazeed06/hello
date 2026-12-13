@@ -24,7 +24,7 @@ export default function NscCalculator() {
   const sym = currencyMeta[currency].symbol;
 
   return (
-    <div className="grid lg:grid-cols-[1fr_0.85fr] gap-6">
+    <div className="calc-grid grid lg:grid-cols-[1fr_0.85fr] gap-6">
       <div className="rounded-2xl border border-line bg-card p-6 sm:p-7">
         <div className="flex items-center justify-between gap-4 flex-wrap">
           <h2 className="font-display text-xl text-ink">Certificate details</h2>
@@ -59,7 +59,7 @@ export default function NscCalculator() {
           Maturity value
         </p>
         <p className="mt-1 font-display text-4xl font-600 text-forest break-words">
-          {valid ? formatCurrency(maturity, currency) : "-"}
+          {valid ? formatCurrency(maturity, currency) : "N/A"}
         </p>
         <p className="mt-1 text-sm text-ink-faint">after {TERM_YEARS} years</p>
 
@@ -78,17 +78,17 @@ export default function NscCalculator() {
         <div className="mt-6">
           <Stat
             label="Invested amount"
-            value={valid ? formatCurrency(principal, currency) : "-"}
+            value={valid ? formatCurrency(principal, currency) : "N/A"}
             accent="ink"
           />
           <Stat
             label="Total interest"
-            value={valid ? formatCurrency(interest, currency) : "-"}
+            value={valid ? formatCurrency(interest, currency) : "N/A"}
             accent="brass"
           />
           <Stat
             label="Maturity value"
-            value={valid ? formatCurrency(maturity, currency) : "-"}
+            value={valid ? formatCurrency(maturity, currency) : "N/A"}
             accent="forest"
           />
         </div>

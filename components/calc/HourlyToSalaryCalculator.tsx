@@ -28,7 +28,7 @@ export default function HourlyToSalaryCalculator() {
   const valid = Number.isFinite(wage) && wage > 0;
 
   return (
-    <div className="grid lg:grid-cols-[1fr_0.85fr] gap-6">
+    <div className="calc-grid grid lg:grid-cols-[1fr_0.85fr] gap-6">
       <div className="rounded-2xl border border-line bg-card p-6 sm:p-7">
         <div className="flex items-center justify-between gap-4 flex-wrap">
           <h2 className="font-display text-xl text-ink">Pay details</h2>
@@ -70,29 +70,29 @@ export default function HourlyToSalaryCalculator() {
           Annual salary
         </p>
         <p className="mt-1 font-display text-4xl font-600 text-forest break-words">
-          {valid ? formatCurrency(annual, currency) : "-"}
+          {valid ? formatCurrency(annual, currency) : "N/A"}
         </p>
         <p className="mt-1 text-sm text-ink-faint">gross, before tax</p>
 
         <div className="mt-6">
           <Stat
             label="Monthly"
-            value={valid ? formatCurrency(monthly, currency) : "-"}
+            value={valid ? formatCurrency(monthly, currency) : "N/A"}
             accent="forest"
           />
           <Stat
             label="Weekly"
-            value={valid ? formatCurrency(weekly, currency) : "-"}
+            value={valid ? formatCurrency(weekly, currency) : "N/A"}
             accent="brass"
           />
           <Stat
             label="Daily (5-day week)"
-            value={valid ? formatCurrency(daily, currency) : "-"}
+            value={valid ? formatCurrency(daily, currency) : "N/A"}
             accent="ink"
           />
           <Stat
             label="Hourly"
-            value={valid ? formatCurrency(wage, currency) : "-"}
+            value={valid ? formatCurrency(wage, currency) : "N/A"}
             accent="ink"
           />
         </div>

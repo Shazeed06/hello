@@ -2,9 +2,10 @@ import { calcMeta } from "@/lib/seo";
 import { calculators } from "@/lib/data";
 import LumpsumCalculator from "@/components/calc/LumpsumCalculator";
 import CalcPage from "@/components/calc/CalcPage";
+import { Formula, Eq, Pow } from "@/components/calc/Formula";
 
 const CALC = calculators.find((c) => c.slug === "lumpsum")!;
-export const metadata = calcMeta("lumpsum", CALC.title + " - One-Time Investment Returns", CALC.blurb);
+export const metadata = calcMeta("lumpsum", CALC.title + ": One-Time Investment Returns", CALC.blurb);
 
 export default function Page() {
   return (
@@ -19,7 +20,9 @@ export default function Page() {
         body: (
           <>
             <p>The calculator uses the compound growth formula:</p>
-            <p className="rounded-xl bg-paper-2 px-4 py-3 font-mono text-sm text-ink">FV = P × (1 + r)ⁿ</p>
+            <Formula>
+              <Eq name="FV">P × (1 + r)<Pow>n</Pow></Eq>
+            </Formula>
             <p>
               Where <strong>P</strong> is your investment, <strong>r</strong> is the annual return, and <strong>n</strong> is the number of years. Because returns compound, the growth accelerates the longer you stay invested.
             </p>

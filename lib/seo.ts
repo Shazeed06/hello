@@ -86,31 +86,31 @@ export function toolMeta(slug: string, title: string, desc: string): Metadata {
 // ----------------------- STATIC PAGES -----------------------
 
 export const ABOUT = mk("/about", {
-  title: "About CoinMind - Free Finance Calculators & AI Tool Reviews",
+  title: "About CoinMind: Free Finance Calculators & AI Tool Reviews",
   desc: "CoinMind is built by Sahil (CA Final candidate) to make financial calculators, planning tools, and AI reviews genuinely free. No sign-up, no upsell, no jargon.",
   keywords: ["about CoinMind", "free finance calculators", "Sahil", "personal finance India", "finance tools"],
 });
 
 export const CALCULATORS = mk("/calculators", {
-  title: "Free Financial Calculators India - SIP, EMI, Tax & More",
+  title: "Free Financial Calculators India: SIP, EMI, Tax & More",
   desc: "Free financial calculators for India: SIP, EMI, income tax, FD, PPF, NPS, retirement, GST and more. Instant, private, works in INR, USD and GBP. No sign-up.",
   keywords: ["financial calculators", "free calculators India", "SIP calculator", "EMI calculator", "income tax calculator", "investment calculator", "retirement calculator"],
 });
 
 export const NEWS = mk("/news", {
-  title: "Finance & AI News - Plain-English Explainers",
+  title: "Finance & AI News: Plain-English Explainers",
   desc: "Original, plain-English explainers of the finance and AI news that matters. Updated by CoinMind's editorial team.",
   keywords: ["finance news", "AI news", "personal finance explainers", "market updates India", "AI developments"],
 });
 
 export const BLOG = mk("/blog", {
-  title: "Personal Finance & AI Blog - Guides, Comparisons & How-Tos",
+  title: "Personal Finance & AI Blog: Guides, Comparisons & How-Tos",
   desc: "Personal finance and AI guides written for India: investing, mutual funds, income tax, credit scores, side income and AI tools. Jargon-free, updated regularly.",
   keywords: ["personal finance guides", "investing tips India", "mutual funds guide", "tax saving tips", "AI guides", "money management"],
 });
 
 export const GLOSSARY = mk("/glossary", {
-  title: "Finance Glossary - Investing, Tax & AI Terms Explained",
+  title: "Finance Glossary: Investing, Tax & AI Terms Explained",
   desc: "Finance glossary in plain English. Look up SIP, EMI, CAGR, LTCG, NAV, XIRR and AI terms like LLM and neural network, each with an example and a calculator link.",
   keywords: ["finance glossary", "AI glossary", "finance terms", "SIP meaning", "EMI meaning", "CAGR explained", "AI terms"],
 });
@@ -118,13 +118,13 @@ export const GLOSSARY = mk("/glossary", {
 // "best free ai tools directory" is one of this page's highest-impression
 // queries in GSC, so the title says both "free" and "directory" outright.
 export const AI_TOOLS = mk("/ai-tools", {
-  title: "Best Free AI Tools 2026 - Directory, Pricing & Reviews",
+  title: "Best Free AI Tools 2026: Directory, Pricing & Reviews",
   desc: "Free directory of 20+ AI tools from the USA, China and India. Compare ChatGPT, Claude, Gemini and DeepSeek on real pricing, strengths and what each is best for.",
   keywords: ["best AI tools", "best free AI tools directory", "AI tools 2026", "AI tools", "ChatGPT vs Claude", "DeepSeek", "AI tools India", "AI tool comparison", "free AI tools"],
 });
 
 export const TOOLS = mk("/tools", {
-  title: "Free Online Tools - PDF, Image, Text, AI & Calculators",
+  title: "Free Online Tools: PDF, Image, Text, AI & Calculators",
   desc: "Free browser tools: merge and split PDFs, compress and convert images, count words, generate passwords and QR codes, plus AI writing tools. No sign-up.",
   keywords: ["free online tools", "resume builder", "PDF tools", "image compressor", "free utilities", "browser tools"],
 });
@@ -133,7 +133,7 @@ export const TOOLS = mk("/tools", {
 // moves into the title rather than sitting only in the description.
 export const RESUME: Metadata = {
   ...mk("/resume-builder", {
-    title: "Free Resume Builder - ATS CV Maker, No Sign-Up",
+    title: "Free Resume Builder: ATS CV Maker, No Sign-Up",
     desc: "Build an ATS-friendly resume in minutes, free. Live A4 preview, one-click PDF download, no sign-up and no watermark. Works entirely in your browser.",
     keywords: ["free resume builder", "free CV maker no sign up", "CV maker", "resume template", "ATS resume", "biodata maker", "resume PDF", "online resume creator"],
   }),
@@ -141,7 +141,7 @@ export const RESUME: Metadata = {
 };
 
 export const NOT_FOUND: Metadata = {
-  title: { absolute: "404 - Page Not Found · CoinMind" },
+  title: { absolute: "404: Page Not Found · CoinMind" },
   description: "The page you are looking for does not exist or has been moved. Browse calculators, tools, or guides to find what you need.",
   robots: { index: false, follow: true },
 };
@@ -149,4 +149,4 @@ export const NOT_FOUND: Metadata = {
 // ----------------------- TOOL PAGES -----------------------
 // Every other /tools/* page builds its metadata inline with toolMeta().
 
-export const TOOL_COMPRESS = toolMeta("compress-image", "Compress Image - Shrink JPG, PNG & WebP Free", "Free online image compressor. Reduce JPG, PNG, and WebP file sizes without losing quality. Works in your browser. Nothing is uploaded.");
+export const TOOL_COMPRESS = toolMeta("compress-image", "Compress Image: Shrink JPG, PNG & WebP Free", "Free online image compressor. Reduce JPG, PNG, and WebP file sizes without losing quality. Works in your browser. Nothing is uploaded.");

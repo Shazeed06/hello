@@ -9,7 +9,7 @@ import FaqAccordion from "@/components/FaqAccordion";
 export const revalidate = 3600; // 1 hour background revalidation
 
 export const metadata: Metadata = {
-  title: { absolute: "Gold Rate Today in India - 22K & 24K Price by City (2026)" },
+  title: { absolute: "Gold Rate Today in India: 22K & 24K Price by City (2026)" },
   description: "Live 22K and 24K gold rates today across major Indian cities: Mumbai, Delhi, Chennai, Bengaluru. Price per gram and 10g, trends, and buying guide.",
   alternates: { canonical: `${site.url}/gold-rate` },
   openGraph: {
@@ -38,11 +38,11 @@ export default async function Page() {
     },
     {
       q: "How much GST and making charges apply on gold jewellery in India?",
-      a: "A mandatory 3% GST applies on the raw gold metal value, plus 5% GST on jeweller making charges. Jewellery making charges typically range from 8% to 25% (or ₹400–₹1,200 per gram) depending on design complexity.",
+      a: "A mandatory 3% GST applies on the raw gold metal value, plus 5% GST on jeweller making charges. Jewellery making charges typically range from 8% to 25% (or ₹400 to ₹1,200 per gram) depending on design complexity.",
     },
     {
       q: "Why do gold prices vary between Delhi, Mumbai, Pune and Chennai?",
-      a: "Gold rates differ slightly by ₹50–₹500 per 10g across Indian cities due to bullion transport insurance, local jewellers association benchmarks, and state-level supply-demand premiums.",
+      a: "Gold rates differ slightly by ₹50 to ₹500 per 10g across Indian cities due to bullion transport insurance, local jewellers association benchmarks, and state-level supply-demand premiums.",
     },
     {
       q: "How can I verify if 22K gold jewellery is genuine in India?",
@@ -57,7 +57,7 @@ export default async function Page() {
     ]),
     collectionPage(
       "Gold Rate Today in India by City",
-      "Live gold rate today in all major Indian cities — 22K and 24K prices.",
+      "Live gold rate today in all major Indian cities: 22K and 24K prices.",
       GOLD_CITIES.map((c) => ({ name: `Gold Rate in ${c.name}`, url: `/gold-rate/${c.slug}` }))
     ),
     faqPage(faqs),
@@ -109,7 +109,7 @@ export default async function Page() {
 
       {/* City grid */}
       <section className="mt-10">
-        <h2 className="font-display text-xl text-ink mb-5">Gold rate by city — 22K per 10g</h2>
+        <h2 className="font-display text-xl text-ink mb-5">Gold rate by city: 22K per 10g</h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
           {GOLD_CITIES.map((c) => {
             const r = computeCityRates(rateResult.price24K_10g, c.adj24K);
@@ -143,7 +143,7 @@ export default async function Page() {
       <section className="mt-12 rounded-2xl border border-line bg-paper-2 p-6">
         <h2 className="font-display text-lg text-ink">About gold rates in India</h2>
         <p className="mt-3 text-sm text-ink-soft leading-relaxed">
-          Gold rates in India are derived from the international spot price (USD per troy ounce) converted to INR and adjusted for city-level premiums. City rates differ by ₹50–₹500 per 10g due to local transportation, demand, and minor state-level factors. The 3% GST is charged by jewellers at the point of sale and is not included in the base rate shown on city pages. Making charges (8–25% for jewellery, 2–5% for coins) are an additional cost.
+          Gold rates in India are derived from the international spot price (USD per troy ounce) converted to INR and adjusted for city-level premiums. City rates differ by ₹50 to ₹500 per 10g due to local transportation, demand, and minor state-level factors. The 3% GST is charged by jewellers at the point of sale and is not included in the base rate shown on city pages. Making charges (8 to 25% for jewellery, 2 to 5% for coins) are an additional cost.
         </p>
         <p className="mt-3 text-sm text-ink-soft leading-relaxed">
           For investment in gold without making charges, consider <Link href="/gold" className="text-forest underline underline-offset-2">Gold ETFs or Sovereign Gold Bonds</Link>. The SGB has been discontinued for new subscriptions but existing bonds still trade on NSE/BSE.
@@ -180,7 +180,7 @@ export default async function Page() {
 
       <p className="mt-8 text-xs text-ink-faint">
         Prices are indicative. Confirm with your jeweller before purchasing. GST and making charges are additional.
-        {rateResult.source === "fallback" ? " (Showing estimated rates — live data temporarily unavailable.)" : ""}
+        {rateResult.source === "fallback" ? " (Showing estimated rates: live data temporarily unavailable.)" : ""}
       </p>
     </div>
   );

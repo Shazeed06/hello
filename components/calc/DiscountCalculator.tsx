@@ -25,7 +25,7 @@ export default function DiscountCalculator() {
   const valid = Number.isFinite(price) && price > 0;
 
   return (
-    <div className="grid lg:grid-cols-[1fr_0.85fr] gap-6">
+    <div className="calc-grid grid lg:grid-cols-[1fr_0.85fr] gap-6">
       <div className="rounded-2xl border border-line bg-card p-6 sm:p-7">
         <div className="flex items-center justify-between gap-4 flex-wrap">
           <h2 className="font-display text-xl text-ink">Sale details</h2>
@@ -58,7 +58,7 @@ export default function DiscountCalculator() {
           Final price
         </p>
         <p className="mt-1 font-display text-4xl font-600 text-forest break-words">
-          {valid ? formatCurrency(finalPrice, currency) : "-"}
+          {valid ? formatCurrency(finalPrice, currency) : "N/A"}
         </p>
         <p className="mt-1 text-sm text-ink-faint">after {pct}% off</p>
 
@@ -77,12 +77,12 @@ export default function DiscountCalculator() {
         <div className="mt-6">
           <Stat
             label="You save"
-            value={valid ? formatCurrency(saved, currency) : "-"}
+            value={valid ? formatCurrency(saved, currency) : "N/A"}
             accent="brass"
           />
           <Stat
             label="Final price"
-            value={valid ? formatCurrency(finalPrice, currency) : "-"}
+            value={valid ? formatCurrency(finalPrice, currency) : "N/A"}
             accent="forest"
           />
           <Stat label="Discount applied" value={`${pct}%`} accent="ink" />

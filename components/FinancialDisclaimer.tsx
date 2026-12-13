@@ -16,7 +16,7 @@ export function FinancialDisclaimer({ type = "general" }: FinancialDisclaimerPro
     // (8px) was tighter than every other icon-plus-text row on the site; gap-3
     // matches AuthorReviewBox.
     <div className="panel flex items-start gap-3 bg-bg-alt p-4 text-xs leading-relaxed text-text-muted">
-      <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0 text-brand" aria-hidden="true" />
+      <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0 text-ink" aria-hidden="true" />
       <span>
         {messages[type]}{" "}
         <Link href="/disclaimer" className="text-brand underline underline-offset-2 decoration-brand/40 transition-colors hover:decoration-brand">Full disclaimer</Link>.

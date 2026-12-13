@@ -48,7 +48,7 @@ export async function generateMetadata({
   const w = WIDGETS[slug];
   if (!w) return {};
   return {
-    title: { absolute: `${w.title} — Free Embeddable Widget · ${site.name}` },
+    title: { absolute: `${w.title}: Free Embeddable Widget · ${site.name}` },
     description: `Free embeddable ${w.title} for India. Add it to your website with one line of code.`,
     // The embed is a bare copy of the real calculator page: keep it out of the
     // index and point the canonical at the full page so link signals consolidate.

@@ -2,19 +2,19 @@ import type { Metadata } from "next";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: `Methodology - How Our Calculators Work · ${site.name}` },
+  title: { absolute: `Methodology: How Our Calculators Work · ${site.name}` },
   description: "Which formulas CoinMind calculators use, the official sources they reference, what is excluded, and when each was last verified.",
   alternates: { canonical: "/methodology" },
   openGraph: {
     locale: "en_IN",
-    title: "Methodology - How Our Calculators Work",
+    title: "Methodology: How Our Calculators Work",
     description: "Which formulas CoinMind calculators use, the official sources they reference, what is excluded, and when each was last verified.",
     url: `${site.url}/methodology`,
     images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: site.name }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Methodology - How Our Calculators Work",
+    title: "Methodology: How Our Calculators Work",
     description: "Which formulas CoinMind calculators use, the official sources they reference, what is excluded, and when each was last verified.",
     images: ["/opengraph-image"],
   },
@@ -23,14 +23,14 @@ export const metadata: Metadata = {
 const METHODS = [
   {
     name: "SIP Calculator",
-    formula: "Future value of annuity: FV = P × [((1+r)^n - 1) / r] × (1+r)",
+    formula: "Future value of annuity: FV = P × [((1+r)^n − 1) / r] × (1+r)",
     source: "Standard financial mathematics; cross-checked against AMFI SIP data",
     excludes: "Exit loads, fund-specific expense ratios, market timing risk",
     lastChecked: "July 2026",
   },
   {
     name: "EMI Calculator",
-    formula: "Reducing-balance EMI formula: EMI = P × r × (1+r)^n / ((1+r)^n - 1)",
+    formula: "Reducing-balance EMI formula: EMI = P × r × (1+r)^n / ((1+r)^n − 1)",
     source: "Standard amortisation formula used by all Indian banks per RBI guidelines",
     excludes: "Processing fees, prepayment penalties, floating rate changes",
     lastChecked: "July 2026",
@@ -38,7 +38,7 @@ const METHODS = [
   {
     name: "Income Tax Calculator",
     formula: "Marginal slab rates per Income Tax Act, Section 87A rebate, standard deduction",
-    source: "Income Tax Department, Government of India - incometaxindia.gov.in",
+    source: "Income Tax Department, Government of India: incometaxindia.gov.in",
     excludes: "Surcharge above ₹50L, marginal relief, professional tax, specific deductions beyond standard",
     lastChecked: "July 2026 (FY 2026-27 slabs)",
   },
@@ -73,7 +73,7 @@ const METHODS = [
   {
     name: "EPF Calculator",
     formula: "Annual compounding on monthly contributions at declared EPF interest rate",
-    source: "EPFO - epfindia.gov.in",
+    source: "EPFO: epfindia.gov.in",
     excludes: "EPS (pension) component, insurance benefits, withdrawal rules",
     lastChecked: "July 2026",
   },

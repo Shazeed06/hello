@@ -60,23 +60,23 @@ const IPO_DETAILS = [
   { label: "Founders", value: "Harshil Mathur & Shashank Kumar" },
   { label: "Headquarters", value: "Bengaluru" },
   { label: "Reported Lead Managers", value: "Axis Capital, Kotak Mahindra Capital, JP Morgan, Citi" },
-  { label: "GMP", value: "No grey market yet - it only forms once dates and a price band exist" },
+  { label: "GMP", value: "No grey market yet: it only forms once dates and a price band exist" },
 ];
 
 const PROS = [
-  "Sits at the centre of Indian digital payments - Razorpay processes online payments for a very large base of businesses, so it grows with UPI and e-commerce rather than against them",
+  "Sits at the centre of Indian digital payments: Razorpay processes online payments for a very large base of businesses, so it grows with UPI and e-commerce rather than against them",
   "Broader than a payment gateway: the business has expanded into business banking, payroll and lending-adjacent products, which diversifies revenue away from pure transaction fees",
-  "Completed its reverse flip back to India (reported May 2025, at a reported ~$150 million tax cost) and converted to a public limited company - the structural homework for a domestic listing is done",
+  "Completed its reverse flip back to India (reported May 2025, at a reported ~$150 million tax cost) and converted to a public limited company, the structural homework for a domestic listing is done",
   "Reported bank line-up is top tier (Axis Capital, Kotak Mahindra Capital, JP Morgan, Citi), which usually signals a serious, near-term process",
   "A reported $5-6 billion target against a $7.5 billion peak private valuation suggests pricing discipline rather than a 2021-style stretch",
 ];
 
 const CONS = [
-  "A confidential DRHP means the public cannot read the financials yet - revenue, profitability and risk factors stay hidden until the RHP, so nobody outside the process can value this properly today",
+  "A confidential DRHP means the public cannot read the financials yet, revenue, profitability and risk factors stay hidden until the RHP, so nobody outside the process can value this properly today",
   "Every number in circulation (issue size, valuation) is a press report, not a filed figure, and reported numbers move",
-  "Indian fintech listings have a mixed record: Paytm has traded well below its issue price since listing, while PB Fintech has done better - the sector does not get an automatic premium",
+  "Indian fintech listings have a mixed record: Paytm has traded well below its issue price since listing, while PB Fintech has done better, the sector does not get an automatic premium",
   "Payments is a thin-margin, highly competitive business, and UPI's zero-MDR regime limits what can be charged on a large share of transactions",
-  "Regulatory dependence is real - payment aggregator licensing and RBI rule changes can reshape the economics",
+  "Regulatory dependence is real: payment aggregator licensing and RBI rule changes can reshape the economics",
   "No dates means no timeline certainty; confidential filings are often used precisely to keep the launch window flexible",
 ];
 
@@ -95,7 +95,7 @@ const FAQS = [
   },
   {
     q: "What does Razorpay actually do?",
-    a: "Razorpay is a Bengaluru-based payments company founded by Harshil Mathur and Shashank Kumar. Its core product lets businesses accept online payments - cards, UPI, netbanking and wallets - through a single integration. It has since expanded into business banking and related financial products for the same customers.",
+    a: "Razorpay is a Bengaluru-based payments company founded by Harshil Mathur and Shashank Kumar. Its core product lets businesses accept online payments, cards, UPI, netbanking and wallets, through a single integration. It has since expanded into business banking and related financial products for the same customers.",
   },
   {
     q: "Why did Razorpay file confidentially?",
@@ -107,7 +107,7 @@ const FAQS = [
   },
   {
     q: "Should I invest in the Razorpay IPO?",
-    a: "You cannot sensibly decide yet, because the financials are not public. When the RHP is filed, read the revenue trend, the path to profit, the customer concentration and the regulatory risk factors, and compare the asking valuation against listed peers. This page is education, not investment advice - consult a SEBI-registered adviser.",
+    a: "You cannot sensibly decide yet, because the financials are not public. When the RHP is filed, read the revenue trend, the path to profit, the customer concentration and the regulatory risk factors, and compare the asking valuation against listed peers. This page is education, not investment advice, consult a SEBI-registered adviser.",
   },
 ];
 
@@ -168,7 +168,7 @@ export default function RazorpayIpoPage() {
           </h1>
           <p className="mt-3 text-white/60 text-base sm:text-lg max-w-2xl">
             India&apos;s biggest fintech listing in the pipeline. Razorpay filed confidentially with SEBI
-            in June 2026 for a reported ~$600 million issue. No price band, no dates - here is what is
+            in June 2026 for a reported ~$600 million issue. No price band, no dates, here is what is
             actually confirmed, and what is still guesswork.
           </p>
           <p className="mt-4 text-xs text-white/60">
@@ -240,19 +240,19 @@ export default function RazorpayIpoPage() {
             </p>
             <p>
               Over time the company has pushed beyond the gateway into business banking and adjacent financial
-              products for the same customers - current accounts, payouts, payroll and related tooling. That
+              products for the same customers, current accounts, payouts, payroll and related tooling. That
               matters for the IPO story, because pure payment processing in India is a <strong className="text-text">thin-margin business</strong>,
               particularly on UPI, where the zero-MDR regime limits what can be charged.
             </p>
             <p>
-              Ahead of listing, Razorpay completed a <strong className="text-text">reverse flip</strong> - moving its holding
+              Ahead of listing, Razorpay completed a <strong className="text-text">reverse flip</strong>: moving its holding
               structure back to India (reported May 2025, at a reported tax cost of roughly $150 million) and
               converting to a public limited company. Both are standard prerequisites for a domestic listing, and
               both are already done, which is why the process is considered live rather than exploratory.
             </p>
             <p>
               Razorpay was valued at about <strong className="text-text">$7.5 billion</strong> in its 2021 fundraise. The
-              reported IPO target of $5-6 billion is below that - a pattern seen across several Indian startups
+              reported IPO target of $5-6 billion is below that, a pattern seen across several Indian startups
               that raised at 2021 peaks and are now listing into a more sober market.
             </p>
           </div>
@@ -291,11 +291,11 @@ export default function RazorpayIpoPage() {
           <div className="rounded-2xl border border-border p-5">
             <ul className="space-y-2.5 text-sm text-text-muted">
               <li className="flex gap-2"><span className="shrink-0 text-brand">1.</span><span><strong className="text-text">Revenue mix.</strong> How much comes from payment processing versus the higher-margin banking and software products.</span></li>
-              <li className="flex gap-2"><span className="shrink-0 text-brand">2.</span><span><strong className="text-text">Profitability.</strong> Whether the company is profitable at the net level, and on what basis - adjusted figures deserve scrutiny.</span></li>
+              <li className="flex gap-2"><span className="shrink-0 text-brand">2.</span><span><strong className="text-text">Profitability.</strong> Whether the company is profitable at the net level, and on what basis, adjusted figures deserve scrutiny.</span></li>
               <li className="flex gap-2"><span className="shrink-0 text-brand">3.</span><span><strong className="text-text">Take rate.</strong> The effective fee earned per rupee processed, and whether it is holding up as UPI grows as a share of volume.</span></li>
               <li className="flex gap-2"><span className="shrink-0 text-brand">4.</span><span><strong className="text-text">Customer concentration.</strong> How much revenue depends on the largest merchants.</span></li>
               <li className="flex gap-2"><span className="shrink-0 text-brand">5.</span><span><strong className="text-text">Fresh issue vs OFS.</strong> How much new money goes into the business versus cashing out existing investors.</span></li>
-              <li className="flex gap-2"><span className="shrink-0 text-brand">6.</span><span><strong className="text-text">The asking valuation</strong> against listed peers - and against the $7.5 billion private mark it is pricing below.</span></li>
+              <li className="flex gap-2"><span className="shrink-0 text-brand">6.</span><span><strong className="text-text">The asking valuation</strong> against listed peers: and against the $7.5 billion private mark it is pricing below.</span></li>
             </ul>
           </div>
         </section>

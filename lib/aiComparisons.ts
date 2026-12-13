@@ -9,7 +9,7 @@ export const aiComparisons: Post[] = [
     slug: "chatgpt-vs-gemini",
     title: "ChatGPT vs Gemini: Which Should You Use?",
     excerpt:
-      "ChatGPT or Gemini? A balanced comparison on writing, coding, up-to-date research, multimodal and value - plus who should pick which in 2026.",
+      "ChatGPT or Gemini? A balanced comparison on writing, coding, up-to-date research, multimodal and value, plus who should pick which in 2026.",
     category: "AI",
     readMinutes: 8,
     date: "Jul 19, 2026",
@@ -69,7 +69,7 @@ This article is general information to help you choose a tool, not professional 
     slug: "claude-vs-chatgpt",
     title: "Claude vs ChatGPT: Which Is Better in 2026?",
     excerpt:
-      "Claude vs ChatGPT in 2026: an honest look at writing, long-context, coding, ecosystem and price - and a clear verdict on which you should use.",
+      "Claude vs ChatGPT in 2026: an honest look at writing, long-context, coding, ecosystem and price, and a clear verdict on which you should use.",
     category: "AI",
     readMinutes: 8,
     date: "Jul 19, 2026",
@@ -129,7 +129,7 @@ This article is general information, not professional advice. AI tools change qu
     slug: "chatgpt-alternatives",
     title: "Best ChatGPT Alternatives in 2026",
     excerpt:
-      "The best ChatGPT alternatives in 2026 - Claude, Gemini, Perplexity, Copilot and DeepSeek compared honestly, including genuinely free options.",
+      "The best ChatGPT alternatives in 2026: Claude, Gemini, Perplexity, Copilot and DeepSeek compared honestly, including genuinely free options.",
     category: "AI",
     readMinutes: 9,
     date: "Jul 19, 2026",
@@ -187,7 +187,7 @@ This article is general information to help you choose, not professional advice.
     slug: "midjourney-alternatives",
     title: "Best Midjourney Alternatives in 2026",
     excerpt:
-      "The best Midjourney alternatives in 2026 - DALL·E, Stable Diffusion, Leonardo, Ideogram and Firefly compared, including free AI image generators.",
+      "The best Midjourney alternatives in 2026: DALL·E, Stable Diffusion, Leonardo, Ideogram and Firefly compared, including free AI image generators.",
     category: "AI",
     readMinutes: 9,
     date: "Jul 19, 2026",

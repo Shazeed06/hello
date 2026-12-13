@@ -1,8 +1,9 @@
 import { calcMeta } from "@/lib/seo";
 import PpfCalculator from "@/components/calc/PpfCalculator";
 import CalcPage from "@/components/calc/CalcPage";
+import { Formula, Eq, Frac, Pow } from "@/components/calc/Formula";
 
-export const metadata = calcMeta("ppf", "PPF Maturity Calculator 2026 - Public Provident Fund", "Free PPF maturity calculator 2026. Estimate your tax-free PPF maturity amount from yearly contributions and the government-set PPF rate.");
+export const metadata = calcMeta("ppf", "PPF Maturity Calculator 2026: Public Provident Fund", "Free PPF maturity calculator 2026. Estimate your tax-free PPF maturity amount from yearly contributions and the government-set PPF rate.");
 
 export default function Page() {
   return (
@@ -28,7 +29,9 @@ export default function Page() {
             <p>
               PPF interest is compounded annually on your yearly contributions. Because you contribute each year and interest is credited at year-end, the maturity value is the future value of a yearly annuity:
             </p>
-            <p className="rounded-xl bg-paper-2 px-4 py-3 font-mono text-sm text-ink">FV = A × [ (1 + r)ⁿ − 1 ] / r × (1 + r)</p>
+            <Formula>
+              <Eq name="FV">A × <Frac top={<>(1 + r)<Pow>n</Pow> − 1</>} bottom="r" /> × (1 + r)</Eq>
+            </Formula>
             <p>
               Where <strong>A</strong> is your yearly investment, <strong>r</strong> the annual rate (set by the government, around 7.1%), and <strong>n</strong> the number of years.
             </p>

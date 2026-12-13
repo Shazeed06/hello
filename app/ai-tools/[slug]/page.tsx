@@ -137,7 +137,7 @@ export default async function Page({
           </div>
           <div className="flex flex-col items-end gap-2">
             <span className="inline-flex items-center gap-1 rounded-full bg-paper-2 px-3 py-1.5 text-sm font-semibold text-ink">
-              <IconStar className="h-4 w-4 text-brass" />
+              <IconStar className="h-4 w-4 text-ink" />
               {tool.rating.toFixed(1)} / 5
             </span>
             <span className={`rounded-md px-2.5 py-1 text-xs font-semibold ${tierStyle[tool.tier]}`}>
@@ -192,7 +192,7 @@ export default async function Page({
             <ul className="mt-3 space-y-2.5">
               {detail.pros.map((p) => (
                 <li key={p} className="flex items-start gap-2.5 text-sm text-ink-soft">
-                  <IconCheck className="mt-0.5 h-4 w-4 shrink-0 text-forest" />
+                  <IconCheck className="mt-0.5 h-4 w-4 shrink-0 text-ink" />
                   <span>{p}</span>
                 </li>
               ))}
@@ -234,7 +234,7 @@ export default async function Page({
         <ul className="mt-4 grid sm:grid-cols-2 gap-3">
           {tool.benefits.map((b) => (
             <li key={b} className="flex items-start gap-2.5 rounded-xl border border-line bg-card p-4 text-sm text-ink-soft">
-              <IconCheck className="mt-0.5 h-4 w-4 shrink-0 text-forest" />
+              <IconCheck className="mt-0.5 h-4 w-4 shrink-0 text-ink" />
               {b}
             </li>
           ))}
@@ -259,12 +259,12 @@ export default async function Page({
       {/* Hacks / pro tips */}
       <section className="mt-10">
         <h2 className="font-display text-2xl text-ink flex items-center gap-2">
-          <IconBolt className="h-6 w-6 text-brass" /> {tool.name} tips &amp; hacks
+          <IconBolt className="h-6 w-6 text-ink" /> {tool.name} tips &amp; hacks
         </h2>
         <ul className="mt-4 space-y-3">
           {detail.hacks.map((h) => (
             <li key={h} className="flex items-start gap-3 rounded-xl border-l-4 border-brass bg-brass-soft/50 p-4 text-ink-soft">
-              <IconSparkle className="mt-0.5 h-4 w-4 shrink-0 text-brass" />
+              <IconSparkle className="mt-0.5 h-4 w-4 shrink-0 text-ink" />
               <span>{h}</span>
             </li>
           ))}
@@ -287,7 +287,7 @@ export default async function Page({
       {/* Verdict */}
       <section className="mt-10 rounded-2xl border border-forest/30 bg-forest-soft/60 p-6">
         <h2 className="font-display text-xl text-ink flex items-center gap-2">
-          <IconStar className="h-5 w-5 text-brass" /> Our verdict on {tool.name}
+          <IconStar className="h-5 w-5 text-ink" /> Our verdict on {tool.name}
         </h2>
         <p className="mt-3 text-ink-soft leading-relaxed">{detail.verdict}</p>
         <p className="mt-4 text-sm font-semibold text-ink">
@@ -319,7 +319,7 @@ export default async function Page({
             {/* Visit + rating + pricing */}
             <div className="rounded-2xl border border-forest/25 bg-forest-soft p-5">
               <span className="inline-flex items-center gap-1 rounded-full bg-card px-2.5 py-1 text-xs font-semibold text-ink shadow-sm">
-                <IconStar className="h-3.5 w-3.5 text-brass" /> {tool.rating.toFixed(1)} / 5
+                <IconStar className="h-3.5 w-3.5 text-ink" /> {tool.rating.toFixed(1)} / 5
               </span>
               <p className="mt-3 text-sm font-semibold text-ink">Try {tool.name}</p>
               <p className="mt-1 text-xs text-ink-soft">Pricing: {tool.pricing}</p>

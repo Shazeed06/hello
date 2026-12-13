@@ -5,18 +5,18 @@ import CaseConverter from "@/components/tools/CaseConverter";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "Case Converter - Change Text Case Online" },
+  title: { absolute: "Case Converter: Change Text Case Online" },
   description:
-    "Free online case converter. Change text to UPPERCASE, lowercase, Title Case, Sentence case, camelCase, snake_case and more - in your browser.",
+    "Free online case converter. Change text to UPPERCASE, lowercase, Title Case, Sentence case, camelCase, snake_case and more, in your browser.",
   alternates: { canonical: "/tools/case-converter" },
   robots: { index: false, follow: true },
   openGraph: {
     type: "website",
     siteName: site.name,
     url: "https://coinmind.in/tools/case-converter",
-    title: "Case Converter - Change Text Case Online",
+    title: "Case Converter: Change Text Case Online",
     description:
-      "Change text to UPPERCASE, lowercase, Title Case, camelCase, snake_case and more in one click. 100% private - your text never leaves your browser.",
+      "Change text to UPPERCASE, lowercase, Title Case, camelCase, snake_case and more in one click. 100% private: your text never leaves your browser.",
     locale: "en_IN",
     images: [
       {

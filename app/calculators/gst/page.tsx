@@ -2,9 +2,10 @@ import { calcMeta } from "@/lib/seo";
 import { calculators } from "@/lib/data";
 import GstCalculator from "@/components/calc/GstCalculator";
 import CalcPage from "@/components/calc/CalcPage";
+import { Formula, Eq, Frac } from "@/components/calc/Formula";
 
 const CALC = calculators.find((c) => c.slug === "gst")!;
-export const metadata = calcMeta("gst", CALC.title + " - Add or Remove GST (5%, 12%, 18%, 28%)", CALC.blurb);
+export const metadata = calcMeta("gst", CALC.title + ": Add or Remove GST (5%, 12%, 18%, 28%)", CALC.blurb);
 
 export default function Page() {
   return (
@@ -19,9 +20,14 @@ export default function Page() {
         body: (
           <>
             <p>To <strong>add</strong> GST, multiply the base price by the rate:</p>
-            <p className="rounded-xl bg-paper-2 px-4 py-3 font-mono text-sm text-ink">GST = base × rate% ; Total = base + GST</p>
+            <Formula>
+              <Eq name="GST">base × rate%</Eq>
+              <Eq name="Total">base + GST</Eq>
+            </Formula>
             <p>To <strong>remove</strong> GST from an inclusive amount:</p>
-            <p className="rounded-xl bg-paper-2 px-4 py-3 font-mono text-sm text-ink">Base = total × 100 / (100 + rate)</p>
+            <Formula>
+              <Eq name="Base"><Frac top="total × 100" bottom="100 + rate" /></Eq>
+            </Formula>
             <p>For sales within a state, GST is split equally into CGST and SGST. For inter-state sales, a single IGST applies.</p>
           </>
         ),

@@ -26,7 +26,7 @@ export default function ArticleShareBar({ url }: { url: string; title?: string }
   return (
     <div className="flex items-center gap-2">
       <button type="button" onClick={copy} className={btn} aria-label={copied ? "Link copied" : "Copy link"}>
-        {copied ? <Check className="h-4 w-4 text-accent" /> : <Link2 className="h-4 w-4" />}
+        {copied ? <Check className="h-4 w-4 text-ink" /> : <Link2 className="h-4 w-4" />}
         <span>{copied ? "Copied" : "Copy link"}</span>
       </button>
       <button

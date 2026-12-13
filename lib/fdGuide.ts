@@ -8,7 +8,7 @@ export const fdGuide: Post[] = [
     slug: "how-fd-interest-is-calculated",
     title: "How Is FD Interest Calculated? Formula & Examples",
     excerpt:
-      "How fixed deposit interest is calculated - the compound interest formula, quarterly compounding, cumulative vs non-cumulative FDs, and FD tax.",
+      "How fixed deposit interest is calculated, the compound interest formula, quarterly compounding, cumulative vs non-cumulative FDs, and FD tax.",
     category: "Savings",
     readMinutes: 8,
     date: "Jul 19, 2026",
@@ -27,7 +27,7 @@ export const fdGuide: Post[] = [
     slug: "how-emi-is-calculated",
     title: "How Is EMI Calculated? The Formula, Explained",
     excerpt:
-      "How loan EMI is calculated - the reducing-balance formula, how interest and principal split changes over time, and how to lower your EMI.",
+      "How loan EMI is calculated, the reducing-balance formula, how interest and principal split changes over time, and how to lower your EMI.",
     category: "Loans",
     readMinutes: 8,
     date: "Jul 19, 2026",

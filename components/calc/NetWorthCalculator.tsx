@@ -53,7 +53,7 @@ export default function NetWorthCalculator() {
   const netWorthColor = totals.netWorth >= 0 ? "text-forest" : "text-red-500";
 
   return (
-    <div className="grid lg:grid-cols-2 gap-6">
+    <div className="calc-grid grid lg:grid-cols-2 gap-6 items-start">
       {/* Left: inputs */}
       <div className="space-y-6">
         {/* Assets */}

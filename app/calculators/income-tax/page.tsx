@@ -1,10 +1,11 @@
 import { calcMeta } from "@/lib/seo";
 import IncomeTaxCalculator from "@/components/calc/IncomeTaxCalculator";
 import CalcPage from "@/components/calc/CalcPage";
+import { Formula, Eq } from "@/components/calc/Formula";
 
 export const metadata = calcMeta(
   "income-tax",
-  "Income Tax Calculator India FY 2026-27 - New vs Old Regime",
+  "Income Tax Calculator India FY 2026-27: New vs Old Regime",
   "Free income tax calculator for India, FY 2026-27. Compare the new regime vs old regime instantly and see which saves you more tax."
 );
 
@@ -15,7 +16,7 @@ export default function Page() {
       title="Income Tax Calculator"
       subtitle="Estimate your income tax under India's new and old regimes for FY 2026-27 and see which saves you more."
       quickAnswer={{
-        title: "Quick Answer (Income Tax FY 2026–27 Rules):",
+        title: "Quick Answer (Income Tax FY 2026-27 Rules):",
         text: "Under the default New Tax Regime, taxable income up to ₹7,75,000 is effectively tax-free for salaried individuals (after ₹75,000 standard deduction and Section 87A rebate). For income above ₹15 Lakh, tax is ₹1,40,000 plus 30% of income exceeding ₹15 Lakh, plus 4% cess.",
         formula: "Tax = Slab Tax − Section 87A Rebate + Surcharge + 4% Health & Education Cess",
       }}
@@ -35,9 +36,9 @@ export default function Page() {
             <p>
               After computing slab-wise tax, a Section 87A rebate of up to ₹25,000 is available for income below ₹7 lakh (new regime) or ₹5 lakh (old regime). Surcharge applies above ₹50 lakh. A 4% health and education cess applies to total tax.
             </p>
-            <p className="rounded-xl bg-paper-2 px-4 py-3 font-mono text-sm text-ink">
-              Tax = Slab Tax + Surcharge − Rebate (87A) + 4% Cess
-            </p>
+            <Formula>
+              <Eq name="Tax">Slab Tax + Surcharge − Rebate (87A) + 4% Cess</Eq>
+            </Formula>
           </>
         ),
       }}
@@ -56,7 +57,7 @@ export default function Page() {
         },
         {
           q: "Is this calculator accurate for all income types?",
-          a: "This calculator is designed for salaried income with common deductions. For complex situations - business income, capital gains, multiple house properties, foreign income - consult a Chartered Accountant.",
+          a: "This calculator is designed for salaried income with common deductions. For complex situations, business income, capital gains, multiple house properties, foreign income, consult a Chartered Accountant.",
         },
         {
           q: "Can I switch regimes every year?",

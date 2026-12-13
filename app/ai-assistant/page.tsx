@@ -5,12 +5,12 @@ import FaqAccordion from "@/components/FaqAccordion";
 import { IconSparkle } from "@/components/icons";
 import { site } from "@/lib/site";
 
-const OG_TITLE = "Free AI Money Assistant - Ask Any Finance Question";
+const OG_TITLE = "Free AI Money Assistant: Ask Any Finance Question";
 const OG_DESC =
   "Ask CoinMind's free AI assistant about investing, taxes, budgeting, SIPs and loans. Instant answers, no sign-up. Free and educational.";
 
 export const metadata: Metadata = {
-  title: { absolute: "Free AI Money Assistant - Ask Anything" },
+  title: { absolute: "Free AI Money Assistant: Ask Anything" },
   description:
     "Free AI assistant answering questions about personal finance in India: SIP, EMI, income tax, FD, PPF. Educational, private, and instant with no sign-up.",
   alternates: { canonical: "/ai-assistant" },

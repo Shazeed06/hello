@@ -22,14 +22,14 @@ export const metadata: Metadata = {
     locale: "en_IN",
     title: "Best Upcoming IPOs 2026: Our Ranked Shortlist (India)",
     description:
-      "A ranked, editorial shortlist of the most notable upcoming IPOs in India for 2026 - what each company does, issue size, why it is notable and the key risk.",
+      "A ranked, editorial shortlist of the most notable upcoming IPOs in India for 2026, what each company does, issue size, why it is notable and the key risk.",
     url: `${site.url}/ipos/best-upcoming-ipos-2026`,
     images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: site.name }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Best Upcoming IPOs 2026: Our Ranked Shortlist (India)",
-    description: "A ranked, editorial shortlist of the most notable upcoming IPOs in India for 2026 - what each company does, issue size, why it is notable and the key risk.",
+    description: "A ranked, editorial shortlist of the most notable upcoming IPOs in India for 2026, what each company does, issue size, why it is notable and the key risk.",
     images: ["/opengraph-image"],
   },
 };
@@ -56,7 +56,7 @@ const SHORTLIST: ShortlistItem[] = [
     does: "India's largest telecom and digital-services platform, with 524+ million subscribers and roughly 60% of the country's wireless data traffic, spanning Jio 5G, JioFiber, JioAirFiber and enterprise services.",
     issueSize: "~₹30,213 cr (100% fresh issue)",
     notable: "Prospective telecom-and-digital listing that retail investors follow closely for subscriber scale, ARPU progression, and 5G monetization.",
-    sentiment: "No official price band or RHP announced yet — genuine grey market quotes do not exist prior to RHP filing.",
+    sentiment: "No official price band or RHP announced yet, genuine grey market quotes do not exist prior to RHP filing.",
     trading: false,
     risk: "Rich reported valuation ($114-146 billion) leaves little margin of safety, and the huge issue size means heavy retail competition and possibly thin allotment odds.",
   },
@@ -69,13 +69,13 @@ const SHORTLIST: ShortlistItem[] = [
     notable: "One of India's most-watched fintech listings, with a dominant share of UPI payments and a large merchant and consumer base.",
     sentiment: "No price band announced yet, so there is no grey market price or GMP to track.",
     trading: false,
-    risk: "UPI carries zero merchant discount rate, so monetisation depends on cross-selling credit and other products - the path to sustained profitability is still unproven.",
+    risk: "UPI carries zero merchant discount rate, so monetisation depends on cross-selling credit and other products, the path to sustained profitability is still unproven.",
   },
   {
     rank: 3,
     name: "Razorpay",
     sector: "Fintech / Payments",
-    does: "A full-stack payments and business-banking platform for merchants - payment gateway, RazorpayX neobanking, payroll and merchant lending.",
+    does: "A full-stack payments and business-banking platform for merchants, payment gateway, RazorpayX neobanking, payroll and merchant lending.",
     issueSize: "~₹5,000 cr (confidential filing, targeting late 2026)",
     notable: "Redomiciled to India ahead of a listing, with a strong small-business and enterprise payments franchise and a maturing revenue model.",
     sentiment: "No price band announced yet, so there is no grey market price or GMP to track.",
@@ -119,7 +119,7 @@ const SHORTLIST: ShortlistItem[] = [
     rank: 7,
     name: "boAt (Imagine Marketing)",
     sector: "Consumer Electronics",
-    does: "A consumer-electronics brand best known for audio products - earbuds, headphones and speakers - alongside a growing smartwatch range.",
+    does: "A consumer-electronics brand best known for audio products, earbuds, headphones and speakers, alongside a growing smartwatch range.",
     issueSize: "~₹1,500 cr (cut from earlier plans; updated DRHP)",
     notable: "A leading Indian audio brand making a second attempt at listing after shelving its 2022 plans.",
     sentiment: "No price band announced yet, so there is no grey market price or GMP to track.",
@@ -161,9 +161,9 @@ export default function BestUpcomingIposPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
-    headline: "Upcoming IPO Watchlist India — Business Quality & Key Risks",
+    headline: "Upcoming IPO Watchlist India: Business Quality & Key Risks",
     description:
-      "An editorial watchlist of major Indian private companies in the IPO pipeline — business model, disclosure readiness, and key investor risk factors.",
+      "An editorial watchlist of major Indian private companies in the IPO pipeline, business model, disclosure readiness, and key investor risk factors.",
     url: `${site.url}/ipos/best-upcoming-ipos-2026`,
     author: { "@type": "Person", name: site.author.fullName },
     publisher: { "@type": "Organization", name: site.name, url: site.url },
@@ -213,9 +213,9 @@ export default function BestUpcomingIposPage() {
             Best Upcoming IPOs 2026 in India
           </h1>
           <p className="mt-3 text-text-muted max-w-[680px] leading-relaxed">
-            A ranked editorial shortlist of the most notable upcoming IPOs in India for 2026 - what each company does, how big the issue is, why it stands out and the key risk to weigh. This is our analysis, not a recommendation to buy.
+            A ranked editorial shortlist of the most notable upcoming IPOs in India for 2026, what each company does, how big the issue is, why it stands out and the key risk to weigh. This is our analysis, not a recommendation to buy.
           </p>
-          <p className="mt-2 text-xs text-text-muted">Last verified: 9 December 2026 · <span className="text-amber-700">Educational watchlist only — verify final terms in official SEBI RHP filings.</span></p>
+          <p className="mt-2 text-xs text-text-muted">Last verified: 9 December 2026 · <span className="text-amber-700">Educational watchlist only: verify final terms in official SEBI RHP filings.</span></p>
         </div>
       </section>
 
@@ -226,7 +226,7 @@ export default function BestUpcomingIposPage() {
           <div className="rounded-2xl border border-border bg-surface p-5">
             <h2 className="text-base font-bold text-text mb-2">Pipeline Watchlist Summary</h2>
             <p className="text-sm text-text leading-relaxed font-semibold">
-              Notable Indian private enterprises in the public-listing pipeline include <strong className="text-brand">Reliance Jio Platforms</strong>, <strong className="text-brand">PhonePe</strong>, and <strong className="text-brand">Razorpay</strong> alongside Zepto, OYO, and Hero FinCorp. None currently have confirmed RHP price bands or dates — always treat pre-RHP numbers as tentative until SEBI filings go live.
+              Notable Indian private enterprises in the public-listing pipeline include <strong className="text-brand">Reliance Jio Platforms</strong>, <strong className="text-brand">PhonePe</strong>, and <strong className="text-brand">Razorpay</strong> alongside Zepto, OYO, and Hero FinCorp. None currently have confirmed RHP price bands or dates, always treat pre-RHP numbers as tentative until SEBI filings go live.
             </p>
           </div>
 
@@ -292,7 +292,7 @@ export default function BestUpcomingIposPage() {
           <div className="rounded-2xl bg-blue-50 border border-blue-200 p-5">
             <h2 className="font-bold text-blue-800 mb-2">How we rank upcoming IPOs</h2>
             <p className="text-sm text-blue-700 leading-relaxed">
-              This shortlist is an editorial judgement, not a scored buy list. We weigh six things: the durability of the business and its competitive moat; the issue structure (a fresh issue funds the company, while an offer for sale mainly lets existing holders exit); disclosure readiness (a filed DRHP or RHP beats a confidential filing with no public numbers); a credible path to profitability; valuation discipline against listed peers; and how close the IPO is to an actual, dated subscription window. Grey market premium is <strong>not</strong> a ranking input - it is day-to-day sentiment, not a measure of business quality.
+              This shortlist is an editorial judgement, not a scored buy list. We weigh six things: the durability of the business and its competitive moat; the issue structure (a fresh issue funds the company, while an offer for sale mainly lets existing holders exit); disclosure readiness (a filed DRHP or RHP beats a confidential filing with no public numbers); a credible path to profitability; valuation discipline against listed peers; and how close the IPO is to an actual, dated subscription window. Grey market premium is <strong>not</strong> a ranking input: it is day-to-day sentiment, not a measure of business quality.
             </p>
             <p className="text-sm text-blue-700 leading-relaxed mt-2">
               You can read how CoinMind researches and reviews finance content on our{" "}
@@ -330,7 +330,7 @@ export default function BestUpcomingIposPage() {
 
           {/* FAQ */}
           <section className="space-y-4">
-            <h2 className="font-display text-xl sm:text-2xl text-ink">Best upcoming IPOs 2026 - FAQs</h2>
+            <h2 className="font-display text-xl sm:text-2xl text-ink">Best upcoming IPOs 2026: FAQs</h2>
             <FaqAccordion items={FAQS} />
           </section>
 

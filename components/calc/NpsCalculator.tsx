@@ -60,7 +60,7 @@ export default function NpsCalculator() {
   const sym = currencyMeta[currency].symbol;
 
   return (
-    <div className="grid lg:grid-cols-[1fr_0.85fr] gap-6">
+    <div className="calc-grid grid lg:grid-cols-[1fr_0.85fr] gap-6">
       <div className="rounded-2xl border border-line bg-card p-6 sm:p-7">
         <div className="flex items-center justify-between gap-4 flex-wrap">
           <h2 className="font-display text-xl text-ink">Pension details</h2>
@@ -130,7 +130,7 @@ export default function NpsCalculator() {
           Estimated monthly pension
         </p>
         <p className="mt-1 font-display text-4xl font-600 text-forest break-words">
-          {valid ? formatCurrency(pension, currency) : "-"}
+          {valid ? formatCurrency(pension, currency) : "N/A"}
         </p>
         <p className="mt-1 text-sm text-ink-faint">
           {valid

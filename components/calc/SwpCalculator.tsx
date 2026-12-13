@@ -1,5 +1,6 @@
 "use client";
 
+import { AlertTriangle } from "lucide-react";
 import { useMemo, useState } from "react";
 import { Currency, currencyMeta, formatCurrency } from "@/lib/format";
 import { Field, Donut, CurrencyToggle, Stat } from "./shared";
@@ -50,7 +51,7 @@ export default function SwpCalculator() {
   const lasts = exhaustedYear === null;
 
   return (
-    <div className="grid lg:grid-cols-[1fr_0.85fr] gap-6">
+    <div className="calc-grid grid lg:grid-cols-[1fr_0.85fr] gap-6">
       <div className="rounded-2xl border border-line bg-card p-6 sm:p-7">
         <div className="flex items-center justify-between gap-4 flex-wrap">
           <h2 className="font-display text-xl text-ink">Withdrawal plan</h2>
@@ -152,7 +153,7 @@ export default function SwpCalculator() {
             </>
           ) : (
             <>
-              <strong className="text-ink">⚠️ Your corpus runs out in year {exhaustedYear}</strong>{" "}
+              <strong className="text-ink"><AlertTriangle className="mr-1.5 inline h-4 w-4" aria-hidden="true" />Your corpus runs out in year {exhaustedYear}</strong>{" "}
               at this withdrawal rate. Lower your monthly withdrawal or expect a
               higher return to make it last the full {years} years.
             </>

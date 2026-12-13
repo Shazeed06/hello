@@ -274,7 +274,7 @@ export default function PasswordGenerator() {
         ) : (
           <div className="space-y-2">
             <p className="mb-3 text-xs font-semibold uppercase tracking-wider text-ink-faint">
-              {BATCH_SIZE} passwords - pick your favourite
+              {BATCH_SIZE} passwords: pick your favourite
             </p>
             {list.map((pw, i) => (
               <div

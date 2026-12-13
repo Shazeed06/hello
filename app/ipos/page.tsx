@@ -94,7 +94,7 @@ export default function IpoPage() {
             Indian IPO Pipeline &amp; Guide
           </span>
           <h1 className="text-3xl sm:text-4xl font-extrabold text-text tracking-tight leading-tight">
-            Upcoming IPOs in India — Pipeline, Allotment &amp; GMP Guide
+            Upcoming IPOs in India: Pipeline, Allotment &amp; GMP Guide
           </h1>
           <p className="mt-3 text-text-muted max-w-[680px] leading-relaxed">
             Track major Indian companies in the SEBI IPO pipeline, learn how DRHP-to-RHP pricing works, calculate GMP listing math safely, and verify allotments directly on official registrar and exchange portals.
@@ -170,7 +170,7 @@ export default function IpoPage() {
             <FaqAccordion items={[
                 {
                   q: "How do I check confirmed IPO open and close dates?",
-                  a: "Confirmed dates and price bands are published only in a company's Red Herring Prospectus (RHP) and BSE/NSE public issue notices — usually 3 to 5 working days before opening.",
+                  a: "Confirmed dates and price bands are published only in a company's Red Herring Prospectus (RHP) and BSE/NSE public issue notices, usually 3 to 5 working days before opening.",
                 },
                 {
                   q: "What is IPO GMP (Grey Market Premium)?",
@@ -178,7 +178,7 @@ export default function IpoPage() {
                 },
                 {
                   q: "What is the minimum investment for a mainboard IPO?",
-                  a: "SEBI mandates retail mainboard IPO minimum lot values in the ₹10,000–₹15,000 band based on the RHP upper price.",
+                  a: "SEBI mandates retail mainboard IPO minimum lot values in the ₹10,000 to ₹15,000 band based on the RHP upper price.",
                 },
                 {
                   q: "What is ASBA in IPO?",

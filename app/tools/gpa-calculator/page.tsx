@@ -5,7 +5,7 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   robots: { index: false, follow: true },
-  title: { absolute: "GPA & CGPA Calculator - Free Online" },
+  title: { absolute: "GPA & CGPA Calculator: Free Online" },
   description:
     "Free GPA and CGPA calculator. Add courses, credits and grades for a live weighted GPA (4.0) or CGPA (10-point), plus CGPA to percentage. 100% private.",
   alternates: { canonical: "/tools/gpa-calculator" },
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     type: "website",
     siteName: site.name,
     url: "https://coinmind.in/tools/gpa-calculator",
-    title: "GPA & CGPA Calculator - Free Online",
+    title: "GPA & CGPA Calculator: Free Online",
     description:
       "Add courses, credits and grades for a live weighted GPA (4.0) or CGPA (10-point), with a CGPA to percentage helper. Runs privately in your browser.",
     locale: "en_IN",

@@ -5,17 +5,17 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   robots: { index: false, follow: true },
-  title: { absolute: "QR Code Generator - Free Custom QR Codes" },
+  title: { absolute: "QR Code Generator: Free Custom QR Codes" },
   description:
-    "Free QR code generator. Create custom QR codes for any URL or text - pick colours, size and error correction, then download as PNG or SVG in your browser.",
+    "Free QR code generator. Create custom QR codes for any URL or text, pick colours, size and error correction, then download as PNG or SVG in your browser.",
   alternates: { canonical: "/tools/qr-code-generator" },
   openGraph: {
     type: "website",
     siteName: site.name,
     url: "https://coinmind.in/tools/qr-code-generator",
-    title: "QR Code Generator - Free Custom QR Codes",
+    title: "QR Code Generator: Free Custom QR Codes",
     description:
-      "Create custom QR codes for any URL or text - choose colours, size and error correction, then download as PNG or SVG. 100% private, made in your browser.",
+      "Create custom QR codes for any URL or text, choose colours, size and error correction, then download as PNG or SVG. 100% private, made in your browser.",
     locale: "en_IN",
     images: [
       {

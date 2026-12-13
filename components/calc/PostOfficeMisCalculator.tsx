@@ -28,7 +28,7 @@ export default function PostOfficeMisCalculator() {
   const sym = currencyMeta[currency].symbol;
 
   return (
-    <div className="grid lg:grid-cols-[1fr_0.85fr] gap-6">
+    <div className="calc-grid grid lg:grid-cols-[1fr_0.85fr] gap-6">
       <div className="rounded-2xl border border-line bg-card p-6 sm:p-7">
         <div className="flex items-center justify-between gap-4 flex-wrap">
           <h2 className="font-display text-xl text-ink">Deposit details</h2>
@@ -64,7 +64,7 @@ export default function PostOfficeMisCalculator() {
           Monthly income
         </p>
         <p className="mt-1 font-display text-4xl font-600 text-forest break-words">
-          {valid ? formatCurrency(monthly, currency) : "-"}
+          {valid ? formatCurrency(monthly, currency) : "N/A"}
         </p>
         <p className="mt-1 text-sm text-ink-faint">paid every month</p>
 
@@ -83,22 +83,22 @@ export default function PostOfficeMisCalculator() {
         <div className="mt-6">
           <Stat
             label="Monthly income"
-            value={valid ? formatCurrency(monthly, currency) : "-"}
+            value={valid ? formatCurrency(monthly, currency) : "N/A"}
             accent="forest"
           />
           <Stat
             label="Annual income"
-            value={valid ? formatCurrency(annual, currency) : "-"}
+            value={valid ? formatCurrency(annual, currency) : "N/A"}
             accent="brass"
           />
           <Stat
             label="Total interest (5 yrs)"
-            value={valid ? formatCurrency(totalInterest, currency) : "-"}
+            value={valid ? formatCurrency(totalInterest, currency) : "N/A"}
             accent="brass"
           />
           <Stat
             label="Maturity (principal back)"
-            value={valid ? formatCurrency(principal, currency) : "-"}
+            value={valid ? formatCurrency(principal, currency) : "N/A"}
             accent="ink"
           />
         </div>

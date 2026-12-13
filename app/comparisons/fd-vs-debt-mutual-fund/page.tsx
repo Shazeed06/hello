@@ -6,20 +6,20 @@ import Link from "next/link";
 import FaqAccordion from "@/components/FaqAccordion";
 
 export const metadata: Metadata = {
-  title: "FD vs Debt Mutual Fund - Which is Better After Tax?",
+  title: "FD vs Debt Mutual Fund: Which is Better After Tax?",
   description: "FD vs debt mutual fund: returns, tax treatment, liquidity and who should choose what. Post-tax comparison for Indian investors in 2026.",
   keywords: ["fd vs debt mutual fund", "debt mutual fund taxation after 2023", "fd vs liquid fund", "post tax return fd vs debt fund"],
   alternates: { canonical: `${site.url}/comparisons/fd-vs-debt-mutual-fund` },
   openGraph: {
     locale: "en_IN",
-    title: "FD vs Debt Mutual Fund - Which is Better After Tax?",
+    title: "FD vs Debt Mutual Fund: Which is Better After Tax?",
     description: "FD vs debt mutual fund: returns, tax treatment, liquidity and who should choose what. Post-tax comparison for Indian investors in 2026.",
     url: `${site.url}/comparisons/fd-vs-debt-mutual-fund`,
     images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: site.name }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "FD vs Debt Mutual Fund - Which is Better After Tax?",
+    title: "FD vs Debt Mutual Fund: Which is Better After Tax?",
     description: "FD vs debt mutual fund: returns, tax treatment, liquidity and who should choose what. Post-tax comparison for Indian investors in 2026.",
     images: ["/opengraph-image"],
   },
@@ -35,7 +35,7 @@ const TABLE = [
   { param: "Pre-mature penalty", fd: "0.5-1% reduction in interest rate", dmf: "Exit load (usually 0-1% within 30-180 days)" },
   { param: "Types", fd: "Cumulative / non-cumulative, tax-saving (5-yr)", dmf: "Liquid, overnight, ultra-short, short, medium, gilt" },
   { param: "Best use case", fd: "Emergency fund, senior citizens, capital protection", dmf: "Active investors, sweep accounts, parking surplus" },
-  { param: "Nomination / joint", fd: "Easy - standard banking process", dmf: "Possible but slightly more paperwork" },
+  { param: "Nomination / joint", fd: "Easy: standard banking process", dmf: "Possible but slightly more paperwork" },
 ];
 
 const FD_DMF_FAQS = [
@@ -56,7 +56,7 @@ const FD_DMF_FAQS = [
 export default function FdVsDebtMutualFundPage() {
   const schema = graph([
     article(
-      "FD vs Debt Mutual Fund - Which is Better After Tax?",
+      "FD vs Debt Mutual Fund: Which is Better After Tax?",
       "Post-April 2023 tax, liquidity, and safety comparison between Fixed Deposits and Debt Mutual Funds in India.",
       "2026-11-25"
     ),
@@ -82,7 +82,7 @@ export default function FdVsDebtMutualFundPage() {
       {/* 2023 rule change callout */}
       <div className="mt-6 rounded-xl border border-brass/40 bg-brass/10 p-4 text-sm">
         <p className="font-semibold text-brass mb-1">Tax change: April 2023 onwards</p>
-        <p className="text-ink-soft">Before April 2023, debt mutual fund gains held 3+ years were taxed at 20% with indexation - making them far more tax-efficient than FDs for people in the 30% bracket. <strong>Since April 2023, all debt MF gains are taxed as per income slab</strong> - the indexation advantage is gone. The tax gap between FD and debt MF is now narrow.</p>
+        <p className="text-ink-soft">Before April 2023, debt mutual fund gains held 3+ years were taxed at 20% with indexation, making them far more tax-efficient than FDs for people in the 30% bracket. <strong>Since April 2023, all debt MF gains are taxed as per income slab</strong>: the indexation advantage is gone. The tax gap between FD and debt MF is now narrow.</p>
       </div>
 
       {/* Tax comparison */}

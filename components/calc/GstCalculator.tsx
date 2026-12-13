@@ -22,7 +22,7 @@ export default function GstCalculator() {
   }, [amount, rate, mode]);
 
   return (
-    <div className="grid lg:grid-cols-[1fr_0.85fr] gap-6">
+    <div className="calc-grid grid lg:grid-cols-[1fr_0.85fr] gap-6">
       <div className="rounded-2xl border border-line bg-card p-6 sm:p-7">
         <h2 className="font-display text-xl text-ink">GST details</h2>
         <div className="mt-5">

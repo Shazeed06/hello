@@ -2,9 +2,10 @@ import { calcMeta } from "@/lib/seo";
 import { calculators } from "@/lib/data";
 import AgeCalculator from "@/components/calc/AgeCalculator";
 import CalcPage from "@/components/calc/CalcPage";
+import { Formula, Eq } from "@/components/calc/Formula";
 
 const CALC = calculators.find((c) => c.slug === "age-calculator")!;
-export const metadata = calcMeta("age-calculator", CALC.title + " - Exact Age in Years, Months & Days", CALC.blurb);
+export const metadata = calcMeta("age-calculator", CALC.title + ": Exact Age in Years, Months & Days", CALC.blurb);
 
 export default function Page() {
   return (
@@ -33,9 +34,9 @@ export default function Page() {
               is why the result lines up with how people naturally count age,
               rather than dividing by an &quot;average&quot; month.
             </p>
-            <p className="rounded-xl bg-paper-2 px-4 py-3 font-mono text-sm text-ink">
-              age = years, then months, then days, borrowing where needed
-            </p>
+            <Formula>
+              <Eq name="age">years, then months, then days, borrowing where needed</Eq>
+            </Formula>
             <p>
               The totals (weeks, days, hours, minutes) are counted from the raw
               time difference between the two dates, so leap days and leap years

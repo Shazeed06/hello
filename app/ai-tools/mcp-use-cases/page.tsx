@@ -6,7 +6,7 @@ import AiGuidePage, { GuideH2, PromptBox } from "@/components/AiGuidePage";
 const slug = "mcp-use-cases";
 const title = "What Modern MCP Can Do: Use Cases, Servers & How to Connect";
 const description =
-  "What you can actually do with MCP in 2026 — real use cases, the most popular MCP servers (GitHub, Google Drive, Slack, databases, web), how to connect MCP to Claude and Cursor, and the best prompts to try.";
+  "What you can actually do with MCP in 2026, real use cases, the most popular MCP servers (GitHub, Google Drive, Slack, databases, web), how to connect MCP to Claude and Cursor, and the best prompts to try.";
 
 export const metadata: Metadata = {
   title: { absolute: title },
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   alternates: { canonical: `/ai-tools/${slug}` },
   openGraph: {
     type: "article", url: `${site.url}/ai-tools/${slug}`, siteName: site.name, locale: "en_IN",
-    title: "What Modern MCP Can Do — Use Cases, Servers & Setup", description,
+    title: "What Modern MCP Can Do: Use Cases, Servers & Setup", description,
     images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: title }],
   },
   twitter: { card: "summary_large_image", title, description, images: ["/opengraph-image"] },
@@ -44,8 +44,8 @@ const faqs = [
 ];
 
 const sources = [
-  { label: "modelcontextprotocol.io — reference servers", href: "https://github.com/modelcontextprotocol/servers" },
-  { label: "Anthropic — Model Context Protocol", href: "https://www.anthropic.com/news/model-context-protocol" },
+  { label: "modelcontextprotocol.io: reference servers", href: "https://github.com/modelcontextprotocol/servers" },
+  { label: "Anthropic: Model Context Protocol", href: "https://www.anthropic.com/news/model-context-protocol" },
 ];
 
 export default function Page() {
@@ -65,10 +65,10 @@ export default function Page() {
           MCP turns an AI from a clever writer into a capable assistant that acts on your real world. With the right servers connected, you can:
         </p>
         <ul className="mt-4 space-y-2.5 text-ink-soft">
-          <li className="flex gap-2.5"><span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand" /><span><strong className="text-ink">Work with your own files and data</strong> — &ldquo;summarise every PDF in this folder&rdquo; or &ldquo;find the invoice from March.&rdquo;</span></li>
-          <li className="flex gap-2.5"><span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand" /><span><strong className="text-ink">Query a database in plain English</strong> — no SQL needed; the AI writes and runs it.</span></li>
-          <li className="flex gap-2.5"><span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand" /><span><strong className="text-ink">Search the live web and read pages</strong> — up-to-date answers beyond the model&rsquo;s training cutoff.</span></li>
-          <li className="flex gap-2.5"><span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand" /><span><strong className="text-ink">Use your business tools</strong> — GitHub, Slack, Google Drive, a CRM — from one chat.</span></li>
+          <li className="flex gap-2.5"><span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand" /><span><strong className="text-ink">Work with your own files and data</strong>: &ldquo;summarise every PDF in this folder&rdquo; or &ldquo;find the invoice from March.&rdquo;</span></li>
+          <li className="flex gap-2.5"><span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand" /><span><strong className="text-ink">Query a database in plain English</strong>: no SQL needed; the AI writes and runs it.</span></li>
+          <li className="flex gap-2.5"><span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand" /><span><strong className="text-ink">Search the live web and read pages</strong>: up-to-date answers beyond the model&rsquo;s training cutoff.</span></li>
+          <li className="flex gap-2.5"><span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand" /><span><strong className="text-ink">Use your business tools</strong>: GitHub, Slack, Google Drive, a CRM, from one chat.</span></li>
           <li className="flex gap-2.5"><span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand" /><span><strong className="text-ink">Remember context</strong> across conversations, and automate multi-step workflows end to end.</span></li>
         </ul>
       </section>
@@ -76,7 +76,7 @@ export default function Page() {
       <section>
         <GuideH2>Popular MCP servers</GuideH2>
         <p className="mt-4 leading-relaxed text-ink-soft">
-          These are among the most-used ready-made servers — install one and its tools appear inside your AI app.
+          These are among the most-used ready-made servers, install one and its tools appear inside your AI app.
         </p>
         <div className="mt-5 overflow-x-auto">
           <table className="w-full border-collapse text-sm">
@@ -107,7 +107,7 @@ export default function Page() {
           <li className="flex gap-3"><span className="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-brand/10 text-xs font-bold text-brand">4</span><span>Approve the consent prompt the first time the AI uses it.</span></li>
         </ol>
         <figure className="mt-5 overflow-hidden rounded-2xl border border-line bg-paper-2">
-          <figcaption className="border-b border-line px-4 py-2.5 text-xs font-semibold uppercase tracking-wide text-brand">claude_desktop_config.json — example (Filesystem server)</figcaption>
+          <figcaption className="border-b border-line px-4 py-2.5 text-xs font-semibold uppercase tracking-wide text-brand">claude_desktop_config.json: example (Filesystem server)</figcaption>
           <pre className="overflow-x-auto px-4 py-4 text-[13px] leading-relaxed text-ink">{`{
   "mcpServers": {
     "filesystem": {
@@ -118,7 +118,7 @@ export default function Page() {
 }`}</pre>
         </figure>
         <p className="mt-4 leading-relaxed text-ink-soft">
-          In <strong className="text-ink">Cursor</strong> or <strong className="text-ink">VS Code</strong> the idea is the same — add the server in the MCP settings and it becomes available to the AI. Many servers are also one-click installs from a connector directory, so you may not need to touch the config file at all.
+          In <strong className="text-ink">Cursor</strong> or <strong className="text-ink">VS Code</strong> the idea is the same, add the server in the MCP settings and it becomes available to the AI. Many servers are also one-click installs from a connector directory, so you may not need to touch the config file at all.
         </p>
       </section>
 
@@ -135,7 +135,7 @@ export default function Page() {
       <section>
         <GuideH2>Stay safe</GuideH2>
         <p className="mt-4 leading-relaxed text-ink-soft">
-          Only connect servers you control or trust from reputable providers — a malicious server can hide harmful instructions in its tool descriptions. Approve each new connection deliberately, give file/database servers the narrowest access they need, and keep anything sensitive on self-hosted or official connectors. New to all this? Start with{" "}
+          Only connect servers you control or trust from reputable providers, a malicious server can hide harmful instructions in its tool descriptions. Approve each new connection deliberately, give file/database servers the narrowest access they need, and keep anything sensitive on self-hosted or official connectors. New to all this? Start with{" "}
           <Link href="/ai-tools/what-is-mcp" className="font-semibold text-brand hover:underline">what MCP is</Link>, then try{" "}
           <Link href="/ai-tools/claude-for-finance" className="font-semibold text-brand hover:underline">Claude for personal finance</Link>.
         </p>

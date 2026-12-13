@@ -2,9 +2,10 @@ import { calcMeta } from "@/lib/seo";
 import { calculators } from "@/lib/data";
 import SukanyaSamriddhiCalculator from "@/components/calc/SukanyaSamriddhiCalculator";
 import CalcPage from "@/components/calc/CalcPage";
+import { Formula, Eq, Pow } from "@/components/calc/Formula";
 
 const CALC = calculators.find((c) => c.slug === "sukanya-samriddhi")!;
-export const metadata = calcMeta("sukanya-samriddhi", CALC.title + " - SSY Maturity", CALC.blurb);
+export const metadata = calcMeta("sukanya-samriddhi", CALC.title + ": SSY Maturity", CALC.blurb);
 
 export default function Page() {
   return (
@@ -30,9 +31,9 @@ export default function Page() {
               final years with no fresh deposits. The calculator compounds each
               yearly deposit annually until year 21 using:
             </p>
-            <p className="rounded-xl bg-paper-2 px-4 py-3 font-mono text-sm text-ink">
-              A = Σ D × (1 + r)^(22 &minus; y), for each deposit year y = 1…15
-            </p>
+            <Formula>
+              <Eq name="A">Σ D × (1 + r)<Pow>22 − y</Pow>, for each deposit year y = 1…15</Eq>
+            </Formula>
             <p>
               Where <strong>D</strong> is your yearly deposit and{" "}
               <strong>r</strong> is the annual rate. The interest rate is set by

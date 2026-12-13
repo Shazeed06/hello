@@ -56,7 +56,7 @@ export const ALL_IPOS: IpoItem[] = [
     issueSize: "Market estimates awaited",
     registrar: "KFintech",
     registrarUrl: "https://ris.kfintech.com/ipostatus/",
-    description: "Reliance Industries' telecom and digital services arm — dates, price band, and registrar will be confirmed once an official RHP is filed with SEBI.",
+    description: "Reliance Industries' telecom and digital services arm, dates, price band, and registrar will be confirmed once an official RHP is filed with SEBI.",
   },
   {
     name: "National Stock Exchange (NSE)",

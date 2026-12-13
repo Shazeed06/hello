@@ -3,9 +3,10 @@ import { calculators } from "@/lib/data";
 import Link from "next/link";
 import RentVsBuyCalculator from "@/components/calc/RentVsBuyCalculator";
 import CalcPage from "@/components/calc/CalcPage";
+import { Formula, Eq } from "@/components/calc/Formula";
 
 const CALC = calculators.find((c) => c.slug === "rent-vs-buy")!;
-export const metadata = calcMeta("rent-vs-buy", CALC.title + " - Should You Buy?", CALC.blurb);
+export const metadata = calcMeta("rent-vs-buy", CALC.title + ": Should You Buy?", CALC.blurb);
 
 export default function Page() {
   return (
@@ -34,9 +35,9 @@ export default function Page() {
               expected investment return while your rent rises each year. The
               final investment corpus is your net worth as a renter.
             </p>
-            <p className="rounded-xl bg-paper-2 px-4 py-3 font-mono text-sm text-ink">
-              Verdict = net worth (buy) − net worth (rent)
-            </p>
+            <Formula>
+              <Eq name="Verdict">net worth (buy) − net worth (rent)</Eq>
+            </Formula>
             <p>
               Whichever path leaves you richer wins, and the calculator shows the
               gap. Once you&apos;ve decided to buy, the{" "}

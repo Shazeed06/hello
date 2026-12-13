@@ -1,8 +1,9 @@
 import { calcMeta } from "@/lib/seo";
 import NpsCalculator from "@/components/calc/NpsCalculator";
 import CalcPage from "@/components/calc/CalcPage";
+import { Formula, Eq, Frac, Pow } from "@/components/calc/Formula";
 
-export const metadata = calcMeta("nps", "NPS Calculator 2026 - National Pension System Corpus", "Free NPS calculator 2026. Project your National Pension System corpus, tax-free lump sum and the monthly pension your annuity buys at 60.");
+export const metadata = calcMeta("nps", "NPS Calculator 2026: National Pension System Corpus", "Free NPS calculator 2026. Project your National Pension System corpus, tax-free lump sum and the monthly pension your annuity buys at 60.");
 
 export default function Page() {
   return (
@@ -21,9 +22,9 @@ export default function Page() {
               Your contributions grow like a monthly SIP. The calculator uses the
               future-value formula for a series of equal monthly investments:
             </p>
-            <p className="rounded-xl bg-paper-2 px-4 py-3 font-mono text-sm text-ink">
-              FV = P × [((1 + i)^n − 1) / i] × (1 + i)
-            </p>
+            <Formula>
+              <Eq name="FV">P × <Frac top={<>(1 + i)<Pow>n</Pow> − 1</>} bottom="i" /> × (1 + i)</Eq>
+            </Formula>
             <p>
               Where <strong>P</strong> is your monthly contribution,{" "}
               <strong>i</strong> is the monthly return (annual return ÷ 12), and{" "}

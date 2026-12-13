@@ -87,7 +87,7 @@ This is the first savings goal, before any investment. Count only **essential** 
 
 For a household with ₹50,000 of essential monthly costs, that is ₹1.5 lakh to ₹4.5 lakh. Split it: about one month in a savings account for instant access, the rest in a sweep-in FD or liquid fund. Do not put it in equity, and do not put it in a five-year lock-in.
 
-## Tax on savings interest - the part that changes the ranking
+## Tax on savings interest, the part that changes the ranking
 
 Post-tax return is what you actually keep, and it can completely reorder the table above.
 

@@ -6,7 +6,7 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   robots: { index: false, follow: true },
-  title: { absolute: "AI Grammar Checker - Fix Grammar Free" },
+  title: { absolute: "AI Grammar Checker: Fix Grammar Free" },
   description:
     "Free AI grammar checker. Fix grammar, spelling and punctuation instantly and keep your original meaning and tone. A fast, free Grammarly alternative.",
   alternates: { canonical: "/tools/ai-grammar-checker" },
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     type: "website",
     siteName: site.name,
     url: "https://coinmind.in/tools/ai-grammar-checker",
-    title: "AI Grammar Checker - Fix Grammar Free",
+    title: "AI Grammar Checker: Fix Grammar Free",
     description:
       "Fix grammar, spelling and punctuation instantly with AI. A fast, free Grammarly alternative that keeps your meaning and tone.",
     locale: "en_IN",

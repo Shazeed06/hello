@@ -2,19 +2,19 @@ import type { Metadata } from "next";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: `Corrections - Errors Found & Fixed · ${site.name}` },
+  title: { absolute: `Corrections: Errors Found & Fixed · ${site.name}` },
   description: "A dated public log of errors found on CoinMind and the corrections made.",
   alternates: { canonical: "/corrections" },
   openGraph: {
     locale: "en_IN",
-    title: "Corrections - Errors Found & Fixed",
+    title: "Corrections: Errors Found & Fixed",
     description: "A dated public log of errors found on CoinMind and the corrections made.",
     url: `${site.url}/corrections`,
     images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: site.name }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Corrections - Errors Found & Fixed",
+    title: "Corrections: Errors Found & Fixed",
     description: "A dated public log of errors found on CoinMind and the corrections made.",
     images: ["/opengraph-image"],
   },

@@ -171,7 +171,7 @@ export async function generateMetadata({
   const fromName = NAMES[from] ?? from;
   const toName = NAMES[to] ?? to;
 
-  const title = `${from} to ${to} - Convert ${fromName} to ${toName}`;
+  const title = `${from} to ${to}: Convert ${fromName} to ${toName}`;
   // 141 to 155 characters across all 17 pairs, against a 140 to 160 target, and
   // every slug-specific value (both names, both codes) is still in it. It no
   // longer promises "today's live rate", because generateMetadata does not know

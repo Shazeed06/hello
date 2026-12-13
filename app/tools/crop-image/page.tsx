@@ -5,7 +5,7 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   robots: { index: false, follow: true },
-  title: { absolute: "Crop Image - Free Online Photo Cropper Tool" },
+  title: { absolute: "Crop Image: Free Online Photo Cropper Tool" },
   description:
     "Free image cropper: drag the crop box or type X, Y, width and height, use 1:1, 4:3 or 16:9 presets, then download as JPG, PNG or WebP. All in your browser.",
   alternates: { canonical: "/tools/crop-image" },
@@ -13,9 +13,9 @@ export const metadata: Metadata = {
     type: "website",
     siteName: site.name,
     url: "https://coinmind.in/tools/crop-image",
-    title: "Crop Image - Free Online Photo Cropper Tool",
+    title: "Crop Image: Free Online Photo Cropper Tool",
     description:
-      "Crop photos with a draggable box or exact pixel values and aspect-ratio presets. 100% private - nothing is uploaded.",
+      "Crop photos with a draggable box or exact pixel values and aspect-ratio presets. 100% private: nothing is uploaded.",
     locale: "en_IN",
     images: [
       {

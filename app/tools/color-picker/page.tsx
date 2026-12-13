@@ -5,7 +5,7 @@ import ColorPicker from "@/components/tools/ColorPicker";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "Color Picker - HEX, RGB & HSL Converter" },
+  title: { absolute: "Color Picker: HEX, RGB & HSL Converter" },
   description:
     "Free online color picker. Pick a color and get HEX, RGB and HSL values that stay in sync, with one-click copy and instant tints and shades. 100% private.",
   alternates: { canonical: "/tools/color-picker" },
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     type: "website",
     siteName: site.name,
     url: "https://coinmind.in/tools/color-picker",
-    title: "Color Picker - HEX, RGB & HSL Converter",
+    title: "Color Picker: HEX, RGB & HSL Converter",
     description:
       "Pick a color and convert between HEX, RGB and HSL with one-click copy and instant tints and shades. Runs entirely in your browser.",
     locale: "en_IN",

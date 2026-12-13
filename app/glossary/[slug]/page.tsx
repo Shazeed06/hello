@@ -42,7 +42,7 @@ const GLOSSARY_TITLE_OVERRIDES: Record<string, { title: string; desc?: string }>
   },
   "fixed-deposit": {
     title: "Fixed Deposit (FD) Meaning, 2026 Bank Rates & TDS Rules",
-    desc: "What is a Fixed Deposit (FD)? Check SBI/HDFC 2026 FD interest rates, senior citizen extra rates, ₹40K–₹50K TDS limit & maturity calculator.",
+    desc: "What is a Fixed Deposit (FD)? Check SBI/HDFC 2026 FD interest rates, senior citizen extra rates, ₹40K to ₹50K TDS limit & maturity calculator.",
   },
   "demat-account": {
     title: "Demat Account Meaning, AMC Charges & How to Open (2026)",
@@ -50,11 +50,11 @@ const GLOSSARY_TITLE_OVERRIDES: Record<string, { title: string; desc?: string }>
   },
   "recurring-deposit": {
     title: "Recurring Deposit (RD) Meaning, 2026 Interest Rates & Tax",
-    desc: "What is a Recurring Deposit (RD)? Monthly savings rates (6.5%–7.5%), premature withdrawal rules, TDS & instant RD maturity calculation.",
+    desc: "What is a Recurring Deposit (RD)? Monthly savings rates (6.5% to 7.5%), premature withdrawal rules, TDS & instant RD maturity calculation.",
   },
   "credit-score": {
-    title: "Credit Score Meaning, 300–900 Scale & Free Simulator (2026)",
-    desc: "What is a good credit score in India? Check the 300–900 CIBIL scale (750+ = Excellent), 5 scoring weights, interactive 90-day simulator & 750+ roadmap.",
+    title: "Credit Score Meaning, 300 to 900 Scale & Free Simulator (2026)",
+    desc: "What is a good credit score in India? Check the 300 to 900 CIBIL scale (750+ = Excellent), 5 scoring weights, interactive 90-day simulator & 750+ roadmap.",
   },
 };
 
@@ -102,7 +102,7 @@ export async function generateMetadata({
           url: "/opengraph-image",
           width: 1200,
           height: 630,
-          alt: `${term.term} - meaning and definition`,
+          alt: `${term.term}, meaning and definition`,
         },
       ],
     },
@@ -324,7 +324,7 @@ export default async function Page({
                       href={`/glossary/${r.slug}`}
                       className="inline-flex items-center gap-1.5 rounded-full border border-line bg-bg px-3 py-1.5 text-sm text-ink-soft hover:border-forest hover:text-forest transition-colors"
                     >
-                      <IconCheck className="h-3.5 w-3.5 text-forest" />
+                      <IconCheck className="h-3.5 w-3.5 text-ink" />
                       {r.term}
                     </Link>
                   ))}

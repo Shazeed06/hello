@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { HOME } from "@/lib/seo";
 import StructuredData from "@/components/home/StructuredData";
 import HeroSection from "@/components/home/HeroSection";
+import MoneyStory from "@/components/home/MoneyStory";
 import FeaturedCalculators from "@/components/home/FeaturedCalculators";
 import FinanceCategories from "@/components/home/FinanceCategories";
 import HowCalculatorsWork from "@/components/home/HowCalculatorsWork";
@@ -21,6 +22,7 @@ export default function Home() {
     <>
       <StructuredData />
       <HeroSection />
+      <MoneyStory />
       <FeaturedCalculators />
       <FinanceCategories />
       <HowCalculatorsWork />

@@ -106,7 +106,7 @@ Legal basis: Section 115BBH, Finance Act 2022`;
   }, [showTable, txnType, buyPrice, sellPrice, quantity, tdsCredit, result]);
 
   return (
-    <div className="grid lg:grid-cols-[1.2fr_0.8fr] gap-6">
+    <div className="calc-grid grid lg:grid-cols-[1.2fr_0.8fr] gap-6">
       <div className="rounded-2xl border border-line bg-card p-6 sm:p-7">
         <h2 className="font-display text-xl text-ink">Transaction details</h2>
         <p className="mt-1 text-sm text-ink-faint">Section 115BBH &middot; FY 2026-27 &middot; India</p>
@@ -200,6 +200,16 @@ Legal basis: Section 115BBH, Finance Act 2022`;
             </table>
           </div>
         )}
+
+        <div className="mt-5 rounded-xl bg-card border border-line p-4 text-sm text-ink-soft leading-relaxed">
+          {txn.note}
+        </div>
+        <p className="mt-4 text-xs text-ink-faint leading-relaxed">
+          As per Section 115BBH of Finance Act 2022. No deduction or set-off
+          of any loss is allowed against VDA income. 1% TDS applies on
+          transfers above the threshold under Section 194S. Always verify
+          with a qualified tax professional before filing.
+        </p>
       </div>
 
       <div className="calc-result rounded-3xl p-6 sm:p-7">
@@ -250,10 +260,6 @@ Legal basis: Section 115BBH, Finance Act 2022`;
           <Stat label="Effective tax rate" value={`${result.effectiveTaxRate.toFixed(2)}%`} accent="ink" />
         </div>
 
-        <div className="mt-5 rounded-xl bg-card border border-line p-4 text-sm text-ink-soft leading-relaxed">
-          {txn.note}
-        </div>
-
         <div className="mt-5 flex flex-wrap gap-2">
           <button
             type="button"
@@ -264,12 +270,6 @@ Legal basis: Section 115BBH, Finance Act 2022`;
           </button>
         </div>
 
-        <p className="mt-4 text-xs text-ink-faint leading-relaxed">
-          As per Section 115BBH of Finance Act 2022. No deduction or set-off
-          of any loss is allowed against VDA income. 1% TDS applies on
-          transfers above the threshold under Section 194S. Always verify
-          with a qualified tax professional before filing.
-        </p>
       </div>
     </div>
   );

@@ -5,7 +5,7 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   robots: { index: false, follow: true },
-  title: { absolute: "Rotate & Flip Image - Free Online Image Rotator" },
+  title: { absolute: "Rotate & Flip Image: Free Online Image Rotator" },
   description:
     "Free tool to rotate an image 90° left or right and flip it horizontally or vertically, with a live preview. Download as JPG, PNG or WebP.",
   alternates: { canonical: "/tools/rotate-image" },
@@ -13,9 +13,9 @@ export const metadata: Metadata = {
     type: "website",
     siteName: site.name,
     url: "https://coinmind.in/tools/rotate-image",
-    title: "Rotate & Flip Image - Free Online Image Rotator",
+    title: "Rotate & Flip Image: Free Online Image Rotator",
     description:
-      "Rotate images left or right and mirror them horizontally or vertically with a live preview. 100% private - nothing is uploaded.",
+      "Rotate images left or right and mirror them horizontally or vertically with a live preview. 100% private: nothing is uploaded.",
     locale: "en_IN",
     images: [
       {

@@ -466,7 +466,7 @@ For a Rs 72,000 investment (3 kW system after subsidy), you earn returns equival
 
 Here is your complete guide to the Ayushman Bharat card -- who qualifies, what is covered, and exactly how to apply.
 
-## What Is Ayushman Bharat - PMJAY?
+## What Is Ayushman Bharat: PMJAY?
 
 Ayushman Bharat Pradhan Mantri Jan Arogya Yojana (PMJAY) was launched on 23 September 2018. It provides:
 
@@ -957,7 +957,7 @@ This guide covers everything you need -- EMI calculations, 2026 interest rate co
 
 EMI (Equated Monthly Instalment) is calculated using this formula:
 
-**EMI = P x R x (1+R)^N / [(1+R)^N - 1]**
+**EMI = P x R x (1+R)^N / [(1+R)^N − 1]**
 
 Where:
 - P = Principal loan amount
@@ -1149,7 +1149,7 @@ The entire process typically takes 2-4 weeks from application to disbursement.
     faq: [
       {
         q: "How is home loan EMI calculated?",
-        a: "Home loan EMI is calculated using the formula: EMI = P x R x (1+R)^N / [(1+R)^N - 1], where P is the loan amount, R is the monthly interest rate, and N is the total number of monthly instalments. Use our EMI calculator at /calculators/emi for instant results.",
+        a: "Home loan EMI is calculated using the formula: EMI = P x R x (1+R)^N / [(1+R)^N − 1], where P is the loan amount, R is the monthly interest rate, and N is the total number of monthly instalments. Use our EMI calculator at /calculators/emi for instant results.",
       },
       {
         q: "What is the minimum CIBIL score for a home loan?",

@@ -5,18 +5,18 @@ import ImageToBase64 from "@/components/tools/ImageToBase64";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "Image to Base64 - Free Data URI Encoder" },
+  title: { absolute: "Image to Base64: Free Data URI Encoder" },
   description:
-    "Free image to Base64 encoder. Convert any image to a data URI with ready-to-copy HTML <img> and CSS snippets. 100% private - encoded in your browser.",
+    "Free image to Base64 encoder. Convert any image to a data URI with ready-to-copy HTML <img> and CSS snippets. 100% private: encoded in your browser.",
   alternates: { canonical: "/tools/image-to-base64" },
   robots: { index: false, follow: true },
   openGraph: {
     type: "website",
     siteName: site.name,
     url: "https://coinmind.in/tools/image-to-base64",
-    title: "Image to Base64 - Free Data URI Encoder",
+    title: "Image to Base64: Free Data URI Encoder",
     description:
-      "Convert any image to a Base64 data URI with ready-to-copy HTML and CSS snippets. 100% private - your image never leaves your browser.",
+      "Convert any image to a Base64 data URI with ready-to-copy HTML and CSS snippets. 100% private: your image never leaves your browser.",
     locale: "en_IN",
     images: [
       {

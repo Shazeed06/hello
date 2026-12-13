@@ -14,13 +14,13 @@ import { AdSlot } from "@/components/AdSlot";
 import { site } from "@/lib/site";
 
 // Maps calculator slug → relevant hub page(s)
-const HUB_SIP = { label: "SIP Hub - guides, ELSS, step-up SIP, and more", href: "/sip" };
-const HUB_INVESTING = { label: "Investing Hub - mutual funds, stocks, gold, and more", href: "/investing" };
-const HUB_INCOME_TAX = { label: "Income Tax Hub - regimes, deductions, ITR filing, and more", href: "/income-tax" };
-const HUB_LOANS = { label: "Loans Hub - home loans, car loans, personal loans, and more", href: "/loans" };
-const HUB_SAVINGS = { label: "Savings Hub - FD, PPF, RD, savings strategies, and more", href: "/savings" };
-const HUB_RETIREMENT = { label: "Retirement Hub - NPS, EPF, FIRE, pension planning, and more", href: "/retirement" };
-const HUB_BUDGETING = { label: "Budgeting Hub - cash flow, expense tracking, and financial health", href: "/budgeting" };
+const HUB_SIP = { label: "SIP Hub: guides, ELSS, step-up SIP, and more", href: "/sip" };
+const HUB_INVESTING = { label: "Investing Hub: mutual funds, stocks, gold, and more", href: "/investing" };
+const HUB_INCOME_TAX = { label: "Income Tax Hub: regimes, deductions, ITR filing, and more", href: "/income-tax" };
+const HUB_LOANS = { label: "Loans Hub: home loans, car loans, personal loans, and more", href: "/loans" };
+const HUB_SAVINGS = { label: "Savings Hub: FD, PPF, RD, savings strategies, and more", href: "/savings" };
+const HUB_RETIREMENT = { label: "Retirement Hub: NPS, EPF, FIRE, pension planning, and more", href: "/retirement" };
+const HUB_BUDGETING = { label: "Budgeting Hub: cash flow, expense tracking, and financial health", href: "/budgeting" };
 
 const HUB_LINKS: Record<string, { label: string; href: string }> = {
   // SIP
@@ -235,7 +235,7 @@ export default function CalcPage({
       </nav>
 
       {/* Header */}
-      <header className="mt-6 max-w-3xl">
+      <header className="mt-6">
         <div className="flex items-center gap-4">
           <span className="hidden h-16 w-16 shrink-0 place-items-center rounded-[20px] bg-paper-2 text-ink sm:grid">
             <CalcIcon slug={slug} size={36} />
@@ -247,14 +247,14 @@ export default function CalcPage({
         <p className="mt-4 text-base sm:text-lg text-ink-soft">{subtitle}</p>
         <p className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm font-semibold text-gold-ink">
           <span>Free calculator</span>
-          <span className="text-ink-faint font-medium">Verified FY 2026–27</span>
+          <span className="text-ink-faint font-medium">Verified FY 2026-27</span>
         </p>
         {quickAnswer && (
-          <div className="mt-5 border-l-[3px] border-gold pl-4 text-sm text-text max-w-2xl">
+          <div className="mt-5 border-l-[3px] border-gold pl-4 text-sm text-text max-w-4xl">
             <p className="font-semibold text-text mb-1">{quickAnswer.title}</p>
             <p className="text-text-muted leading-relaxed">{quickAnswer.text}</p>
             {quickAnswer.formula && (
-              <p className="mt-2 text-xs text-text-muted font-mono">{quickAnswer.formula}</p>
+              <p className="mt-2 text-sm font-medium text-text">{quickAnswer.formula}</p>
             )}
           </div>
         )}
@@ -270,7 +270,7 @@ export default function CalcPage({
           them carried a disclaimer while components/ToolPageLayout.tsx already
           showed one on the PDF and image utilities. It sits directly under the
           result so it is read with the numbers, not after 2000 words of copy. */}
-      <div className="mt-6 max-w-3xl">
+      <div className="mt-6">
         <FinancialDisclaimer type={disclaimerType} />
       </div>
 
@@ -282,10 +282,10 @@ export default function CalcPage({
           sidebar keeps related calculators, comparisons and the topic hub in
           view, which also strengthens internal linking on these high-intent
           pages. On mobile the sidebar stacks below the article. */}
-      <div className="mt-12 sm:mt-16 grid gap-10 lg:grid-cols-12 lg:gap-12">
+      <div className="mt-12 sm:mt-16 grid gap-10 lg:grid-cols-[minmax(0,1fr)_300px] lg:gap-14">
         {/* Main article column */}
-        <div className="lg:col-span-8 min-w-0">
-          <p className="max-w-[640px] text-ink-soft leading-relaxed">{intro}</p>
+        <div className="min-w-0">
+          <p className="text-ink-soft leading-relaxed">{intro}</p>
 
           {/* How it works */}
           <section className="mt-12">
@@ -314,7 +314,7 @@ export default function CalcPage({
         </div>
 
         {/* Sticky sidebar */}
-        <aside className="lg:col-span-4">
+        <aside>
           <div className="space-y-6 lg:sticky lg:top-24">
             {/* Related calculators */}
             {related.length > 0 && (
@@ -335,7 +335,7 @@ export default function CalcPage({
                         </span>
                         <span className="mt-0.5 block text-xs text-ink-faint line-clamp-1">{c.blurb}</span>
                       </span>
-                      <IconArrow className="mt-1 h-3.5 w-3.5 shrink-0 text-ink-faint transition-transform group-hover:translate-x-0.5 group-hover:text-forest" />
+                      <IconArrow className="mt-1 h-3.5 w-3.5 shrink-0 text-ink-faint transition-transform group-hover:translate-x-0.5 group-hover:text-ink" />
                     </Link>
                   ))}
                 </div>

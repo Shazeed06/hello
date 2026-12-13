@@ -5,16 +5,16 @@ import TextCompare from "@/components/tools/TextCompare";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "Text Compare - Free Online Diff Checker" },
+  title: { absolute: "Text Compare: Free Online Diff Checker" },
   description:
-    "Free text compare and diff checker. Paste two versions and see added, removed and unchanged lines highlighted instantly. 100% private - runs in your browser.",
+    "Free text compare and diff checker. Paste two versions and see added, removed and unchanged lines highlighted instantly. 100% private: runs in your browser.",
   alternates: { canonical: "/tools/text-compare" },
   robots: { index: false, follow: true },
   openGraph: {
     type: "website",
     siteName: site.name,
     url: `${site.url}/tools/text-compare`,
-    title: "Text Compare - Free Online Diff Checker",
+    title: "Text Compare: Free Online Diff Checker",
     description:
       "Compare two blocks of text line by line and see exactly what changed. Free, private and instant, right in your browser.",
     locale: "en_IN",

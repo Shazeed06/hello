@@ -379,7 +379,7 @@ export default function UnitConverter() {
         ) : (
           <>
             <p className="mt-1 font-display text-4xl font-600 text-ink-faint">
-              -
+              N/A
             </p>
             <p className="mt-3 text-sm text-ink-faint">
               Enter a number to convert.

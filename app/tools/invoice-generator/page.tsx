@@ -4,15 +4,15 @@ import { ToolPageLayout } from "@/components/ToolPageLayout";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "Free Invoice Generator - Make Invoices Online" },
+  title: { absolute: "Free Invoice Generator: Make Invoices Online" },
   description:
-    "Free invoice generator with a live preview and one-click PDF. Create professional invoices for your clients in minutes - add tax, pick a currency. No sign-up.",
+    "Free invoice generator with a live preview and one-click PDF. Create professional invoices for your clients in minutes, add tax, pick a currency. No sign-up.",
   alternates: { canonical: "/tools/invoice-generator" },
   openGraph: {
     type: "website",
     siteName: site.name,
     url: `${site.url}/tools/invoice-generator`,
-    title: "Free Invoice Generator - Make Invoices Online",
+    title: "Free Invoice Generator: Make Invoices Online",
     description:
       "Create professional invoices with a live preview and free PDF download. Add line items, tax and your currency of choice. 100% private, made in your browser.",
     locale: "en_IN",
@@ -122,7 +122,7 @@ export default function Page() {
           },
           {
             step: "List the work you did",
-            detail: "Add line items for each product or service you are charging for. Write a clear, specific description, enter the quantity and the unit price, and the line total is calculated automatically. Use descriptions your client will recognise. \"Website redesign - homepage and blog pages\" is far better than \"Design work\" when they review the invoice weeks later. Add as many line items as you need.",
+            detail: "Add line items for each product or service you are charging for. Write a clear, specific description, enter the quantity and the unit price, and the line total is calculated automatically. Use descriptions your client will recognise. \"Website redesign: homepage and blog pages\" is far better than \"Design work\" when they review the invoice weeks later. Add as many line items as you need.",
           },
           {
             step: "Set your tax rate and currency",

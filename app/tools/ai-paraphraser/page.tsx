@@ -6,17 +6,17 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   robots: { index: false, follow: true },
-  title: { absolute: "AI Paraphrasing Tool - Free Rewriter" },
+  title: { absolute: "AI Paraphrasing Tool: Free Rewriter" },
   description:
-    "Free AI paraphrasing tool. Instantly rewrite and rephrase any text in seven styles - fluent, formal, casual, simple, shorten or expand. No sign-up.",
+    "Free AI paraphrasing tool. Instantly rewrite and rephrase any text in seven styles, fluent, formal, casual, simple, shorten or expand. No sign-up.",
   alternates: { canonical: "/tools/ai-paraphraser" },
   openGraph: {
     type: "website",
     siteName: site.name,
     url: "https://coinmind.in/tools/ai-paraphraser",
-    title: "AI Paraphrasing Tool - Free Rewriter",
+    title: "AI Paraphrasing Tool: Free Rewriter",
     description:
-      "Rewrite and rephrase any text in seconds with AI. Choose from fluent, formal, casual, simple, shorten or expand styles - free and no sign-up.",
+      "Rewrite and rephrase any text in seconds with AI. Choose from fluent, formal, casual, simple, shorten or expand styles, free and no sign-up.",
     locale: "en_IN",
     images: [
       {

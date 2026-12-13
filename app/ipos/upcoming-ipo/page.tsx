@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     locale: "en_IN",
     title: "Upcoming IPO India: Pipeline & Regulatory Checklist",
     description:
-      "Most-awaited Indian mainboard IPOs in the SEBI pipeline — Jio Platforms, NSE, PhonePe, Zepto, OYO, Hero FinCorp & Razorpay.",
+      "Most-awaited Indian mainboard IPOs in the SEBI pipeline: Jio Platforms, NSE, PhonePe, Zepto, OYO, Hero FinCorp & Razorpay.",
     url: `${site.url}/ipos/upcoming-ipo`,
     images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: site.name }],
   },
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Upcoming IPO India: Pipeline & Regulatory Checklist",
     description:
-      "Most-awaited Indian mainboard IPOs in the SEBI pipeline — Jio Platforms, NSE, PhonePe, Zepto, OYO, Hero FinCorp & Razorpay.",
+      "Most-awaited Indian mainboard IPOs in the SEBI pipeline: Jio Platforms, NSE, PhonePe, Zepto, OYO, Hero FinCorp & Razorpay.",
     images: ["/opengraph-image"],
   },
 };
@@ -52,7 +52,7 @@ const FAQS = [
   },
   {
     q: "Which large companies are in the Indian IPO pipeline?",
-    a: "Prominent names tracked by investors include Reliance Jio Platforms, National Stock Exchange (NSE), PhonePe, Zepto, OYO (Oravel Stays), Hero FinCorp, and Razorpay — all awaiting formal RHP timelines.",
+    a: "Prominent names tracked by investors include Reliance Jio Platforms, National Stock Exchange (NSE), PhonePe, Zepto, OYO (Oravel Stays), Hero FinCorp, and Razorpay, all awaiting formal RHP timelines.",
   },
   {
     q: "How do I apply for an upcoming IPO?",
@@ -130,7 +130,7 @@ export default function UpcomingIpoPage() {
         <div className="container-main max-w-[900px] py-10 sm:py-14 space-y-8">
           <div className="rounded-2xl border border-border bg-white p-5">
             <p className="text-text font-semibold leading-relaxed">
-              Major private companies in India&apos;s IPO watchlist include Reliance Jio Platforms, National Stock Exchange (NSE), PhonePe, Zepto, OYO, Razorpay, and Hero FinCorp. None of these have active RHP subscription dates declared yet — check official BSE/NSE public-issue circulars for live openings.
+              Major private companies in India&apos;s IPO watchlist include Reliance Jio Platforms, National Stock Exchange (NSE), PhonePe, Zepto, OYO, Razorpay, and Hero FinCorp. None of these have active RHP subscription dates declared yet, check official BSE/NSE public-issue circulars for live openings.
             </p>
           </div>
 
@@ -185,7 +185,7 @@ export default function UpcomingIpoPage() {
 
           {/* FAQ */}
           <section className="space-y-4">
-            <h2 className="font-display text-xl sm:text-2xl text-ink">Upcoming IPO - FAQs</h2>
+            <h2 className="font-display text-xl sm:text-2xl text-ink">Upcoming IPO: FAQs</h2>
             <FaqAccordion items={FAQS} />
           </section>
 

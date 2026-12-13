@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     url: "https://coinmind.in/tools/are-you-rich",
     title: "Are You Rich? Income Percentile Calculator",
     description:
-      "Enter your income and country to estimate your income percentile - and find out where you rank versus everyone else.",
+      "Enter your income and country to estimate your income percentile, and find out where you rank versus everyone else.",
     locale: "en_IN",
     images: [
       {

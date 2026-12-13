@@ -73,7 +73,7 @@ export async function generateMetadata({
       url: `${site.url}/income-tax/${slug}`,
       siteName: site.name,
       locale: "en_IN",
-      title: `Income Tax on ₹${label} Salary - FY 2026-27`,
+      title: `Income Tax on ₹${label} Salary: FY 2026-27`,
       description: `New regime tax on ₹${label}: ${taxStr} (${rateStr}% effective). Full slab-by-slab breakdown, old-vs-new comparison and a free calculator.`,
       images: [
         {
@@ -183,7 +183,7 @@ export default async function Page({
       a: `Your gross monthly salary is roughly ${monthlyGrossStr}. After income tax of ${taxStr} a year, the take-home is about ${monthlyInHandStr} a month. This is before EPF, professional tax and any other payroll deductions your employer applies.`,
     },
     {
-      q: `New regime or old regime - which is better for a ₹${label} salary?`,
+      q: `New regime or old regime: which is better for a ₹${label} salary?`,
       a:
         savings > 0
           ? `With no deductions beyond the standard deduction, the new regime (${taxStr}) beats the old regime (${oldStr}) at this income. The old regime only pulls ahead if you claim large deductions such as 80C, 80D, home-loan interest and HRA. Use the calculator below with your actual deductions to confirm.`
@@ -425,7 +425,7 @@ export default async function Page({
                     className="border-b border-line last:border-0 text-ink-soft"
                   >
                     <td className="px-4 py-3">
-                      {formatCurrency(s.from)} - {formatCurrency(s.to)}
+                      {formatCurrency(s.from)} to {formatCurrency(s.to)}
                     </td>
                     <td className="px-4 py-3">{Math.round(s.rate * 100)}%</td>
                     <td className="px-4 py-3 text-right font-medium text-ink">
@@ -677,7 +677,7 @@ export default async function Page({
               href={`/income-tax/${salarySlug(s)}`}
               className="inline-flex items-center gap-1.5 rounded-full border border-line bg-card px-4 py-2 text-sm text-ink-soft hover:border-forest hover:text-forest transition-colors"
             >
-              <IconCheck className="h-3.5 w-3.5 text-forest" />₹{salaryLabel(s)}
+              <IconCheck className="h-3.5 w-3.5 text-ink" />₹{salaryLabel(s)}
             </Link>
           ))}
         </div>

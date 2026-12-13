@@ -149,7 +149,7 @@ export default function JioIpoGmpTodayPage() {
           </div>
 
           <section className="space-y-4">
-            <h2 className="font-display text-xl sm:text-2xl text-ink">Jio IPO GMP — FAQs</h2>
+            <h2 className="font-display text-xl sm:text-2xl text-ink">Jio IPO GMP: FAQs</h2>
             <FaqAccordion items={FAQS} />
           </section>
 

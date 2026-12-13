@@ -1,8 +1,9 @@
 import { calcMeta } from "@/lib/seo";
 import CagrCalculator from "@/components/calc/CagrCalculator";
 import CalcPage from "@/components/calc/CalcPage";
+import { Formula, Eq, Frac, Pow } from "@/components/calc/Formula";
 
-export const metadata = calcMeta("cagr", "CAGR Calculator 2026 - Compound Annual Growth Rate", "Free CAGR calculator for 2026. Turn an investment's start and end value into a smoothed annual growth rate, absolute return and total gain.");
+export const metadata = calcMeta("cagr", "CAGR Calculator 2026: Compound Annual Growth Rate", "Free CAGR calculator for 2026. Turn an investment's start and end value into a smoothed annual growth rate, absolute return and total gain.");
 
 export default function Page() {
   return (
@@ -17,9 +18,9 @@ export default function Page() {
         body: (
           <>
             <p>The calculator uses the standard CAGR formula:</p>
-            <p className="rounded-xl bg-paper-2 px-4 py-3 font-mono text-sm text-ink">
-              CAGR = (Final value / Initial value)^(1 / years) &minus; 1
-            </p>
+            <Formula>
+              <Eq name="CAGR">(<Frac top="Final value" bottom="Initial value" />)<Pow>1 / years</Pow> − 1</Eq>
+            </Formula>
             <p>
               The result is expressed as a percentage. For example, growing{" "}
               &#8377;100,000 into &#8377;200,000 over 5 years works out to a CAGR

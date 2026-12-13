@@ -1,10 +1,11 @@
 import { calcMeta } from "@/lib/seo";
 import RetirementCalculator from "@/components/calc/RetirementCalculator";
 import CalcPage from "@/components/calc/CalcPage";
+import { Formula, Eq, Frac, Pow } from "@/components/calc/Formula";
 
 export const metadata = calcMeta(
   "retirement",
-  "Retirement Calculator India 2026 - How Much You Need",
+  "Retirement Calculator India 2026: How Much You Need",
   "Free retirement calculator for India. Calculate the retirement amount and corpus you need, plus the monthly SIP to get there in time."
 );
 
@@ -16,7 +17,7 @@ export default function Page() {
       subtitle="Find the corpus you need to retire comfortably and the monthly SIP to get there in time."
       calculator={<RetirementCalculator />}
       sources={[
-        { label: "Reserve Bank of India - Inflation Data", href: "https://www.rbi.org.in" },
+        { label: "Reserve Bank of India: Inflation Data", href: "https://www.rbi.org.in" },
         { label: "PFRDA / NPS Trust", href: "https://www.npstrust.org.in" },
         { label: "EPFO", href: "https://www.epfindia.gov.in" },
       ]}
@@ -28,15 +29,15 @@ export default function Page() {
             <p>
               The calculation has two stages. First, we compute your inflation-adjusted annual expenses at retirement age:
             </p>
-            <p className="rounded-xl bg-paper-2 px-4 py-3 font-mono text-sm text-ink">
-              Future Expenses = Current Expenses × (1 + inflation)^years_to_retire
-            </p>
+            <Formula>
+              <Eq name="Future Expenses">Current Expenses × (1 + inflation)<Pow>years_to_retire</Pow></Eq>
+            </Formula>
             <p>
               Then we find the corpus needed to fund those expenses for your retirement horizon using the present value of an annuity formula, assuming a post-retirement return:
             </p>
-            <p className="rounded-xl bg-paper-2 px-4 py-3 font-mono text-sm text-ink">
-              Corpus = Future Annual Expenses × [1 − (1+r)^−n] / r
-            </p>
+            <Formula>
+              <Eq name="Corpus">Future Annual Expenses × <Frac top={<>1 − (1+r)<Pow>−n</Pow></>} bottom="r" /></Eq>
+            </Formula>
             <p>
               Finally, the required monthly SIP to accumulate that corpus by retirement is calculated using the future value of an annuity formula.
             </p>

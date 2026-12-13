@@ -128,7 +128,7 @@ export default function CurrencyConverter({
           <label className="text-sm font-medium text-ink-soft">Converted to</label>
           <div className="mt-1.5 flex gap-2">
             <div className="flex-1 rounded-lg bg-paper-2 px-3 py-2.5 text-sm font-semibold text-forest truncate">
-              {result !== null ? fmt(result, to) : error ? "-" : "…"}
+              {result !== null ? fmt(result, to) : error ? "N/A" : "…"}
             </div>
             <select aria-label="Convert to currency" value={to} onChange={(e) => setTo(e.target.value)} className={select}>
               {POPULAR.map((c) => (

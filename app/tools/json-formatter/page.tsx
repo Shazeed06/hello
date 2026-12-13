@@ -5,18 +5,18 @@ import JsonFormatter from "@/components/tools/JsonFormatter";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "JSON Formatter & Validator - Free Online" },
+  title: { absolute: "JSON Formatter & Validator: Free Online" },
   description:
-    "Free online JSON formatter, beautifier and validator. Pretty-print, minify, and see the exact parse error with its location - 100% private.",
+    "Free online JSON formatter, beautifier and validator. Pretty-print, minify, and see the exact parse error with its location: 100% private.",
   alternates: { canonical: "/tools/json-formatter" },
   robots: { index: false, follow: true },
   openGraph: {
     type: "website",
     siteName: site.name,
     url: "https://coinmind.in/tools/json-formatter",
-    title: "JSON Formatter & Validator - Free Online",
+    title: "JSON Formatter & Validator: Free Online",
     description:
-      "Beautify, minify and validate JSON with precise error locations. 100% private - your data never leaves your browser.",
+      "Beautify, minify and validate JSON with precise error locations. 100% private: your data never leaves your browser.",
     locale: "en_IN",
     images: [
       {

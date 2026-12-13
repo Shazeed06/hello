@@ -78,7 +78,7 @@ export default function Page() {
           <p className={s.kicker}>India&apos;s Free Financial Calculators</p>
           <h1>Plan Smarter.<br />Build a <span className={s.mark}>Brighter Future.</span></h1>
           <p className={s.lede}>
-            Explore {LIVE.length}+ free calculators to plan your investments, loans, taxes and savings. Accurate, private, and made for India — no sign-up.
+            Explore {LIVE.length}+ free calculators to plan your investments, loans, taxes and savings. Accurate, private, and made for India, no sign-up.
           </p>
           <div className={s.find}>
             <Search size={20} aria-hidden="true" />

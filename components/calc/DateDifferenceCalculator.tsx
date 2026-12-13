@@ -178,7 +178,7 @@ export default function DateDifferenceCalculator() {
   const labelClass = "text-sm font-medium text-ink-soft";
 
   return (
-    <div className="grid lg:grid-cols-[1fr_0.85fr] gap-6">
+    <div className="calc-grid grid lg:grid-cols-[1fr_0.85fr] gap-6">
       {/* Inputs */}
       <div className="rounded-2xl border border-line bg-card p-6 sm:p-7">
         <div>
@@ -300,7 +300,7 @@ export default function DateDifferenceCalculator() {
               Time between dates
             </p>
             <p className="mt-1 font-display text-4xl font-600 text-forest break-words">
-              {between ? pluralize(between.totalDays, "day") : "-"}
+              {between ? pluralize(between.totalDays, "day") : "N/A"}
             </p>
             {between && (between.cal.years > 0 || between.cal.months > 0) && (
               <p className="mt-1 text-sm text-ink-soft">
@@ -313,7 +313,7 @@ export default function DateDifferenceCalculator() {
             <div className="mt-6">
               <Stat
                 label="Total days"
-                value={between ? between.totalDays.toLocaleString() : "-"}
+                value={between ? between.totalDays.toLocaleString() : "N/A"}
                 accent="forest"
               />
               <Stat
@@ -325,28 +325,28 @@ export default function DateDifferenceCalculator() {
                           ? ` ${between.weekDaysRemainder} d`
                           : ""
                       }`
-                    : "-"
+                    : "N/A"
                 }
                 accent="ink"
               />
               <Stat
                 label="Total months"
-                value={between ? between.totalMonths.toLocaleString() : "-"}
+                value={between ? between.totalMonths.toLocaleString() : "N/A"}
                 accent="ink"
               />
               <Stat
                 label="Total hours"
-                value={between ? between.totalHours.toLocaleString() : "-"}
+                value={between ? between.totalHours.toLocaleString() : "N/A"}
                 accent="brass"
               />
               <Stat
                 label="Weekdays (Mon-Fri)"
-                value={between ? between.weekdays.toLocaleString() : "-"}
+                value={between ? between.weekdays.toLocaleString() : "N/A"}
                 accent="ink"
               />
               <Stat
                 label="Weekend days"
-                value={between ? between.weekends.toLocaleString() : "-"}
+                value={between ? between.weekends.toLocaleString() : "N/A"}
                 accent="ink"
               />
             </div>
@@ -364,18 +364,18 @@ export default function DateDifferenceCalculator() {
               Resulting date
             </p>
             <p className="mt-1 font-display text-4xl font-600 text-forest break-words">
-              {result ? formatFullDate(result.date) : "-"}
+              {result ? formatFullDate(result.date) : "N/A"}
             </p>
 
             <div className="mt-6">
               <Stat
                 label="Lands on"
-                value={result ? result.dayOfWeek : "-"}
+                value={result ? result.dayOfWeek : "N/A"}
                 accent="forest"
               />
               <Stat
                 label="Days from start"
-                value={result ? result.elapsedDays.toLocaleString() : "-"}
+                value={result ? result.elapsedDays.toLocaleString() : "N/A"}
                 accent="brass"
               />
             </div>

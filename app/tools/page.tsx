@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useState, useMemo } from "react";
-import { Search, FileText, Calculator, Wrench, Briefcase, GraduationCap, ArrowRight, Hash, DollarSign, Shield } from "lucide-react";
+import { Search, FileText, Calculator, Wrench, Briefcase, GraduationCap, ArrowRight, Hash, IndianRupee, Shield } from "lucide-react";
 import { Pill, EmptyState } from "@/components/ui";
 
 const ICON_MAP: Record<string, typeof FileText> = {
@@ -10,9 +10,9 @@ const ICON_MAP: Record<string, typeof FileText> = {
   "Business": Briefcase,
   "Students": GraduationCap,
   "Text": Hash,
-  "Money": DollarSign,
+  "Money": IndianRupee,
   "Careers": FileText,
-  "Tax": DollarSign,
+  "Tax": IndianRupee,
 };
 
 type Tool = {
@@ -88,8 +88,8 @@ export default function Page() {
             Lakh/Crore numbers to words. Everything runs locally in your browser with no sign-up and no watermarks.
           </p>
           <div className="mt-4 inline-flex items-center gap-2 rounded-pill border border-border bg-bg-alt px-4 py-2 text-sm text-text-muted">
-            <Shield className="h-4 w-4 text-brand" />
-            100% private - your files never leave your device
+            <Shield className="h-4 w-4 text-ink" />
+            100% private: your files never leave your device
           </div>
         </div>
       </section>
@@ -111,7 +111,7 @@ export default function Page() {
                   </span>
                 </div>
                 <div className="md:col-span-5 bg-bg-alt flex items-center justify-center min-h-[200px]">
-                  <FileText className="h-16 w-16 text-text-muted/30" />
+                  <FileText className="h-28 w-28 text-ink" strokeWidth={0.8} />
                 </div>
               </div>
             </Link>
@@ -119,7 +119,7 @@ export default function Page() {
         </section>
       )}
 
-      <div className="sticky top-16 sm:top-20 z-40 bg-white/80 backdrop-blur-md border-b border-border">
+      <div className="sticky top-16 lg:top-[72px] z-40 bg-white border-b border-border">
         <div className="container-main py-3 space-y-2">
           <div className="relative">
             <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-text-muted" />
@@ -140,7 +140,7 @@ export default function Page() {
                   type="button"
                   aria-pressed={activeCat === cat}
                   onClick={() => setActiveCat(cat)}
-                  className={`whitespace-nowrap rounded-pill px-3 py-1.5 text-sm font-medium transition-colors ${
+                  className={`shrink-0 whitespace-nowrap rounded-pill px-3 py-1.5 text-sm font-medium transition-colors ${
                     activeCat === cat
                       ? "bg-brand text-white"
                       : "bg-bg-alt text-text-muted hover:text-text border border-border"
@@ -166,7 +166,7 @@ export default function Page() {
                 return (
                   <section key={cat}>
                     <div className="flex items-center gap-2 mb-6">
-                      <CatIcon className="h-5 w-5 text-brand" />
+                      <CatIcon className="h-5 w-5 text-ink" />
                       <h2 className="text-base font-semibold text-text">{cat}</h2>
                     </div>
                     <div className="grid grid-cols-2 sm:grid-cols-3 gap-4 lg:grid-cols-3">
@@ -176,7 +176,7 @@ export default function Page() {
                         return (
                           <Link key={t.slug} href={t.href} className="card card-h-full p-4">
                             <div className="flex items-start justify-between">
-                              <Icon className="h-8 w-8 text-brand" />
+                              <Icon className="h-8 w-8 text-ink" />
                               <span className="eyebrow text-text-muted">{t.tag}</span>
                             </div>
                             <CardBody>

@@ -2,9 +2,10 @@ import { calcMeta } from "@/lib/seo";
 import { calculators } from "@/lib/data";
 import RdCalculator from "@/components/calc/RdCalculator";
 import CalcPage from "@/components/calc/CalcPage";
+import { Formula, Eq, Frac, Pow } from "@/components/calc/Formula";
 
 const CALC = calculators.find((c) => c.slug === "rd")!;
-export const metadata = calcMeta("rd", CALC.title + " - Recurring Deposit Maturity & Interest", CALC.blurb);
+export const metadata = calcMeta("rd", CALC.title + ": Recurring Deposit Maturity & Interest", CALC.blurb);
 
 export default function Page() {
   return (
@@ -27,9 +28,9 @@ export default function Page() {
               so the total maturity value is the sum of every installment grown
               to the end of the term. The standard recurring deposit formula is:
             </p>
-            <p className="rounded-xl bg-paper-2 px-4 py-3 font-mono text-sm text-ink">
-              M = P × [ (1 + i)ⁿ &minus; 1 ] / [ 1 &minus; (1 + i)^(&minus;1/3) ]
-            </p>
+            <Formula>
+              <Eq name="M">P × <Frac top={<>(1 + i)<Pow>n</Pow> − 1</>} bottom={<>1 − (1 + i)<Pow>−1/3</Pow></>} /></Eq>
+            </Formula>
             <p>
               Where <strong>P</strong> is your monthly deposit,{" "}
               <strong>i</strong> is the quarterly interest rate (annual rate ÷

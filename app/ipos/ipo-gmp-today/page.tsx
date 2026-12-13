@@ -1,4 +1,5 @@
-﻿import type { Metadata } from "next";
+import { AlertTriangle } from "lucide-react";
+import type { Metadata } from "next";
 import Link from "next/link";
 import { site } from "@/lib/site";
 import IpoGmpTracker from "@/components/IpoGmpTracker";
@@ -63,7 +64,7 @@ export default function IpoGmpTodayPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
-    headline: "IPO GMP Guide — How Grey Market Premium & Listing Gains Work",
+    headline: "IPO GMP Guide: How Grey Market Premium & Listing Gains Work",
     description:
       "Guide to Indian IPO grey market premium (GMP) formulas, upcoming pipeline tracker, and official BSE/NSE allotment links.",
     url: `${site.url}/ipos/ipo-gmp-today`,
@@ -162,7 +163,7 @@ export default function IpoGmpTodayPage() {
           {/* Important Caveat */}
           <div className="rounded-2xl bg-amber-50/80 border border-amber-200 p-5 text-amber-900 text-xs leading-relaxed space-y-1.5">
             <h3 className="font-bold text-sm text-amber-950 flex items-center gap-1.5">
-              ⚠️ Essential Regulatory Disclaimer on Grey Market Trading
+              <AlertTriangle className="h-4 w-4 shrink-0" aria-hidden="true" />Essential Regulatory Disclaimer on Grey Market Trading
             </h3>
             <p>
               The grey market is informal and entirely unregulated by the Securities and Exchange Board of India (SEBI), BSE, or NSE. Quoted GMP values reflect dealer sentiment and do not guarantee actual listing returns. Always base investment decisions on company financials in the Red Herring Prospectus (RHP).

@@ -28,7 +28,7 @@ export const metadata: Metadata = {
 const LAST_UPDATED = "25 October 2026";
 
 const IPO_DETAILS = [
-  { label: "Price Band", value: "₹1,585 - ₹1,665 per share" },
+  { label: "Price Band", value: "₹1,585 to ₹1,665 per share" },
   { label: "Lot Size", value: "9 shares (1 lot)" },
   { label: "Min. Investment (retail)", value: "₹14,985 (9 × ₹1,665)" },
   { label: "Issue Size", value: "~₹1,200 crore (100% Offer for Sale)" },
@@ -46,14 +46,14 @@ const IPO_DETAILS = [
 ];
 
 const PROS = [
-  "Backed by the Edelweiss group - strong brand recall and an established alternative-assets franchise",
+  "Backed by the Edelweiss group: strong brand recall and an established alternative-assets franchise",
   "Operates in private credit, real assets and other alternatives, a fast-growing segment of Indian asset management",
   "Asset-light, fee-earning business model with recurring management-fee income",
   "Experienced institutional team and marquee investor relationships",
 ];
 
 const CONS = [
-  "100% Offer for Sale - no fresh capital comes into the company; the proceeds go to selling shareholders",
+  "100% Offer for Sale: no fresh capital comes into the company; the proceeds go to selling shareholders",
   "Grey market premium has cooled sharply (₹121 on 23 Oct to ₹42 on 25 Oct), signalling softer listing sentiment",
   "Alternative-asset earnings can be lumpy and tied to fund-raising and performance-fee cycles",
   "Premium valuation for a non-bank financial/AMC business leaves limited margin of safety",
@@ -165,7 +165,7 @@ export default function EaaaIpoPage() {
       <div className="container-main py-10 sm:py-14 space-y-12">
         {/* Quick answer box */}
         <section className="rounded-2xl border border-border bg-surface p-5">
-          <h2 className="text-base font-bold text-text mb-2">EAAA India Alternatives IPO - quick summary</h2>
+          <h2 className="text-base font-bold text-text mb-2">EAAA India Alternatives IPO: quick summary</h2>
           <p className="text-sm text-text-muted leading-relaxed">
             The <strong className="text-text">EAAA India Alternatives IPO</strong> (Edelweiss Alternatives) opens{" "}
             <strong className="text-text">26 October 2026</strong> and closes{" "}
@@ -174,7 +174,7 @@ export default function EaaaIpoPage() {
             <strong className="text-text">9 shares (₹14,985 minimum)</strong>. It is a ~₹1,200 crore 100% Offer for Sale.
             Allotment is expected on <strong className="text-text">29 Oct</strong> and listing on BSE &amp; NSE on
             <strong className="text-text"> 2 Nov 2026</strong>. The latest grey market premium (GMP) is about
-            <strong className="text-text"> ₹42 (+2.5%)</strong> as of 25 Oct 2026 - down sharply from ₹121 on 23 Oct.
+            <strong className="text-text"> ₹42 (+2.5%)</strong> as of 25 Oct 2026, down sharply from ₹121 on 23 Oct.
           </p>
         </section>
 
@@ -215,7 +215,7 @@ export default function EaaaIpoPage() {
             </p>
             <p>
               The IPO is a 100% Offer for Sale, so the shares being sold come from existing shareholders rather than a
-              fresh issue. That means the proceeds do not add growth capital to the company - a point worth weighing
+              fresh issue. That means the proceeds do not add growth capital to the company, a point worth weighing
               against the valuation.
             </p>
           </div>
@@ -223,7 +223,7 @@ export default function EaaaIpoPage() {
 
         {/* Pros & cons */}
         <section>
-          <h2 className="text-xl font-bold text-text mb-4">Pros &amp; Cons - Should You Apply?</h2>
+          <h2 className="text-xl font-bold text-text mb-4">Pros &amp; Cons: Should You Apply?</h2>
           <div className="grid sm:grid-cols-2 gap-4">
             <div className="rounded-2xl border border-sky-200 bg-sky-50/70 p-5">
               <h3 className="text-sm font-bold text-[#0e0e10] mb-3">✓ Strengths</h3>

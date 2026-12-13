@@ -50,7 +50,7 @@ This is where most investors start their comparison, and rightly so. Even small 
 
 ## App and platform usability
 
-### Zerodha - Kite
+### Zerodha: Kite
 
 Zerodha's Kite platform is widely considered the gold standard for trading interfaces in India. It is fast, clean and responsive. The charting tools powered by TradingView are professional-grade, and the order placement flow is intuitive even for beginners.
 
@@ -410,7 +410,7 @@ Banks offer an additional 0.25 to 0.50 percent interest rate to senior citizens 
 
 The additional rate may seem small, but on a deposit of Rs 20 lakh, an extra 0.50 percent translates to Rs 10,000 more per year in interest income.
 
-## Senior citizen FD rates comparison - major banks (2026)
+## Senior citizen FD rates comparison, major banks (2026)
 
 The following rates are for deposits of Rs 2 crore or below for a popular tenure of 1 to 3 years. Rates vary by tenure and may change. Always verify with the bank before depositing.
 
@@ -573,7 +573,7 @@ This article is for educational purposes and does not constitute financial advic
     slug: "ai-resume-builder-free-2026",
     title: "Best AI Resume Builder 2026: Create ATS-Friendly Resume Free",
     excerpt:
-      "Discover the best free AI resume builders in 2026 that create ATS-friendly resumes, cover letters and optimised profiles for job seekers in India - with step-by-step guides and template recommendations.",
+      "Discover the best free AI resume builders in 2026 that create ATS-friendly resumes, cover letters and optimised profiles for job seekers in India, with step-by-step guides and template recommendations.",
     category: "AI Tools",
     readMinutes: 11,
     date: "Sep 3, 2026",
@@ -795,7 +795,7 @@ This article is for educational purposes and does not constitute career advice. 
     slug: "perplexity-vs-google-vs-chatgpt",
     title: "Perplexity AI vs Google vs ChatGPT 2026: Which Search Is Better?",
     excerpt:
-      "An in-depth comparison of Perplexity AI, Google Search and ChatGPT for finding information in 2026 - covering accuracy, source citations, speed, pricing and the best use cases for each platform.",
+      "An in-depth comparison of Perplexity AI, Google Search and ChatGPT for finding information in 2026, covering accuracy, source citations, speed, pricing and the best use cases for each platform.",
     category: "AI Tools",
     readMinutes: 12,
     date: "Sep 3, 2026",
@@ -987,7 +987,7 @@ This article is for educational purposes and does not constitute technology advi
     slug: "ai-tools-students-india-2026",
     title: "Best AI Tools for Students India 2026: Study, Notes, PDF Summary",
     excerpt:
-      "A comprehensive guide to the best free and affordable AI tools for Indian students in 2026 - covering note-taking, PDF summarisation, exam prep, writing assistance and productivity apps.",
+      "A comprehensive guide to the best free and affordable AI tools for Indian students in 2026, covering note-taking, PDF summarisation, exam prep, writing assistance and productivity apps.",
     category: "AI Tools",
     readMinutes: 11,
     date: "Sep 3, 2026",

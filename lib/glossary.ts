@@ -5981,10 +5981,10 @@ NFTs are classified as Virtual Digital Assets under Indian tax law. Any profit f
 
 | Type | Examples | Security | Convenience |
 | --- | --- | --- | --- |
-| **Hot wallet** (software) | MetaMask, Trust Wallet | Moderate - connected to the internet | High - easy to use for trading |
-| **Cold wallet** (hardware) | Ledger, Trezor | High - offline storage | Lower - extra steps to transact |
-| **Exchange wallet** | WazirX, CoinDCX | Varies - custodial | Highest - built into the exchange |
-| **Paper wallet** | Printed keys | High - fully offline | Impractical for regular use |
+| **Hot wallet** (software) | MetaMask, Trust Wallet | Moderate: connected to the internet | High: easy to use for trading |
+| **Cold wallet** (hardware) | Ledger, Trezor | High: offline storage | Lower: extra steps to transact |
+| **Exchange wallet** | WazirX, CoinDCX | Varies: custodial | Highest: built into the exchange |
+| **Paper wallet** | Printed keys | High: fully offline | Impractical for regular use |
 
 ## Hot wallets vs cold wallets
 
@@ -7794,7 +7794,7 @@ The deductions removed compared to the old regime:
 
 ## When the new regime wins
 
-Under FY 2026-27 slabs, the new regime beats the old regime for **over 90% of Indian taxpayers**. Anyone earning up to ₹12.75 lakh pays zero tax without locking money in 80C tax-saving funds. At higher incomes (₹18–24 lakh+), the old regime only wins if your verified deductions (HRA + 80C + 80D + Section 24) exceed **₹7–8 lakh**.
+Under FY 2026-27 slabs, the new regime beats the old regime for **over 90% of Indian taxpayers**. Anyone earning up to ₹12.75 lakh pays zero tax without locking money in 80C tax-saving funds. At higher incomes (₹18 to 24 lakh+), the old regime only wins if your verified deductions (HRA + 80C + 80D + Section 24) exceed **₹7 to 8 lakh**.
 
 Run both scenarios in our [Income Tax calculator](/calculators/income-tax) or [Zero-Tax Salary Planner](/calculators/zero-tax-salary) to check your exact liability.
 
@@ -8288,8 +8288,8 @@ Compare gilt fund suitability with other fixed-income options using our [FD calc
     slug: "sip-full-form",
     term: "SIP Full Form",
     category: "Investing",
-    short: "SIP full form is Systematic Investment Plan - a method of investing a fixed amount in mutual funds at regular intervals, usually monthly.",
-    bodyMarkdown: "## What is the full form of SIP?\n\nSIP stands for **Systematic Investment Plan**. It is a disciplined method of investing a fixed amount of money in mutual funds at regular intervals - weekly, monthly, or quarterly - instead of investing a lump sum all at once.\n\n## How a SIP works\n\nWhen you start a SIP, you authorise your bank to automatically debit a fixed amount from your account and invest it in a chosen mutual fund scheme on a set date each month. You receive mutual fund units at the prevailing Net Asset Value (NAV) on that date. Because you invest regularly regardless of market conditions, you buy more units when prices are low and fewer units when prices are high - a strategy called rupee-cost averaging.\n\n## Key terms related to SIP\n\n| Term | Full form / meaning |\n|---|---|\n| SIP | Systematic Investment Plan |\n| NAV | Net Asset Value - price per unit of a mutual fund |\n| ELSS | Equity Linked Savings Scheme - a tax-saving mutual fund |\n| Step-up SIP | A SIP where you increase your monthly amount each year |\n| AMC | Asset Management Company - the fund house that manages your money |\n\n## Benefits of investing via SIP\n\n- **Rupee-cost averaging** - you automatically buy more units when markets fall\n- **Compounding** - returns earned on previous returns snowball over time\n- **Discipline** - the auto-debit removes the temptation to time the market\n- **Flexibility** - you can pause, modify, or stop a SIP without penalty\n- **Low minimum** - most Indian AMCs allow SIPs from as little as ₹500 per month\n\nUse the [SIP calculator](/calculators/sip) to estimate how much your monthly SIP will grow to at different return rates and tenures.",
+    short: "SIP full form is Systematic Investment Plan, a method of investing a fixed amount in mutual funds at regular intervals, usually monthly.",
+    bodyMarkdown: "## What is the full form of SIP?\n\nSIP stands for **Systematic Investment Plan**. It is a disciplined method of investing a fixed amount of money in mutual funds at regular intervals, weekly, monthly, or quarterly, instead of investing a lump sum all at once.\n\n## How a SIP works\n\nWhen you start a SIP, you authorise your bank to automatically debit a fixed amount from your account and invest it in a chosen mutual fund scheme on a set date each month. You receive mutual fund units at the prevailing Net Asset Value (NAV) on that date. Because you invest regularly regardless of market conditions, you buy more units when prices are low and fewer units when prices are high, a strategy called rupee-cost averaging.\n\n## Key terms related to SIP\n\n| Term | Full form / meaning |\n|---|---|\n| SIP | Systematic Investment Plan |\n| NAV | Net Asset Value: price per unit of a mutual fund |\n| ELSS | Equity Linked Savings Scheme: a tax-saving mutual fund |\n| Step-up SIP | A SIP where you increase your monthly amount each year |\n| AMC | Asset Management Company: the fund house that manages your money |\n\n## Benefits of investing via SIP\n\n- **Rupee-cost averaging**: you automatically buy more units when markets fall\n- **Compounding**: returns earned on previous returns snowball over time\n- **Discipline**: the auto-debit removes the temptation to time the market\n- **Flexibility**: you can pause, modify, or stop a SIP without penalty\n- **Low minimum**: most Indian AMCs allow SIPs from as little as ₹500 per month\n\nUse the [SIP calculator](/calculators/sip) to estimate how much your monthly SIP will grow to at different return rates and tenures.",
     faq: [
       {
         q: "What is the full form of SIP in mutual funds?",
@@ -8321,7 +8321,7 @@ Compare gilt fund suitability with other fixed-income options using our [FD calc
     term: "Demat Account",
     category: "Banking",
     short:
-      "A demat account holds your shares, ETFs and bonds in electronic form - it is the account that stores what you own in the Indian stock market.",
+      "A demat account holds your shares, ETFs and bonds in electronic form, it is the account that stores what you own in the Indian stock market.",
     bodyMarkdown: `## What is a demat account?
 
 A **demat account** (short for *dematerialised account*) holds your shares, [mutual funds](/glossary/mutual-fund), [ETFs](/glossary/etf), bonds and government securities in electronic form, the way a bank account holds your money. Before demat, shares were physical paper certificates that could be lost, torn or forged. Today SEBI requires securities to be held electronically, so you need a demat account to invest in the Indian stock market, buy an [IPO](/glossary/ipo) or hold most ETFs.
@@ -8378,7 +8378,7 @@ Most brokers now let you open a demat account **online, paperless and often free
 
 - **PAN card** (mandatory)
 - **Aadhaar** (for KYC and e-sign)
-- **Bank proof** - a cancelled cheque or recent statement
+- **Bank proof**: a cancelled cheque or recent statement
 - Photograph and signature
 - Income proof (only if you want to trade in futures and options)
 
@@ -8462,7 +8462,7 @@ Follow our step-by-step guide on [how to open a demat account online](/blog/how-
     term: "Trading Account",
     category: "Banking",
     short:
-      "A trading account is the account you use to place buy and sell orders for shares on a stock exchange - it works alongside a demat account, which stores what you own.",
+      "A trading account is the account you use to place buy and sell orders for shares on a stock exchange, it works alongside a demat account, which stores what you own.",
     bodyMarkdown: `## What is a trading account?
 
 A **trading account** is the account that lets you **place buy and sell orders** for [shares](/glossary/ipo), [ETFs](/glossary/etf), sovereign gold bonds, and other securities on a stock exchange like the **NSE** or **BSE**. It acts as the transacting layer of investing: when you tap "Buy" or "Sell" in a SEBI-registered broker app (such as Zerodha, Groww, Angel One, or ICICI Direct), the order is routed to the exchange through your trading account and settled via clearing corporations.
@@ -8485,14 +8485,14 @@ India follows the **T+1 settlement cycle** (Trade Day + 1 working day) across eq
 
 ## How to open a trading account in India
 
-1. **Pick a SEBI-registered broker:** Compare discount brokers (flat ₹0–₹20 per order) and full-service bank brokers depending on whether you need research or zero-cost delivery investing.
+1. **Pick a SEBI-registered broker:** Compare discount brokers (flat ₹0 to ₹20 per order) and full-service bank brokers depending on whether you need research or zero-cost delivery investing.
 2. **Submit KYC details online:** Keep your PAN card, Aadhaar card (linked to your mobile number), a cancelled cheque or bank statement, and a signature photo ready.
 3. **Complete In-Person Verification (IPV):** Record a quick 10-second live selfie/video check mandated by SEBI.
 4. **E-sign via Aadhaar OTP:** Digitally sign the account opening form. Most brokers activate your combined trading + demat account within 24 to 48 hours.
 
 ## Charges and taxes to check before opening
 
-- **Account opening &amp; AMC:** Many brokers charge ₹0 opening fee, while Annual Maintenance Charges (AMC) range from ₹0 (Basic Services Demat Account up to ₹4 lakh holdings) to ₹300–₹750/year.
+- **Account opening &amp; AMC:** Many brokers charge ₹0 opening fee, while Annual Maintenance Charges (AMC) range from ₹0 (Basic Services Demat Account up to ₹4 lakh holdings) to ₹300 to ₹750/year.
 - **Brokerage:** Usually ₹0 for equity delivery or flat ₹20 per executed order for intraday and F&amp;O.
 - **Statutory charges:** Every trade attracts **Securities Transaction Tax (STT)**, SEBI turnover fees, NSE/BSE transaction charges, stamp duty (on buy orders), and 18% GST on brokerage + exchange fees.
 - **Tax on profits:** Gains from selling shares via your trading account are taxed as [Short-Term Capital Gains (STCG)](/calculators/capital-gains) at 20% (held ≤ 12 months) or Long-Term Capital Gains (LTCG) at 12.5% above ₹1.25 lakh/year (held &gt; 12 months).

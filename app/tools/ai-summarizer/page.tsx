@@ -6,17 +6,17 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   robots: { index: false, follow: true },
-  title: { absolute: "AI Text Summarizer - Free Summary Generator" },
+  title: { absolute: "AI Text Summarizer: Free Summary Generator" },
   description:
-    "Free AI text summarizer. Paste any article, essay or report and get a clear short, medium or detailed summary in seconds - as text or bullet points.",
+    "Free AI text summarizer. Paste any article, essay or report and get a clear short, medium or detailed summary in seconds, as text or bullet points.",
   alternates: { canonical: "/tools/ai-summarizer" },
   openGraph: {
     type: "website",
     siteName: site.name,
     url: `${site.url}/tools/ai-summarizer`,
-    title: "AI Text Summarizer - Free Summary Generator",
+    title: "AI Text Summarizer: Free Summary Generator",
     description:
-      "Paste any long text and get an instant AI summary - short, medium or detailed, as plain text or bullet points. Free, no sign-up.",
+      "Paste any long text and get an instant AI summary, short, medium or detailed, as plain text or bullet points. Free, no sign-up.",
     locale: "en_IN",
     images: [
       {

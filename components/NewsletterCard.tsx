@@ -51,7 +51,7 @@ export default function NewsletterCard() {
         Free FY 2026-27 Tax &amp; SIP Checklist + Weekly Rate Alerts
       </p>
       <p className="mt-1 text-xs text-white/75">
-        Get updated RBI/EPF rate alerts, ITR timelines, and calculator updates — straight to your inbox. No spam.
+        Get updated RBI/EPF rate alerts, ITR timelines, and calculator updates, straight to your inbox. No spam.
       </p>
 
       {status === "done" ? (

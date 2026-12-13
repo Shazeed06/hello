@@ -5,7 +5,7 @@ import CharacterCounter from "@/components/tools/CharacterCounter";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "Character Counter - Count Characters Online" },
+  title: { absolute: "Character Counter: Count Characters Online" },
   description:
     "Free online character counter. Live character count with and without spaces, plus words, sentences and Twitter, SMS & meta limits. 100% private.",
   alternates: { canonical: "/tools/character-counter" },
@@ -14,9 +14,9 @@ export const metadata: Metadata = {
     type: "website",
     siteName: site.name,
     url: "https://coinmind.in/tools/character-counter",
-    title: "Character Counter - Count Characters Online",
+    title: "Character Counter: Count Characters Online",
     description:
-      "Count characters online in real time - with and without spaces, plus words, sentences and live Twitter, SMS and meta-tag limits. Runs in your browser.",
+      "Count characters online in real time, with and without spaces, plus words, sentences and live Twitter, SMS and meta-tag limits. Runs in your browser.",
     locale: "en_IN",
     images: [
       {

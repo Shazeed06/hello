@@ -2,9 +2,10 @@ import { calcMeta } from "@/lib/seo";
 import { calculators } from "@/lib/data";
 import NscCalculator from "@/components/calc/NscCalculator";
 import CalcPage from "@/components/calc/CalcPage";
+import { Formula, Eq, Pow } from "@/components/calc/Formula";
 
 const CALC = calculators.find((c) => c.slug === "nsc")!;
-export const metadata = calcMeta("nsc", CALC.title + " - National Savings Certificate", CALC.blurb);
+export const metadata = calcMeta("nsc", CALC.title + ": National Savings Certificate", CALC.blurb);
 
 export default function Page() {
   return (
@@ -26,9 +27,9 @@ export default function Page() {
               principal, at the end of the 5-year term. The nsc maturity
               calculator uses the standard compound-interest formula:
             </p>
-            <p className="rounded-xl bg-paper-2 px-4 py-3 font-mono text-sm text-ink">
-              Maturity = P &times; (1 + r/100)&#8309;
-            </p>
+            <Formula>
+              <Eq name="Maturity">P × (1 + r/100)<Pow>5</Pow></Eq>
+            </Formula>
             <p>
               Where <strong>P</strong> is your investment amount and{" "}
               <strong>r</strong> is the annual interest rate (a current rate, set

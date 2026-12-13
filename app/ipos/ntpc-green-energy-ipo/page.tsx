@@ -32,7 +32,7 @@ export const revalidate = 3600; // 1 hour background revalidation
 
 
 const IPO_DETAILS = [
-  { label: "Price Band", value: "₹102 - ₹108 per share" },
+  { label: "Price Band", value: "₹102 to ₹108 per share" },
   { label: "Face Value", value: "₹10 per share" },
   { label: "Lot Size", value: "138 shares (1 lot)" },
   { label: "Min. Investment (Retail)", value: "₹14,904 (138 × ₹108)" },
@@ -132,7 +132,7 @@ export default function NtpcGreenEnergyIpoPage() {
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
           <div className="rounded-2xl border border-border bg-white p-4 shadow-sm">
             <p className="text-xs font-medium text-text-muted">Price Band</p>
-            <p className="mt-1 text-xl font-bold text-text">₹102 - ₹108</p>
+            <p className="mt-1 text-xl font-bold text-text">₹102 to ₹108</p>
             <p className="text-[11px] text-text-muted">Face Value ₹10</p>
           </div>
           <div className="rounded-2xl border border-border bg-white p-4 shadow-sm">
@@ -157,7 +157,7 @@ export default function NtpcGreenEnergyIpoPage() {
           <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
             <div>
               <h2 className="text-lg font-bold text-text flex items-center gap-2">
-                <ShieldCheck className="h-5 w-5 text-brand" />
+                <ShieldCheck className="h-5 w-5 text-ink" />
                 Official Registrar Allotment Status Link
               </h2>
               <p className="text-xs sm:text-sm text-text-muted mt-1">

@@ -40,7 +40,7 @@ export async function generateMetadata({
   const monthlyStr = formatCurrency(monthly);
 
   const title = `${label} In-Hand Salary (2026-27): Monthly Pay, PF & Tax`;
-  const description = `Find exact take-home pay for a ₹${label} CTC (${monthlyStr}/month approx under FY 2026-27 New Tax Regime). Compare 40%–60% basic structures, PF, gratuity & tax.`;
+  const description = `Find exact take-home pay for a ₹${label} CTC (${monthlyStr}/month approx under FY 2026-27 New Tax Regime). Compare 40% to 60% basic structures, PF, gratuity & tax.`;
 
   return {
     title: { absolute: title },
@@ -573,7 +573,7 @@ export default async function Page({
           Next steps after checking your in-hand pay
         </h2>
         <p className="mt-1.5 text-sm text-ink-soft max-w-2xl">
-          Most salaried Indians lose ₹25,000–₹75,000 a year to sub-optimal tax regime choices or idle savings. Use these free tools to keep more of your {monthlyStr}/month:
+          Most salaried Indians lose ₹25,000 to ₹75,000 a year to sub-optimal tax regime choices or idle savings. Use these free tools to keep more of your {monthlyStr}/month:
         </p>
         <div className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           <Link
@@ -595,7 +595,7 @@ export default async function Page({
             className="rounded-xl border border-line bg-white p-4 hover:border-brand transition-colors"
           >
             <p className="text-sm font-semibold text-ink">Start Monthly SIP →</p>
-            <p className="mt-1 text-xs text-ink-soft">Turn 20–25% of {monthlyStr} into long-term wealth.</p>
+            <p className="mt-1 text-xs text-ink-soft">Turn 20 to 25% of {monthlyStr} into long-term wealth.</p>
           </Link>
           <Link
             href="/credit-score"
@@ -622,7 +622,7 @@ export default async function Page({
               href={`/in-hand-salary/${lpaSlug(v)}`}
               className="inline-flex items-center gap-1.5 rounded-full border border-line bg-card px-4 py-2 text-sm text-ink-soft hover:border-forest hover:text-forest transition-colors"
             >
-              <IconCheck className="h-3.5 w-3.5 text-forest" />
+              <IconCheck className="h-3.5 w-3.5 text-ink" />
               {lpaLabel(v)}
             </Link>
           ))}

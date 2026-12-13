@@ -17,7 +17,7 @@ export default function Page() {
       title="Crorepati SIP Calculator"
       subtitle="Find out exactly how much monthly SIP you need to accumulate ₹1 Crore in 5, 10, 15, or 20 years."
       calculator={<CrorepatiCalculator />}
-      intro="Becoming a 'Crorepati' (accumulating ₹1 Crore / 10 Million INR) is the definitive financial milestone for millions of Indians. You do not need an inheritance or an executive salary to get there — systematic mutual fund investing turns mathematics into wealth. At an average 12% equity CAGR, investing ₹43,000 per month reaches ₹1 Crore in 10 years. With a 10% annual step-up SIP, your starting requirement drops to just ₹28,600 per month. Use this calculator to simulate your personalized roadmap."
+      intro="Becoming a 'Crorepati' (accumulating ₹1 Crore / 10 Million INR) is the definitive financial milestone for millions of Indians. You do not need an inheritance or an executive salary to get there, systematic mutual fund investing turns mathematics into wealth. At an average 12% equity CAGR, investing ₹43,000 per month reaches ₹1 Crore in 10 years. With a 10% annual step-up SIP, your starting requirement drops to just ₹28,600 per month. Use this calculator to simulate your personalized roadmap."
       how={{
         heading: "How Much Monthly SIP is Needed to Make ₹1 Crore in India?",
         body: (

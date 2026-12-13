@@ -124,7 +124,7 @@ export default function ArticleCalcWidget({
   if (type === "cta" || !result) {
     return (
       <div className="rounded-card border border-border bg-gradient-to-br from-brand/5 to-transparent p-5 shadow-card">
-        <Calculator className="h-8 w-8 text-brand" />
+        <Calculator className="h-8 w-8 text-ink" />
         <p className="mt-3 text-sm font-semibold text-text">Try {label}</p>
         <p className="mt-1 text-xs text-text-muted">{desc}</p>
         <Link href={href} className="mt-3 inline-flex items-center gap-1 text-sm font-medium text-brand hover:underline">

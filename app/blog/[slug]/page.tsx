@@ -177,7 +177,7 @@ const bodies: Record<string, ReactNode> = {
     <>
       <p>
         Your credit score (CIBIL in India, FICO globally) decides whether a bank approves your
-        home loan, personal loan, or premium credit card — and more importantly, the exact
+        home loan, personal loan, or premium credit card, and more importantly, the exact
         interest rate you pay. On a ₹50 lakh home loan over 20 years, moving from a{" "}
         <strong>680 score to 760+</strong> can save you <strong>₹3.5 lakh to ₹6 lakh</strong> in
         interest alone.
@@ -210,27 +210,27 @@ const bodies: Record<string, ReactNode> = {
             <tr>
               <td className="p-3 font-semibold text-ink">Payment history (EMIs &amp; cards)</td>
               <td className="p-3 font-semibold text-forest">35%</td>
-              <td className="p-3">30–90 days of clean on-time payments rebuild momentum</td>
+              <td className="p-3">30 to 90 days of clean on-time payments rebuild momentum</td>
             </tr>
             <tr>
               <td className="p-3 font-semibold text-ink">Credit utilisation ratio</td>
               <td className="p-3 font-semibold text-forest">30%</td>
-              <td className="p-3"><strong>Fastest lever (30–45 days)</strong> — resets every statement cycle</td>
+              <td className="p-3"><strong>Fastest lever (30 to 45 days)</strong>: resets every statement cycle</td>
             </tr>
             <tr>
               <td className="p-3 font-semibold text-ink">Credit history length (age)</td>
               <td className="p-3">15%</td>
-              <td className="p-3">Gradual — protect it by keeping your oldest card open</td>
+              <td className="p-3">Gradual: protect it by keeping your oldest card open</td>
             </tr>
             <tr>
               <td className="p-3 font-semibold text-ink">Credit mix (secured + unsecured)</td>
               <td className="p-3">10%</td>
-              <td className="p-3">Medium term — home/gold/auto loan + card beats only cards</td>
+              <td className="p-3">Medium term: home/gold/auto loan + card beats only cards</td>
             </tr>
             <tr>
               <td className="p-3 font-semibold text-ink">New credit / hard inquiries</td>
               <td className="p-3">10%</td>
-              <td className="p-3">3–6 months — avoid multiple loan applications together</td>
+              <td className="p-3">3 to 6 months, avoid multiple loan applications together</td>
             </tr>
           </tbody>
         </table>
@@ -242,10 +242,9 @@ const bodies: Record<string, ReactNode> = {
       <p>
         This is the single fastest credit score improvement trick. Even if you pay your full bill
         every month, banks report your <strong>statement closing balance</strong> to bureaus. If
-        your limit is ₹1,00,000 and your statement generates at ₹70,000, your utilisation is 70% —
-        which drags your score down by 30–50 points. Pay down 70–80% of your balance{" "}
+        your limit is ₹1,00,000 and your statement generates at ₹70,000, your utilisation is 70%, which drags your score down by 30 to 50 points. Pay down 70 to 80% of your balance{" "}
         <strong>2 days before the statement generation date</strong> so the reported balance stays
-        under 10–20%.
+        under 10 to 20%.
       </p>
 
       <h3>2. Automate 100% of EMIs and card minimums (never miss a single day)</h3>
@@ -262,7 +261,7 @@ const bodies: Record<string, ReactNode> = {
         each bureau (CIBIL, Experian, Equifax, CRIF). Check for three common errors: a closed loan
         still marked &ldquo;Active&rdquo;, a duplicate account, or an incorrect &ldquo;Settled&rdquo;
         status. Raising an online dispute takes 5 minutes and bureaus must resolve it within{" "}
-        <strong>30 days</strong> — removing one wrong late payment can jump your score by 40+
+        <strong>30 days</strong>: removing one wrong late payment can jump your score by 40+
         points overnight.
       </p>
 
@@ -270,7 +269,7 @@ const bodies: Record<string, ReactNode> = {
       <p>
         If your card bank offers a pre-approved limit increase (no hard inquiry), accept it.
         Moving your limit from ₹1,00,000 to ₹2,00,000 while keeping monthly spending at ₹30,000
-        instantly cuts your utilisation ratio in half — from 30% down to 15%.
+        instantly cuts your utilisation ratio in half, from 30% down to 15%.
       </p>
 
       <h3>5. Never close your oldest credit card</h3>
@@ -283,31 +282,31 @@ const bodies: Record<string, ReactNode> = {
       <h3>6. Stop applying for multiple loans or cards (hard inquiry freeze)</h3>
       <p>
         Every time you apply for a credit card or personal loan, the lender triggers a{" "}
-        <strong>hard inquiry</strong>, knocking 5–10 points off your score. Applying to 4 banks in
+        <strong>hard inquiry</strong>, knocking 5 to 10 points off your score. Applying to 4 banks in
         one month signals &ldquo;credit hunger&rdquo; and causes automatic rejections. Space new
-        applications at least 90–180 days apart.
+        applications at least 90 to 180 days apart.
       </p>
 
       <h3>7. Starting from zero or below 620? Use an FD-backed secured credit card</h3>
       <p>
         If you have no credit history (&ldquo;NH&rdquo; / -1) or a damaged score below 620, regular
-        cards will reject you. Open a small Fixed Deposit (₹10,000–₹25,000) with a bank offering a
-        secured card, spend under 15% of the limit each month, and pay in full. Within 3–6 billing
-        cycles, your score reliably climbs past 720–750.
+        cards will reject you. Open a small Fixed Deposit (₹10,000 to ₹25,000) with a bank offering a
+        secured card, spend under 15% of the limit each month, and pay in full. Within 3 to 6 billing
+        cycles, your score reliably climbs past 720 to 750.
       </p>
 
       <h2>Realistic 30 / 60 / 90-day credit improvement timeline</h2>
       <ul>
         <li>
-          <strong>Day 1 – 30:</strong> Pay balances before statement date, freeze new loan
+          <strong>Day 1 to 30:</strong> Pay balances before statement date, freeze new loan
           applications, and file bureau disputes for any reporting mistakes.
         </li>
         <li>
-          <strong>Day 31 – 60:</strong> First lower-utilisation statement hits CIBIL/Experian. Most
+          <strong>Day 31 to 60:</strong> First lower-utilisation statement hits CIBIL/Experian. Most
           users see their first <strong>+20 to +45 point jump</strong> here.
         </li>
         <li>
-          <strong>Day 61 – 90:</strong> Three consecutive clean payment cycles + resolved disputes
+          <strong>Day 61 to 90:</strong> Three consecutive clean payment cycles + resolved disputes
           compound. Many borrowers cross the <strong>750+ prime threshold</strong> needed for the
           lowest{" "}
           <Link href="/calculators/home-loan-eligibility" className="link-editorial text-forest">
@@ -325,8 +324,8 @@ const bodies: Record<string, ReactNode> = {
       <h3>Can I improve my credit score from 650 to 750 in 3 months?</h3>
       <p>
         If your score is 650 primarily because of high credit card balances (60%+ utilisation) or a
-        reporting error, yes — dropping utilisation under 15% and fixing errors can lift you close
-        to 740–750 within 90 days. If the drop was caused by recent loan defaults or settlements,
+        reporting error, yes: dropping utilisation under 15% and fixing errors can lift you close
+        to 740 to 750 within 90 days. If the drop was caused by recent loan defaults or settlements,
         expect 6 to 12 months of spotless payments to rebuild past 750.
       </p>
       <h3>Does checking my own CIBIL score reduce it?</h3>

@@ -2,9 +2,10 @@ import { calcMeta } from "@/lib/seo";
 import { calculators } from "@/lib/data";
 import GoalSipCalculator from "@/components/calc/GoalSipCalculator";
 import CalcPage from "@/components/calc/CalcPage";
+import { Formula, Eq, Frac, Pow } from "@/components/calc/Formula";
 
 const CALC = calculators.find((c) => c.slug === "goal-sip")!;
-export const metadata = calcMeta("goal-sip", "SIP for 1 Crore - Goal SIP & Crorepati Calculator", CALC.blurb);
+export const metadata = calcMeta("goal-sip", "SIP for 1 Crore: Goal SIP & Crorepati Calculator", CALC.blurb);
 
 export default function Page() {
   return (
@@ -25,9 +26,9 @@ export default function Page() {
               rearranges the same future-value formula to solve for the monthly
               amount.
             </p>
-            <p className="rounded-xl bg-paper-2 px-4 py-3 font-mono text-sm text-ink">
-              Monthly SIP = FV ÷ [ ((1 + i)ⁿ − 1) / i × (1 + i) ]
-            </p>
+            <Formula>
+              <Eq name="Monthly SIP"><Frac top="FV" bottom={<><Frac top={<>(1 + i)<Pow>n</Pow> − 1</>} bottom="i" /> × (1 + i)</>} /></Eq>
+            </Formula>
             <p>
               Here <strong>FV</strong> is your target, <strong>i</strong> is the
               monthly return (annual return ÷ 12), and <strong>n</strong> is the

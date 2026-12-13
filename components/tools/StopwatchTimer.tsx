@@ -411,7 +411,7 @@ function CountdownTimer() {
         </p>
         {finished && (
           <p className="mt-3 font-display text-2xl font-600 text-brass">
-            Time&rsquo;s up! 🔔
+            Time&rsquo;s up!
           </p>
         )}
       </div>

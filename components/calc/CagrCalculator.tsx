@@ -20,10 +20,10 @@ export default function CagrCalculator() {
   }, [initial, final, years, valid]);
 
   const sym = currencyMeta[currency].symbol;
-  const fmtPct = (v: number) => (Number.isFinite(v) ? `${v.toFixed(2)}%` : "-");
+  const fmtPct = (v: number) => (Number.isFinite(v) ? `${v.toFixed(2)}%` : "N/A");
 
   return (
-    <div className="grid lg:grid-cols-[1fr_0.85fr] gap-6">
+    <div className="calc-grid grid lg:grid-cols-[1fr_0.85fr] gap-6">
       <div className="rounded-2xl border border-line bg-card p-6 sm:p-7">
         <div className="flex items-center justify-between gap-4 flex-wrap">
           <h2 className="font-display text-xl text-ink">Investment details</h2>
@@ -85,7 +85,7 @@ export default function CagrCalculator() {
           <Stat label="Absolute return" value={fmtPct(absReturn)} accent="brass" />
           <Stat
             label="Total gain"
-            value={valid ? formatCurrency(gain, currency) : "-"}
+            value={valid ? formatCurrency(gain, currency) : "N/A"}
             accent="forest"
           />
           <Stat label="Duration" value={`${years} yr`} accent="ink" />

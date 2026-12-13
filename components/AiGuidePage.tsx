@@ -99,7 +99,7 @@ export function PromptBox({ label, prompt }: { label?: string; prompt: string })
     <figure className="mt-4 overflow-hidden rounded-2xl border border-line bg-paper-2">
       <figcaption className="flex items-center gap-2 border-b border-line px-4 py-2.5 text-xs font-semibold uppercase tracking-wide text-brand">
         <span className="h-1.5 w-1.5 rounded-full bg-brand" aria-hidden="true" />
-        {label ?? "Prompt — paste into Claude"}
+        {label ?? "Prompt: paste into Claude"}
       </figcaption>
       <pre className="overflow-x-auto whitespace-pre-wrap px-4 py-4 text-[13.5px] leading-relaxed text-ink">{prompt}</pre>
     </figure>

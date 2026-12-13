@@ -57,7 +57,7 @@ export default function GoldBillCalculator({
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-border pb-4">
         <div>
           <h3 className="text-xl font-bold text-text flex items-center gap-2">
-            <Calculator className="h-5 w-5 text-amber-500" />
+            <Calculator className="h-5 w-5 text-ink" />
             Jewellery Bill & Making Charges Calculator ({cityName})
           </h3>
           <p className="text-xs sm:text-sm text-text-muted mt-0.5">
@@ -200,7 +200,7 @@ export default function GoldBillCalculator({
                 <div>
                   <div className="flex justify-between text-xs font-medium text-text mb-1">
                     <span>Rate: {makingPct}%</span>
-                    <span className="text-text-muted">Standard branded: 12% - 16%</span>
+                    <span className="text-text-muted">Standard branded: 12% to 16%</span>
                   </div>
                   <input
                     type="range"
@@ -276,7 +276,7 @@ export default function GoldBillCalculator({
             </div>
 
             <div className="p-2.5 rounded-xl bg-white border border-amber-200 text-[11px] text-amber-950 flex items-start gap-2">
-              <ShieldCheck className="h-4 w-4 text-emerald-600 shrink-0 mt-0.5" />
+              <ShieldCheck className="h-4 w-4 text-ink shrink-0 mt-0.5" />
               <span>
                 <strong>Buyer Alert:</strong> Mandatory 6-digit alphanumeric <strong>HUID laser code</strong> must match on your physical jewellery and GST bill. Verify it on the free <strong>BIS CARE</strong> app.
               </span>

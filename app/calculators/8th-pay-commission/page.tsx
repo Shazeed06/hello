@@ -2,6 +2,7 @@ import { calcMeta } from "@/lib/seo";
 import { calculators } from "@/lib/data";
 import EighthPayCommissionCalculator from "@/components/calc/EighthPayCommissionCalculator";
 import CalcPage from "@/components/calc/CalcPage";
+import { Formula, Eq } from "@/components/calc/Formula";
 
 const CALC = calculators.find((c) => c.slug === "8th-pay-commission")!;
 export const metadata = calcMeta(
@@ -17,7 +18,7 @@ export default function Page() {
       title="8th Pay Commission Calculator"
       subtitle="Estimate your revised basic pay, HRA and salary hike under the 8th Pay Commission for different fitment factors."
       calculator={<EighthPayCommissionCalculator />}
-      intro="The 8th Pay Commission is the next salary and pension revision for central government employees and pensioners, with a reference date of 1 January 2026. The exact pay matrix and fitment factor are not yet finalised, so this calculator estimates your revised basic pay by applying an expected fitment factor to your current 7th CPC basic pay, and adds an HRA estimate based on your city. Treat every figure here as an indicative projection, not an official number - the final salary will depend on the pay matrix the government notifies after the Commission submits its report."
+      intro="The 8th Pay Commission is the next salary and pension revision for central government employees and pensioners, with a reference date of 1 January 2026. The exact pay matrix and fitment factor are not yet finalised, so this calculator estimates your revised basic pay by applying an expected fitment factor to your current 7th CPC basic pay, and adds an HRA estimate based on your city. Treat every figure here as an indicative projection, not an official number, the final salary will depend on the pay matrix the government notifies after the Commission submits its report."
       how={{
         heading: "How the 8th Pay Commission salary is calculated",
         body: (
@@ -27,9 +28,9 @@ export default function Page() {
               employees using a single multiplier called the{" "}
               <strong>fitment factor</strong>. The core formula is simple:
             </p>
-            <p className="rounded-xl bg-paper-2 px-4 py-3 font-mono text-sm text-ink">
-              New basic pay = Current basic pay × Fitment factor
-            </p>
+            <Formula>
+              <Eq name="New basic pay">Current basic pay × Fitment factor</Eq>
+            </Formula>
             <p>
               For example, if your current basic pay is ₹25,500 and the fitment
               factor is 2.86, your revised basic pay would be about ₹72,930. The
@@ -42,8 +43,8 @@ export default function Page() {
             <p>
               On top of the new basic pay you also get House Rent Allowance
               (HRA), Transport Allowance and other allowances. HRA is shown here
-              at the current 7th CPC rates - 24% of basic for X-class (metro)
-              cities, 18% for Y-class and 9% for Z-class - though these rates may
+              at the current 7th CPC rates: 24% of basic for X-class (metro)
+              cities, 18% for Y-class and 9% for Z-class, though these rates may
               themselves be revised. Importantly, Dearness Allowance (DA) is{" "}
               <strong>reset to 0% when a new pay commission is implemented</strong>{" "}
               and then starts building up again, so it is not added to the

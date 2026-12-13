@@ -4,7 +4,7 @@ import { ToolPageLayout } from "@/components/ToolPageLayout";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "Budget Planner - Free Monthly Budget Tool" },
+  title: { absolute: "Budget Planner: Free Monthly Budget Tool" },
   description:
     "Free monthly budget planner. Enter your income and expenses to see what's left to save, your savings rate and how you compare with the 50/30/20 rule.",
   alternates: { canonical: "/tools/budget-planner" },
@@ -12,9 +12,9 @@ export const metadata: Metadata = {
     type: "website",
     siteName: site.name,
     url: "https://coinmind.in/tools/budget-planner",
-    title: "Budget Planner - Free Monthly Budget Tool",
+    title: "Budget Planner: Free Monthly Budget Tool",
     description:
-      "Plan your monthly budget in seconds. See money left to save, your savings rate and a live 50/30/20 breakdown - private, in your browser.",
+      "Plan your monthly budget in seconds. See money left to save, your savings rate and a live 50/30/20 breakdown, private, in your browser.",
     locale: "en_IN",
     images: [
       {

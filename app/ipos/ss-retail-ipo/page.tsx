@@ -50,16 +50,16 @@ const CATEGORY_SUB = [
 ];
 
 const PROS = [
-  "Extremely strong subscription at 108.69x - massive institutional and retail demand",
+  "Extremely strong subscription at 108.69x: massive institutional and retail demand",
   "GMP ₹138 (+33%) signals strong grey market confidence for listing day performance",
   "SME IPOs with high subscription ratios historically list at 15-40% premium",
-  "Retail segment subscribed ~60x - broad-based demand, not just institutional",
+  "Retail segment subscribed ~60x: broad-based demand, not just institutional",
 ];
 
 const CONS = [
-  "SME IPO - lower liquidity post-listing compared to mainboard IPOs",
+  "SME IPO: lower liquidity post-listing compared to mainboard IPOs",
   "High GMP-based expectations can lead to volatile post-listing corrections",
-  "Small issue size (~₹148 crore) - price can be volatile with low trading volumes",
+  "Small issue size (~₹148 crore): price can be volatile with low trading volumes",
   "After high-subscription SME IPOs, allotment probability for retail is very low (1 lot per applicant)",
 ];
 
@@ -90,11 +90,11 @@ const FAQS = [
   },
   {
     q: "At what price did SS Retail IPO list?",
-    a: "SS Retail listed on 23 September 2026 at a strong premium - roughly +47% to +51% over the ₹424 issue price, per public IPO trackers. Verify the exact listing and current price on the exchange.",
+    a: "SS Retail listed on 23 September 2026 at a strong premium, roughly +47% to +51% over the ₹424 issue price, per public IPO trackers. Verify the exact listing and current price on the exchange.",
   },
   {
     q: "Is SS Retail IPO allotment confirmed?",
-    a: "Allotment was finalized on September 19, 2026. Given 108.69x subscription, most retail applicants will not receive allotment - lottery-based allotment means only ~1 in 60 retail applicants may receive shares.",
+    a: "Allotment was finalized on September 19, 2026. Given 108.69x subscription, most retail applicants will not receive allotment, lottery-based allotment means only ~1 in 60 retail applicants may receive shares.",
   },
 ];
 
@@ -220,7 +220,7 @@ export default function SsRetailIpoPage() {
               </div>
             ))}
           </div>
-          <p className="mt-3 text-sm text-text-muted">Overall subscription: 108.69x - indicates extremely high demand. Allotment by lottery for retail investors.</p>
+          <p className="mt-3 text-sm text-text-muted">Overall subscription: 108.69x, indicates extremely high demand. Allotment by lottery for retail investors.</p>
         </section>
 
         {/* Allotment Steps */}
@@ -252,7 +252,7 @@ export default function SsRetailIpoPage() {
               SS Retail India Limited is a <strong className="text-text">multi-brand retail chain</strong> operating across fashion apparel, footwear, and lifestyle accessories in India. The company runs a network of retail stores targeting tier-2 and tier-3 cities where branded retail penetration is still growing.
             </p>
             <p>
-              The IPO proceeds will be used primarily for <strong className="text-text">expanding its store network</strong> and repaying borrowings. The listing on <strong className="text-text">NSE Emerge</strong> (NSE&apos;s SME platform) reflects its mid-sized scale - making it accessible to retail investors at a lower minimum investment than mainboard IPOs.
+              The IPO proceeds will be used primarily for <strong className="text-text">expanding its store network</strong> and repaying borrowings. The listing on <strong className="text-text">NSE Emerge</strong> (NSE&apos;s SME platform) reflects its mid-sized scale, making it accessible to retail investors at a lower minimum investment than mainboard IPOs.
             </p>
             <p>
               The 108.69x subscription across all categories signals extremely high investor demand, driven by attractive GMP and strong sector sentiment in organised retail.

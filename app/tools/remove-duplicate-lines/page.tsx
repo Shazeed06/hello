@@ -5,16 +5,16 @@ import RemoveDuplicateLines from "@/components/tools/RemoveDuplicateLines";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "Remove Duplicate Lines - Free Online Tool" },
+  title: { absolute: "Remove Duplicate Lines: Free Online Tool" },
   description:
-    "Free tool to remove duplicate lines from a list. Options for case-insensitive matching, trimming, sorting and dropping blank lines. Private - runs in browser.",
+    "Free tool to remove duplicate lines from a list. Options for case-insensitive matching, trimming, sorting and dropping blank lines. Private: runs in browser.",
   alternates: { canonical: "/tools/remove-duplicate-lines" },
   robots: { index: false, follow: true },
   openGraph: {
     type: "website",
     siteName: site.name,
     url: `${site.url}/tools/remove-duplicate-lines`,
-    title: "Remove Duplicate Lines - Free Online Tool",
+    title: "Remove Duplicate Lines: Free Online Tool",
     description:
       "Delete repeated lines from any list, with case-insensitive matching, trimming, sorting and blank-line removal. Free, private and instant.",
     locale: "en_IN",

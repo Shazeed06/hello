@@ -53,7 +53,7 @@ export function amountMetadata(slug: string): Metadata {
   const c20 = sipFutureValue(monthly, BASE_RATE, 20);
 
   return {
-    title: { absolute: `SIP of ${amt} per Month - Returns & Corpus` },
+    title: { absolute: `SIP of ${amt} per Month: Returns & Corpus` },
     description: `A ${amt}/month SIP at 12% grows to about ${lakhCrore(
       c15
     )} in 15 years and ${lakhCrore(
@@ -66,7 +66,7 @@ export function amountMetadata(slug: string): Metadata {
       url: `${site.url}/sip/${slug}`,
       siteName: site.name,
       locale: "en_IN",
-      title: `SIP of ${amt} per Month - Returns & Corpus`,
+      title: `SIP of ${amt} per Month: Returns & Corpus`,
       description: `See the projected corpus of a ${amt} monthly SIP at 10%, 12% and 14% over 5 to 30 years.`,
       images: [
         {
@@ -395,7 +395,7 @@ export default function SipAmountPage({ slug }: { slug: string }) {
             className="group rounded-2xl border border-line bg-card p-5 hover:border-forest transition-colors"
           >
             <h3 className="font-display text-lg text-ink flex items-center gap-2">
-              <IconCalculator className="h-5 w-5 text-forest" /> Full SIP
+              <IconCalculator className="h-5 w-5 text-ink" /> Full SIP
               Calculator
             </h3>
             <p className="mt-1.5 text-sm text-ink-soft">
@@ -411,7 +411,7 @@ export default function SipAmountPage({ slug }: { slug: string }) {
             className="group rounded-2xl border border-line bg-card p-5 hover:border-forest transition-colors"
           >
             <h3 className="font-display text-lg text-ink flex items-center gap-2">
-              <IconCheck className="h-5 w-5 text-forest" /> Step-up SIP
+              <IconCheck className="h-5 w-5 text-ink" /> Step-up SIP
               Calculator
             </h3>
             <p className="mt-1.5 text-sm text-ink-soft">

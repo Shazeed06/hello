@@ -1,5 +1,6 @@
 "use client";
 
+import { BadgeCheck, Target, Pin, Copy } from "lucide-react";
 import { useState, useMemo, useCallback } from "react";
 import { formatCurrency, formatCompact } from "@/lib/format";
 import { Field } from "./shared";
@@ -162,7 +163,7 @@ Plan your taxes at https://coinmind.in/calculators/zero-tax-salary`;
   }, [grossSalary, newRegime, oldRegime, oldRegimeGap]);
 
   return (
-    <div className="grid lg:grid-cols-[1.25fr_0.75fr] gap-6">
+    <div className="calc-grid grid lg:grid-cols-[1.25fr_0.75fr] gap-6 items-start">
       {/* Controls & Deductions Breakdown */}
       <div className="rounded-2xl border border-line bg-card p-6 sm:p-7">
         <div className="flex items-center justify-between gap-4 flex-wrap">
@@ -307,7 +308,7 @@ Plan your taxes at https://coinmind.in/calculators/zero-tax-salary`;
           >
             <div className="flex items-center gap-2">
               <span className="text-xl">
-                {oldRegime.totalTax === 0 || newRegime.totalTax === 0 ? "🎉" : "🎯"}
+                {oldRegime.totalTax === 0 || newRegime.totalTax === 0 ? <BadgeCheck className="h-7 w-7" aria-hidden="true" /> : <Target className="h-7 w-7" aria-hidden="true" />}
               </span>
               <div>
                 <p className="text-sm font-bold text-ink">
@@ -408,9 +409,9 @@ Plan your taxes at https://coinmind.in/calculators/zero-tax-salary`;
           {/* The Formula Blueprint */}
           <div className="mt-4 rounded-xl bg-paper p-3 text-[11px] text-ink-soft leading-relaxed border border-line">
             <strong className="text-ink font-semibold block mb-0.5">
-              📌 The ₹10 Lakh Zero-Tax Formula:
+              <Pin className="h-4 w-4 mr-1 inline" aria-hidden="true" />The ₹10 Lakh Zero-Tax Formula:
             </strong>
-            ₹10L Salary - ₹50k (Std) - ₹1.5L (80C) - ₹50k (NPS) - ₹50k (80D) - ₹2L (HRA) = ₹5,00,000 Net Taxable Income.
+            ₹10L Salary − ₹50k (Std) − ₹1.5L (80C) − ₹50k (NPS) − ₹50k (80D) − ₹2L (HRA) = ₹5,00,000 Net Taxable Income.
             Section 87A rebate covers ₹12,500 tax = <strong>₹0 Total Tax!</strong>
           </div>
         </div>
@@ -421,7 +422,7 @@ Plan your taxes at https://coinmind.in/calculators/zero-tax-salary`;
             onClick={handleCopy}
             className="inline-flex items-center gap-1.5 rounded-lg border border-line-strong bg-card px-3 py-2 text-xs font-medium text-ink-soft hover:text-forest hover:border-forest transition-colors"
           >
-            📋 Copy tax plan
+            <Copy className="mr-1.5 inline h-4 w-4" aria-hidden="true" />Copy tax plan
           </button>
           <Link
             href="/tax-regime-break-even"

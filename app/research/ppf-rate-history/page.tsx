@@ -6,9 +6,9 @@ import FaqAccordion from "@/components/FaqAccordion";
 export const revalidate = 86400; // daily revalidation
 
 export const metadata: Metadata = {
-  title: { absolute: "PPF Interest Rate Today (FY 2026-27): 7.1% + History (2000–2026)" },
+  title: { absolute: "PPF Interest Rate Today (FY 2026-27): 7.1% + History (2000-2026)" },
   description:
-    "Current PPF interest rate for FY 2026-27 (Q1–Q3) is 7.1% p.a. View Government-declared Public Provident Fund rates from 2000 to 2026 & calculate 15-year maturity.",
+    "Current PPF interest rate for FY 2026-27 (Q1-Q3) is 7.1% p.a. View Government-declared Public Provident Fund rates from 2000 to 2026 & calculate 15-year maturity.",
   alternates: { canonical: `${site.url}/research/ppf-rate-history` },
   openGraph: {
     locale: "en_IN",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
 };
 
 const PPF_RATES = [
-  { period: "FY 2026-27 (Q1-Q3)", rate: "7.1%", notes: "Current rate (Oct–Dec 2026 quarter unchanged)" },
+  { period: "FY 2026-27 (Q1-Q3)", rate: "7.1%", notes: "Current rate (Oct to Dec 2026 quarter unchanged)" },
   { period: "FY 2025-26 (Q1-Q4)", rate: "7.1%", notes: "Unchanged since April 2020" },
   { period: "FY 2024-25 (Q1-Q4)", rate: "7.1%", notes: "" },
   { period: "FY 2023-24 (Q1-Q4)", rate: "7.1%", notes: "" },
@@ -60,13 +60,13 @@ const PPF_RATES = [
   { period: "FY 2003-04", rate: "8.0%", notes: "" },
   { period: "FY 2002-03", rate: "9.0%", notes: "" },
   { period: "FY 2001-02", rate: "9.5%", notes: "" },
-  { period: "FY 2000-01", rate: "11.0%", notes: "Highest rate in 2000–2026 period" },
+  { period: "FY 2000-01", rate: "11.0%", notes: "Highest rate in 2000-2026 period" },
 ];
 
 const FAQS = [
   {
     q: "What is the current PPF interest rate in FY 2026-27?",
-    a: "The current Public Provident Fund (PPF) interest rate for Q3 FY 2026-27 (October–December 2026) is 7.1% per annum, compounded annually. The Government of India has kept it unchanged at 7.1% since April 2020.",
+    a: "The current Public Provident Fund (PPF) interest rate for Q3 FY 2026-27 (October to December 2026) is 7.1% per annum, compounded annually. The Government of India has kept it unchanged at 7.1% since April 2020.",
   },
   {
     q: "How much will ₹1.5 lakh per year in PPF become after 15 years at 7.1%?",
@@ -100,14 +100,14 @@ export default function PpfRateHistoryPage() {
         <Link href="/research" className="text-xs text-ink-faint hover:text-forest">← Research Hub</Link>
       </div>
 
-      <h1 className="font-display text-3xl sm:text-4xl text-ink mt-4">PPF Interest Rate Today &amp; History (2000–2026)</h1>
+      <h1 className="font-display text-3xl sm:text-4xl text-ink mt-4">PPF Interest Rate Today &amp; History (2000-2026)</h1>
       <p className="mt-3 text-ink-soft">Complete year-by-year record of Public Provident Fund interest rates declared by the Government of India.</p>
       <p className="mt-1 text-xs text-ink-faint">Source: National Savings Institute (NSI), Ministry of Finance notifications · Verified: November 2026</p>
 
       {/* Current rate + instant calculator link */}
       <div className="mt-8 rounded-2xl border border-forest/30 bg-forest-soft p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
-          <p className="text-sm text-forest-deep font-semibold">Current PPF interest rate (Q3 FY 2026-27 · Oct–Dec 2026)</p>
+          <p className="text-sm text-forest-deep font-semibold">Current PPF interest rate (Q3 FY 2026-27 · Oct to Dec 2026)</p>
           <p className="mt-1 font-display text-4xl text-forest font-600">7.1% p.a.</p>
           <p className="mt-1 text-sm text-forest-deep">Compounded annually · 100% Tax-Free (EEE). Unchanged since April 2020.</p>
         </div>
@@ -164,7 +164,7 @@ export default function PpfRateHistoryPage() {
       <section className="mt-10">
         <h2 className="font-display text-xl text-ink">How the PPF rate is set</h2>
         <p className="mt-2 text-sm text-ink-soft">
-          The PPF interest rate is set by the Ministry of Finance, Government of India. Since FY 2016-17, rates are reviewed and declared quarterly (though in practice, the PPF rate has been unchanged since April 2020). The rate is linked to government security (G-Sec) yields — specifically, PPF is meant to offer a spread of 0.25% above the average yield of comparable government bonds.
+          The PPF interest rate is set by the Ministry of Finance, Government of India. Since FY 2016-17, rates are reviewed and declared quarterly (though in practice, the PPF rate has been unchanged since April 2020). The rate is linked to government security (G-Sec) yields, specifically, PPF is meant to offer a spread of 0.25% above the average yield of comparable government bonds.
         </p>
       </section>
 

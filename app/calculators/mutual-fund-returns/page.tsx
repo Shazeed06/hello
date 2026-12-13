@@ -1,8 +1,9 @@
 import { calcMeta } from "@/lib/seo";
 import MutualFundReturnsCalculator from "@/components/calc/MutualFundReturnsCalculator";
 import CalcPage from "@/components/calc/CalcPage";
+import { Formula, Eq, Pow } from "@/components/calc/Formula";
 
-export const metadata = calcMeta("mutual-fund-returns", "Mutual Fund Return Calculator 2026 - Growth & CAGR", "Free mutual fund return calculator for 2026. Project lumpsum growth, total return and CAGR, with mutual fund tax rules explained.");
+export const metadata = calcMeta("mutual-fund-returns", "Mutual Fund Return Calculator 2026: Growth & CAGR", "Free mutual fund return calculator for 2026. Project lumpsum growth, total return and CAGR, with mutual fund tax rules explained.");
 
 export default function Page() {
   return (
@@ -20,9 +21,9 @@ export default function Page() {
               For a lumpsum investment, the calculator compounds your money once
               a year using the standard future-value formula:
             </p>
-            <p className="rounded-xl bg-paper-2 px-4 py-3 font-mono text-sm text-ink">
-              Future value = P &times; (1 + r)^t
-            </p>
+            <Formula>
+              <Eq name="Future value">P × (1 + r)<Pow>t</Pow></Eq>
+            </Formula>
             <p>
               Here <strong>P</strong> is the amount you invested,{" "}
               <strong>r</strong> is the expected annual return (as a decimal) and{" "}

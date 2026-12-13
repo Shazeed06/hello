@@ -6,7 +6,7 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   robots: { index: false, follow: true },
-  title: { absolute: "AI Email & Cover Letter Writer - Free" },
+  title: { absolute: "AI Email & Cover Letter Writer: Free" },
   description:
     "Free AI email and cover letter writer. Enter a few key points, pick a tone, and get a complete, ready-to-send email or cover letter in seconds.",
   alternates: { canonical: "/tools/ai-email-writer" },
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     type: "website",
     siteName: site.name,
     url: `${site.url}/tools/ai-email-writer`,
-    title: "AI Email & Cover Letter Writer - Free",
+    title: "AI Email & Cover Letter Writer: Free",
     description:
       "Enter a few key points, pick a tone, and get a complete, ready-to-send email or cover letter in seconds.",
     locale: "en_IN",

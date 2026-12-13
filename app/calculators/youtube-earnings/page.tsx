@@ -2,10 +2,11 @@ import { calcMeta } from "@/lib/seo";
 import YouTubeEarningsCalculator from "@/components/calc/YouTubeEarningsCalculator";
 import CalcPage from "@/components/calc/CalcPage";
 import Link from "next/link";
+import { Formula, Eq } from "@/components/calc/Formula";
 
 export const metadata = calcMeta(
   "youtube-earnings",
-  "YouTube Money Calculator India (2026): 1M Views = ₹40K–₹2.8L | Live RPM",
+  "YouTube Money Calculator India (2026): 1M Views = ₹40K to ₹2.8L | Live RPM",
   "How much does YouTube pay for 1,000, 1 Lakh, 1 Million & 2 Million views in India? Instant 2026 AdSense RPM, Shorts & sponsorship calculator by Indian niche.",
   "Utility"
 );
@@ -18,11 +19,11 @@ export default function Page() {
       subtitle="Calculate how much money YouTube pays in India for 1,000 to 10 Million views across Long-form and Shorts."
       quickAnswer={{
         title: "1 Million YouTube Views Payout in India (2026)",
-        text: "1 million long-form views in India pay ₹40,000–₹70,000 for vlogs/entertainment, ₹1.2L–₹2.5L for tech/education, and ₹2.5L–₹4.5L for finance channels (Shorts pay ₹1,500–₹3,500 per 1M views). Use the calculator below for your exact niche & audience mix.",
+        text: "1 million long-form views in India pay ₹40,000 to ₹70,000 for vlogs/entertainment, ₹1.2L to ₹2.5L for tech/education, and ₹2.5L to ₹4.5L for finance channels (Shorts pay ₹1,500 to ₹3,500 per 1M views). Use the calculator below for your exact niche & audience mix.",
         formula: "Estimated AdSense = (Monetised Views ÷ 1,000) × Niche RPM × Geo Multiplier",
       }}
       calculator={<YouTubeEarningsCalculator />}
-      intro="Ever wondered how much Indian YouTubers actually earn from 1 Million views or 100,000 views? YouTube earnings in India depend heavily on your RPM (Revenue Per Mille - earnings per 1,000 views), your channel's niche, video duration, and viewer location. While entertainment and vlog channels make between ₹40 and ₹80 per 1,000 views, high-intent niches like personal finance and enterprise tech can make ₹250 to ₹500+ per 1,000 views. This calculator estimates your potential earnings from both Google AdSense and brand sponsorships."
+      intro="Ever wondered how much Indian YouTubers actually earn from 1 Million views or 100,000 views? YouTube earnings in India depend heavily on your RPM (Revenue Per Mille, earnings per 1,000 views), your channel's niche, video duration, and viewer location. While entertainment and vlog channels make between ₹40 and ₹80 per 1,000 views, high-intent niches like personal finance and enterprise tech can make ₹250 to ₹500+ per 1,000 views. This calculator estimates your potential earnings from both Google AdSense and brand sponsorships."
       how={{
         heading: "How YouTube Earnings in India are Calculated",
         body: (
@@ -30,9 +31,9 @@ export default function Page() {
             <p>
               YouTube pays creators through the <strong>YouTube Partner Program (YPP)</strong> via Google AdSense. The standard creator revenue calculation uses <strong>RPM (Revenue Per Mille)</strong>:
             </p>
-            <p className="rounded-xl bg-paper-2 px-4 py-3 font-mono text-sm text-ink my-3">
-              Total Earnings = (Total Monetised Views ÷ 1,000) × RPM
-            </p>
+            <Formula>
+              <Eq name="Total Earnings">(Total Monetised Views ÷ 1,000) × RPM</Eq>
+            </Formula>
             <p>
               Under Google&apos;s monetization policy, creators receive <strong>55% of net ad revenue</strong> on long-form videos (YouTube retains 45%), and <strong>45% on YouTube Shorts</strong> (YouTube retains 55% to cover music licensing and creator pool costs).
             </p>
@@ -58,52 +59,52 @@ export default function Page() {
                 <tbody className="divide-y divide-line text-ink-soft">
                   <tr className="hover:bg-paper-2">
                     <td className="p-3 font-semibold text-ink">10,000 Views</td>
-                    <td className="p-3">₹400 – ₹700</td>
-                    <td className="p-3">₹1,500 – ₹2,500</td>
-                    <td className="p-3">₹2,500 – ₹4,500</td>
-                    <td className="p-3">₹15 – ₹35</td>
+                    <td className="p-3">₹400 to ₹700</td>
+                    <td className="p-3">₹1,500 to ₹2,500</td>
+                    <td className="p-3">₹2,500 to ₹4,500</td>
+                    <td className="p-3">₹15 to ₹35</td>
                   </tr>
                   <tr className="hover:bg-paper-2">
                     <td className="p-3 font-semibold text-ink">100,000 Views</td>
-                    <td className="p-3">₹4,000 – ₹7,000</td>
-                    <td className="p-3">₹15,000 – ₹25,000</td>
-                    <td className="p-3">₹25,000 – ₹45,000</td>
-                    <td className="p-3">₹150 – ₹350</td>
+                    <td className="p-3">₹4,000 to ₹7,000</td>
+                    <td className="p-3">₹15,000 to ₹25,000</td>
+                    <td className="p-3">₹25,000 to ₹45,000</td>
+                    <td className="p-3">₹150 to ₹350</td>
                   </tr>
                   <tr className="hover:bg-paper-2 bg-forest/5 font-medium">
                     <td className="p-3 font-bold text-forest">1 Million Views (10 Lakh)</td>
-                    <td className="p-3">₹40,000 – ₹70,000</td>
-                    <td className="p-3">₹1,50,000 – ₹2,50,000</td>
-                    <td className="p-3">₹2,50,000 – ₹4,50,000</td>
-                    <td className="p-3">₹1,500 – ₹3,500</td>
+                    <td className="p-3">₹40,000 to ₹70,000</td>
+                    <td className="p-3">₹1,50,000 to ₹2,50,000</td>
+                    <td className="p-3">₹2,50,000 to ₹4,50,000</td>
+                    <td className="p-3">₹1,500 to ₹3,500</td>
                   </tr>
                   <tr className="hover:bg-paper-2">
                     <td className="p-3 font-semibold text-ink">2 Million Views (20 Lakh)</td>
-                    <td className="p-3">₹80,000 – ₹1,40,000</td>
-                    <td className="p-3">₹3,00,000 – ₹5,00,000</td>
-                    <td className="p-3">₹5,00,000 – ₹9,00,000</td>
-                    <td className="p-3">₹3,000 – ₹7,000</td>
+                    <td className="p-3">₹80,000 to ₹1,40,000</td>
+                    <td className="p-3">₹3,00,000 to ₹5,00,000</td>
+                    <td className="p-3">₹5,00,000 to ₹9,00,000</td>
+                    <td className="p-3">₹3,000 to ₹7,000</td>
                   </tr>
                   <tr className="hover:bg-paper-2">
                     <td className="p-3 font-semibold text-ink">5 Million Views</td>
-                    <td className="p-3">₹2,00,000 – ₹3,50,000</td>
-                    <td className="p-3">₹7,50,000 – ₹12,50,000</td>
-                    <td className="p-3">₹12,50,000 – ₹22,50,000</td>
-                    <td className="p-3">₹7,500 – ₹17,500</td>
+                    <td className="p-3">₹2,00,000 to ₹3,50,000</td>
+                    <td className="p-3">₹7,50,000 to ₹12,50,000</td>
+                    <td className="p-3">₹12,50,000 to ₹22,50,000</td>
+                    <td className="p-3">₹7,500 to ₹17,500</td>
                   </tr>
                   <tr className="hover:bg-paper-2">
                     <td className="p-3 font-semibold text-ink">10 Million Views (1 Cr)</td>
-                    <td className="p-3">₹4,00,000 – ₹7,00,000</td>
-                    <td className="p-3">₹15,00,000 – ₹25,00,000</td>
-                    <td className="p-3">₹25,00,000 – ₹45,00,000</td>
-                    <td className="p-3">₹15,000 – ₹35,000</td>
+                    <td className="p-3">₹4,00,000 to ₹7,00,000</td>
+                    <td className="p-3">₹15,00,000 to ₹25,00,000</td>
+                    <td className="p-3">₹25,00,000 to ₹45,00,000</td>
+                    <td className="p-3">₹15,000 to ₹35,000</td>
                   </tr>
                   <tr className="hover:bg-paper-2">
                     <td className="p-3 font-semibold text-ink">1 Billion Views (100 Cr)</td>
-                    <td className="p-3">₹4 Cr – ₹7 Cr</td>
-                    <td className="p-3">₹15 Cr – ₹25 Cr</td>
-                    <td className="p-3">₹25 Cr – ₹45 Cr</td>
-                    <td className="p-3">₹15L – ₹35L</td>
+                    <td className="p-3">₹4 Cr to ₹7 Cr</td>
+                    <td className="p-3">₹15 Cr to ₹25 Cr</td>
+                    <td className="p-3">₹25 Cr to ₹45 Cr</td>
+                    <td className="p-3">₹15L to ₹35L</td>
                   </tr>
                 </tbody>
               </table>
@@ -128,33 +129,33 @@ export default function Page() {
                 <tbody className="divide-y divide-line text-ink-soft">
                   <tr className="hover:bg-paper-2">
                     <td className="p-3 font-semibold text-ink">100K Subscribers (Silver Play)</td>
-                    <td className="p-3">1 Lakh – 3 Lakh</td>
-                    <td className="p-3">₹8,000 – ₹45,000</td>
-                    <td className="p-3 font-medium text-ink">₹25,000 – ₹1,20,000</td>
+                    <td className="p-3">1 Lakh to 3 Lakh</td>
+                    <td className="p-3">₹8,000 to ₹45,000</td>
+                    <td className="p-3 font-medium text-ink">₹25,000 to ₹1,20,000</td>
                   </tr>
                   <tr className="hover:bg-paper-2">
                     <td className="p-3 font-semibold text-ink">500K Subscribers</td>
-                    <td className="p-3">5 Lakh – 15 Lakh</td>
-                    <td className="p-3">₹35,000 – ₹2,00,000</td>
-                    <td className="p-3 font-medium text-ink">₹1,20,000 – ₹5,00,000</td>
+                    <td className="p-3">5 Lakh to 15 Lakh</td>
+                    <td className="p-3">₹35,000 to ₹2,00,000</td>
+                    <td className="p-3 font-medium text-ink">₹1,20,000 to ₹5,00,000</td>
                   </tr>
                   <tr className="hover:bg-paper-2 bg-forest/5">
                     <td className="p-3 font-bold text-forest">1 Million Subscribers (Gold Play)</td>
-                    <td className="p-3">10 Lakh – 30 Lakh</td>
-                    <td className="p-3">₹75,000 – ₹4,50,000</td>
-                    <td className="p-3 font-bold text-forest">₹3,00,000 – ₹12,00,000</td>
+                    <td className="p-3">10 Lakh to 30 Lakh</td>
+                    <td className="p-3">₹75,000 to ₹4,50,000</td>
+                    <td className="p-3 font-bold text-forest">₹3,00,000 to ₹12,00,000</td>
                   </tr>
                   <tr className="hover:bg-paper-2">
                     <td className="p-3 font-semibold text-ink">2 Million Subscribers</td>
-                    <td className="p-3">20 Lakh – 60 Lakh</td>
-                    <td className="p-3">₹1,50,000 – ₹9,00,000</td>
-                    <td className="p-3 font-medium text-ink">₹6,00,000 – ₹25,00,000</td>
+                    <td className="p-3">20 Lakh to 60 Lakh</td>
+                    <td className="p-3">₹1,50,000 to ₹9,00,000</td>
+                    <td className="p-3 font-medium text-ink">₹6,00,000 to ₹25,00,000</td>
                   </tr>
                   <tr className="hover:bg-paper-2">
                     <td className="p-3 font-semibold text-ink">5 Million Subscribers</td>
-                    <td className="p-3">50 Lakh – 1.5 Crore</td>
-                    <td className="p-3">₹3,50,000 – ₹20,00,000+</td>
-                    <td className="p-3 font-medium text-ink">₹15,00,000 – ₹50,00,000+</td>
+                    <td className="p-3">50 Lakh to 1.5 Crore</td>
+                    <td className="p-3">₹3,50,000 to ₹20,00,000+</td>
+                    <td className="p-3 font-medium text-ink">₹15,00,000 to ₹50,00,000+</td>
                   </tr>
                 </tbody>
               </table>

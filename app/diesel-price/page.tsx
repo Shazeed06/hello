@@ -5,8 +5,8 @@ import { FUEL_CITIES } from "@/lib/fuel-data";
 import { graph, breadcrumb, collectionPage } from "@/lib/ld";
 
 export const metadata: Metadata = {
-  title: { absolute: "Diesel Price Today in India - All Cities (2026)" },
-  description: "Diesel price today in all major Indian cities — Delhi, Mumbai, Chennai, Kolkata, Bangalore and 15+ more. Current diesel rates per litre and comparison with petrol.",
+  title: { absolute: "Diesel Price Today in India: All Cities (2026)" },
+  description: "Diesel price today in all major Indian cities: Delhi, Mumbai, Chennai, Kolkata, Bangalore and 15+ more. Current diesel rates per litre and comparison with petrol.",
   robots: { index: false, follow: true },
   alternates: { canonical: `${site.url}/diesel-price` },
   openGraph: {
@@ -91,10 +91,10 @@ export default function Page() {
       <section className="mt-12 rounded-2xl border border-line bg-paper-2 p-6">
         <h2 className="font-display text-lg text-ink">Diesel vs petrol: which is cheaper?</h2>
         <p className="mt-3 text-sm text-ink-soft leading-relaxed">
-          Diesel is cheaper per litre than petrol across all Indian cities — typically by ₹10–₹15/litre. Combined with diesel engines&apos; better fuel efficiency (20–25% more km per litre), the per-km cost of diesel is significantly lower. However, diesel cars cost more to buy and maintain, and emission norms (BS6) have narrowed the gap in running costs. Diesel makes economic sense for high-mileage users (1,500+ km/month).
+          Diesel is cheaper per litre than petrol across all Indian cities, typically by ₹10 to ₹15/litre. Combined with diesel engines&apos; better fuel efficiency (20 to 25% more km per litre), the per-km cost of diesel is significantly lower. However, diesel cars cost more to buy and maintain, and emission norms (BS6) have narrowed the gap in running costs. Diesel makes economic sense for high-mileage users (1,500+ km/month).
         </p>
         <p className="mt-3 text-sm text-ink-soft leading-relaxed">
-          Commercial vehicles (trucks, buses, tractors) predominantly use diesel because the economics are compelling at scale. Personal car buyers should factor in the higher upfront cost and plan for at least 3–5 years of ownership to recover the price premium through fuel savings.
+          Commercial vehicles (trucks, buses, tractors) predominantly use diesel because the economics are compelling at scale. Personal car buyers should factor in the higher upfront cost and plan for at least 3 to 5 years of ownership to recover the price premium through fuel savings.
         </p>
       </section>
 

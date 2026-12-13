@@ -111,8 +111,8 @@ export function Donut({
   const cx = size / 2;
 
   return (
-    <div className="flex flex-col items-center">
-      <svg width={size} height={size} viewBox={`0 0 ${size} ${size}`} role="img" aria-label={`${primaryLabel} versus ${secondaryLabel}`}>
+    <div className="flex items-center justify-center gap-7">
+      <svg className="h-32 w-32 shrink-0" viewBox={`0 0 ${size} ${size}`} role="img" aria-label={`${primaryLabel} versus ${secondaryLabel}`}>
         <circle
           cx={cx}
           cy={cx}
@@ -135,7 +135,7 @@ export function Donut({
           style={{ transition: "stroke-dasharray 0.5s ease" }}
         />
       </svg>
-      <div className="mt-4 flex items-center gap-5">
+      <div className="flex flex-col gap-2.5">
         <LegendDot color="var(--color-gold)" label={primaryLabel} />
         <LegendDot color="var(--color-ink)" label={secondaryLabel} />
       </div>
@@ -202,7 +202,7 @@ export function Stat({
         ? "text-brass"
         : "text-ink";
   return (
-    <div className="flex items-center justify-between border-b border-line py-3 last:border-0">
+    <div className="stat flex items-center justify-between gap-3 border-b border-line py-3 last:border-0">
       <span className="text-sm text-ink-soft">{label}</span>
       <span className={`font-display text-lg font-600 ${color}`}>{value}</span>
     </div>

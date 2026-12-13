@@ -130,7 +130,7 @@ export default function NseIpoPage() {
           </div>
 
           <h1 className="text-3xl sm:text-4xl font-extrabold text-text tracking-tight leading-tight">
-            NSE IPO Guide — National Stock Exchange of India
+            NSE IPO Guide: National Stock Exchange of India
           </h1>
           <p className="mt-3 text-text-muted max-w-[680px] leading-relaxed">
             An objective investor overview of the awaited National Stock Exchange (NSE) IPO: exchange economics, Nifty
@@ -197,7 +197,7 @@ export default function NseIpoPage() {
           </div>
 
           <section className="space-y-4">
-            <h2 className="font-display text-xl sm:text-2xl text-ink">NSE IPO — Frequently Asked Questions</h2>
+            <h2 className="font-display text-xl sm:text-2xl text-ink">NSE IPO: Frequently Asked Questions</h2>
             <FaqAccordion
               items={[
                 {

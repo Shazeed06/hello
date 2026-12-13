@@ -1,0 +1,46 @@
+/* Home page scroll story: a picture that stays put while five chapters pass. */
+.story { width: min(1240px, 100% - 36px); margin-inline: auto; padding-block: clamp(56px, 8vw, 112px) 0; }
+@media (min-width: 640px) { .story { width: min(1240px, 100% - 48px); } }
+.head { text-align: center; max-width: 640px; margin: 0 auto 32px; }
+.head h2 { font-size: clamp(2rem, 1.2rem + 3vw, 3.6rem); line-height: 1.05; margin: 0; }
+.head p:last-child { margin: 14px 0 0; color: var(--color-ink-soft); font-size: 1.05rem; }
+.kicker { margin: 0 0 10px; font-size: 0.88rem; font-weight: 700; color: var(--color-gold-ink); }
+
+.body { display: block; }
+.stage { --bg: var(--color-gold-soft); --fg: var(--color-ink); --bar: #0e0e101f; --lit: var(--color-ink); position: sticky; top: 72px; z-index: 2; display: flex; flex-direction: column; height: 240px; padding: 18px; border-radius: 28px; background: var(--bg); color: var(--fg); transition: background-color 0.9s ease, color 0.9s ease; box-shadow: 0 0 0 8px #fff; }
+.stage[data-chapter="1"] { --bg: var(--color-paper-2); }
+.stage[data-chapter="2"] { --bg: var(--color-ink); --fg: #fff; --bar: #ffffff24; --lit: var(--color-gold); }
+.stage[data-chapter="3"] { --bg: var(--color-gold); }
+.stage[data-chapter="4"] { --bg: var(--color-ink); --fg: #fff; --bar: #ffffff24; --lit: var(--color-gold); }
+.count { margin: 0; font-size: 0.85rem; font-weight: 700; }
+.word { margin: 4px 0 0; font-size: clamp(2.6rem, 1rem + 7vw, 7.5rem); font-weight: 800; letter-spacing: -0.05em; line-height: 1; animation: word 0.8s cubic-bezier(0.16, 1, 0.3, 1); }
+@keyframes word { from { opacity: 0; translate: 0 26px; } }
+.bars { flex: 1; display: flex; align-items: flex-end; gap: clamp(8px, 2vw, 18px); min-height: 0; padding-top: 38px; }
+.bars span { position: relative; flex: 1; height: var(--h); border-radius: 14px 14px 6px 6px; background: var(--bar); transform-origin: bottom; scale: 1 0.55; transition: scale 0.9s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.9s ease; }
+.bars span.on { scale: 1 1; background: var(--lit); }
+.bars i { position: absolute; left: 50%; bottom: calc(100% + 8px); translate: -50% 0; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; border: 2px solid var(--color-ink); background: var(--color-gold); color: var(--color-ink); font-style: normal; font-weight: 800; animation: coin 0.9s cubic-bezier(0.34, 1.56, 0.64, 1); }
+@keyframes coin { from { opacity: 0; translate: -50% -30px; } }
+
+.steps { list-style: none; margin: 0; padding: 0; }
+.steps li { min-height: 50svh; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: 24px 4px; opacity: 0.45; transition: opacity 0.6s ease; }
+.steps li.current, .steps li:focus-within { opacity: 1; }
+.label { margin: 0 0 10px; font-weight: 700; color: var(--color-gold-ink); }
+.steps h3 { font-size: clamp(1.6rem, 1.1rem + 2vw, 2.6rem); line-height: 1.12; margin: 0; }
+.steps h3 + p { margin: 14px 0 20px; max-width: 42ch; font-size: 1.08rem; color: var(--color-ink-soft); }
+.steps a { display: inline-flex; align-items: center; gap: 8px; min-height: 48px; border-radius: 99px; padding: 0 24px; background: var(--color-ink); color: #fff; font-weight: 700; }
+
+@media (min-width: 1024px) {
+  .body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 56px; align-items: start; }
+  .steps { grid-column: 1; grid-row: 1; }
+  .stage { grid-column: 2; grid-row: 1; top: 104px; height: min(560px, calc(100svh - 128px)); padding: 40px; border-radius: 36px; box-shadow: none; }
+  .steps li { min-height: 72svh; }
+  .bars i { width: 46px; height: 46px; font-size: 1.2rem; }
+  .bars { padding-top: 60px; }
+}
+
+/* Without the dimming there is nothing to wait for. */
+@media (prefers-reduced-motion: reduce) {
+  .steps li { opacity: 1; }
+  .stage, .bars span, .steps li { transition: none; }
+  .word, .bars i { animation: none; }
+}

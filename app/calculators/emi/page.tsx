@@ -2,9 +2,10 @@ import { calcMeta } from "@/lib/seo";
 import { calculators } from "@/lib/data";
 import EmiCalculator from "@/components/calc/EmiCalculator";
 import CalcPage from "@/components/calc/CalcPage";
+import { Formula, Eq, Frac, Pow } from "@/components/calc/Formula";
 
 const CALC = calculators.find((c) => c.slug === "emi")!;
-export const metadata = calcMeta("emi", CALC.title + " - Home, Car & Personal Loan EMIs", CALC.blurb);
+export const metadata = calcMeta("emi", CALC.title + ": Home, Car & Personal Loan EMIs", CALC.blurb);
 
 export default function Page() {
   return (
@@ -24,9 +25,9 @@ export default function Page() {
         body: (
           <>
             <p>The calculator uses the standard reducing-balance EMI formula:</p>
-            <p className="rounded-xl bg-paper-2 px-4 py-3 font-mono text-sm text-ink">
-              EMI = P × r × (1 + r)ⁿ / [ (1 + r)ⁿ − 1 ]
-            </p>
+            <Formula>
+              <Eq name="EMI"><Frac top={<>P × r × (1 + r)<Pow>n</Pow></>} bottom={<>(1 + r)<Pow>n</Pow> − 1</>} /></Eq>
+            </Formula>
             <p>
               Where <strong>P</strong> is the loan amount, <strong>r</strong> is
               the monthly interest rate (annual rate ÷ 12 ÷ 100), and{" "}

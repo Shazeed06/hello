@@ -5,7 +5,7 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   robots: { index: false, follow: true },
-  title: { absolute: "Organize PDF - Reorder & Delete PDF Pages Free" },
+  title: { absolute: "Organize PDF: Reorder & Delete PDF Pages Free" },
   description:
     "Free organize PDF tool. Reorder pages, remove the ones you don't need and rebuild a clean PDF, in your browser. No upload, no sign-up, private.",
   alternates: { canonical: "/tools/organize-pdf" },
@@ -14,9 +14,9 @@ export const metadata: Metadata = {
     url: "https://coinmind.in/tools/organize-pdf",
     siteName: site.name,
     locale: "en_IN",
-    title: "Organize PDF - Reorder & Delete PDF Pages Free",
+    title: "Organize PDF: Reorder & Delete PDF Pages Free",
     description:
-      "Reorder pages and remove the ones you don't need, then rebuild a clean PDF - entirely in your browser. No upload, no sign-up.",
+      "Reorder pages and remove the ones you don't need, then rebuild a clean PDF, entirely in your browser. No upload, no sign-up.",
     images: [
       {
         url: "/opengraph-image",

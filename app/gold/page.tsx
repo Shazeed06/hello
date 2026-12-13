@@ -3,7 +3,7 @@ import HubPage from "@/components/HubPage";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "Gold Investment India - SGB, Gold ETFs, Digital Gold Guide 2026" },
+  title: { absolute: "Gold Investment India: SGB, Gold ETFs, Digital Gold Guide 2026" },
   description: "Complete guide to investing in gold in India. Compare Sovereign Gold Bonds, Gold ETFs, digital gold, and physical gold. Returns, tax, safety, and liquidity compared.",
   alternates: { canonical: `${site.url}/gold` },
   openGraph: {
@@ -11,13 +11,13 @@ export const metadata: Metadata = {
     locale: "en_IN",
     url: `${site.url}/gold`,
     siteName: "CoinMind",
-    title: "Gold Investment India - SGB, Gold ETFs, Digital Gold Guide 2026",
+    title: "Gold Investment India: SGB, Gold ETFs, Digital Gold Guide 2026",
     description: "Complete guide to investing in gold in India. Compare Sovereign Gold Bonds, Gold ETFs, digital gold, and physical gold. Returns, tax, safety, and liquidity compared.",
     images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "CoinMind" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Gold Investment India - SGB, Gold ETFs, Digital Gold Guide 2026",
+    title: "Gold Investment India: SGB, Gold ETFs, Digital Gold Guide 2026",
     description: "Complete guide to investing in gold in India. Compare Sovereign Gold Bonds, Gold ETFs, digital gold, and physical gold. Returns, tax, safety, and liquidity compared.",
     images: ["/opengraph-image"],
   },
@@ -167,7 +167,7 @@ export default function Page() {
           title: "Gold Investment Guides",
           columns: 2,
           links: [
-            { title: "Gold Investment Guide 2026", href: "/blog/gold-investment-guide-india", desc: "SGB vs Gold ETFs vs Digital Gold vs Physical - full comparison" },
+            { title: "Gold Investment Guide 2026", href: "/blog/gold-investment-guide-india", desc: "SGB vs Gold ETFs vs Digital Gold vs Physical: full comparison" },
             { title: "What are Sovereign Gold Bonds?", href: "/glossary/sovereign-gold-bond", desc: "SGB features, interest, tax benefits, and maturity" },
             { title: "Gold ETFs Explained", href: "/glossary/gold-etf", desc: "How gold exchange-traded funds work" },
             { title: "Digital Gold Guide", href: "/glossary/digital-gold", desc: "Buying and selling gold online" },

@@ -34,7 +34,7 @@ export default function TipCalculator() {
   const isPreset = PRESETS.includes(tipPct);
 
   return (
-    <div className="grid lg:grid-cols-[1fr_0.85fr] gap-6">
+    <div className="calc-grid grid lg:grid-cols-[1fr_0.85fr] gap-6">
       {/* Inputs */}
       <div className="rounded-2xl border border-line bg-card p-6 sm:p-7">
         <div className="flex items-center justify-between gap-3 flex-wrap">

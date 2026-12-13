@@ -25,9 +25,9 @@ const FITMENT_PRESETS = [
 ];
 
 const CITY_CLASSES = [
-  { id: "X", label: "X - metro (24% HRA)", rate: 0.24 },
-  { id: "Y", label: "Y - other city (18% HRA)", rate: 0.18 },
-  { id: "Z", label: "Z - small town (9% HRA)", rate: 0.09 },
+  { id: "X", label: "X: metro (24% HRA)", rate: 0.24 },
+  { id: "Y", label: "Y: other city (18% HRA)", rate: 0.18 },
+  { id: "Z", label: "Z: small town (9% HRA)", rate: 0.09 },
 ] as const;
 
 const inputClass =
@@ -51,7 +51,7 @@ export default function EighthPayCommissionCalculator() {
   }, [basic, fitment, cityId]);
 
   return (
-    <div className="grid gap-6 lg:grid-cols-[1fr_0.85fr]">
+    <div className="calc-grid grid gap-6 lg:grid-cols-[1fr_0.85fr]">
       <div className="rounded-2xl border border-line bg-card p-6 sm:p-7">
         <div className="space-y-5">
           <div>
@@ -132,7 +132,7 @@ export default function EighthPayCommissionCalculator() {
           Estimated new basic pay
         </p>
         <p className="mt-1 font-display text-4xl font-600 text-forest break-words">
-          {result ? inr.format(Math.round(result.newBasic)) : "-"}
+          {result ? inr.format(Math.round(result.newBasic)) : "N/A"}
         </p>
 
         {result ? (

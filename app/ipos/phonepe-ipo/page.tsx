@@ -39,14 +39,14 @@ export const metadata: Metadata = {
 };
 
 const IPO_DETAILS = [
-  { label: "Issue Type", value: "100% Offer for Sale (OFS) - no fresh capital to company" },
+  { label: "Issue Type", value: "100% Offer for Sale (OFS): no fresh capital to company" },
   { label: "Total OFS Size", value: "~₹12,000 crore" },
   { label: "Selling Shareholders", value: "Walmart (majority), early investors" },
   { label: "Expected Price Band", value: "Not announced (IPO postponed)" },
   { label: "Expected Valuation", value: "$12-$15 billion" },
   { label: "UDRHP Filed", value: "January 2026" },
-  { label: "IPO Status", value: "Postponed (March 2026 - geopolitical volatility)" },
-  { label: "Expected Open Date", value: "Uncertain - 2026 or 2027 depending on market conditions" },
+  { label: "IPO Status", value: "Postponed (March 2026: geopolitical volatility)" },
+  { label: "Expected Open Date", value: "Uncertain: 2026 or 2027 depending on market conditions" },
   { label: "Exchange", value: "BSE + NSE (proposed)" },
   { label: "Category", value: "Mainboard IPO" },
   { label: "Promoter", value: "Walmart Inc. (majority shareholder)" },
@@ -54,21 +54,21 @@ const IPO_DETAILS = [
 ];
 
 const PROS = [
-  "India's #1 UPI payment app - 550+ million registered users, 40%+ UPI transaction market share",
+  "India's #1 UPI payment app: 550+ million registered users, 40%+ UPI transaction market share",
   "Dominant fintech brand with strong recall in payments, insurance, lending, and mutual funds",
-  "Profitable at operating level - PhonePe achieved operating profitability in FY2024",
+  "Profitable at operating level: PhonePe achieved operating profitability in FY2024",
   "Diversified beyond payments: PhonePe Switch (app marketplace), Indus App Store, insurance distribution",
-  "Walmart-backed - world's largest retailer adds credibility and deep pockets for any emergency capital",
-  "Indian financial services market at very early stage - UPI volumes expected to 3x by 2030",
+  "Walmart-backed: world's largest retailer adds credibility and deep pockets for any emergency capital",
+  "Indian financial services market at very early stage: UPI volumes expected to 3x by 2030",
 ];
 
 const CONS = [
-  "100% OFS - no proceeds go to PhonePe itself; entirely a Walmart and investor exit",
-  "IPO already postponed once in March 2026 - signals uncertainty about optimal timing",
+  "100% OFS: no proceeds go to PhonePe itself; entirely a Walmart and investor exit",
+  "IPO already postponed once in March 2026: signals uncertainty about optimal timing",
   "NPCI (UPI) regulations could limit monetisation pathways for dominant players",
   "Intense competition from Google Pay, Paytm, Amazon Pay, and bank-backed UPI apps",
   "Monetisation of UPI transactions heavily restricted by NPCI pricing norms",
-  "Dates remain unclear even after UDRHP - could slip to 2027 based on global markets",
+  "Dates remain unclear even after UDRHP: could slip to 2027 based on global markets",
 ];
 
 const FAQS = [
@@ -86,7 +86,7 @@ const FAQS = [
   },
   {
     q: "Why is PhonePe IPO 100% OFS?",
-    a: "100% OFS means all IPO proceeds go to selling shareholders (primarily Walmart and early investors) - not to PhonePe itself. PhonePe management says the company is self-sufficient and doesn't need fresh capital right now. For investors, this means no balance sheet strengthening.",
+    a: "100% OFS means all IPO proceeds go to selling shareholders (primarily Walmart and early investors), not to PhonePe itself. PhonePe management says the company is self-sufficient and doesn't need fresh capital right now. For investors, this means no balance sheet strengthening.",
   },
   {
     q: "What is PhonePe's valuation for IPO?",
@@ -102,7 +102,7 @@ export default function PhonePeIpoPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
-    headline: "PhonePe IPO 2026: Postponed - Latest Status, Expected Date & Review",
+    headline: "PhonePe IPO 2026: Postponed, Latest Status, Expected Date & Review",
     description:
       "PhonePe IPO postponed March 2026. UDRHP filed Jan 2026. 100% OFS ~₹12,000 Cr, valuation $12-15B. Latest update and review.",
     url: `${site.url}/ipos/phonepe-ipo`,
@@ -153,7 +153,7 @@ export default function PhonePeIpoPage() {
             PhonePe IPO 2026
           </h1>
           <p className="mt-3 text-white/60 text-base sm:text-lg max-w-2xl">
-            India's #1 UPI app with 550M+ users - IPO postponed in March 2026.
+            India's #1 UPI app with 550M+ users: IPO postponed in March 2026.
             UDRHP filed, awaiting favourable market conditions.
           </p>
           <p className="mt-4 text-xs text-white/60">Last updated: 18 October 2026 · Dates and figures are unconfirmed until the RHP is filed.</p>
@@ -217,7 +217,7 @@ export default function PhonePeIpoPage() {
         </section>
 
         <section>
-          <h2 className="text-xl font-bold text-text mb-4">Pros & Cons - Should You Wait?</h2>
+          <h2 className="text-xl font-bold text-text mb-4">Pros & Cons: Should You Wait?</h2>
           <div className="grid sm:grid-cols-2 gap-4">
             <div className="rounded-2xl border border-sky-200 bg-sky-50/70 p-5">
               <h3 className="text-sm font-bold text-[#0e0e10] mb-3">✓ Strengths</h3>

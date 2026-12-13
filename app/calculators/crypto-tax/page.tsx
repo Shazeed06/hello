@@ -2,11 +2,12 @@ import { calcMeta } from "@/lib/seo";
 import { calculators } from "@/lib/data";
 import CryptoTaxCalculator from "@/components/calc/CryptoTaxCalculator";
 import CalcPage from "@/components/calc/CalcPage";
+import { Formula, Eq } from "@/components/calc/Formula";
 
 const CALC = calculators.find((c) => c.slug === "crypto-tax")!;
 export const metadata = calcMeta(
   "crypto-tax",
-  "Crypto Tax Calculator India 2026 - 30% VDA Tax, TDS & Net Returns",
+  "Crypto Tax Calculator India 2026: 30% VDA Tax, TDS & Net Returns",
   "Free crypto tax calculator for India. Calculate cryptocurrency tax at 30% flat rate under Section 115BBH, 1% TDS credit under Section 194S, cess, effective tax rate, and net proceeds. Supports buy/sell, swaps, and gifts/airdrops.",
   "Tax",
 );
@@ -30,13 +31,11 @@ export default function Page() {
               Digital Asset is taxed at a flat 30%, regardless of your income
               slab. No deduction is allowed except the cost of acquisition.
             </p>
-            <p className="rounded-xl bg-paper-2 px-4 py-3 font-mono text-sm text-ink">
-              Tax = (Sell value &minus; Cost of acquisition) &times; 30%
-              <br />
-              Cess = Tax &times; 4%
-              <br />
-              Total tax = Tax + Cess
-            </p>
+            <Formula>
+              <Eq name="Tax">(Sell value − Cost of acquisition) × 30%</Eq>
+              <Eq name="Cess">Tax × 4%</Eq>
+              <Eq name="Total tax">Tax + Cess</Eq>
+            </Formula>
             <p>
               <strong>No loss set-off:</strong> If you sell at a loss, you
               cannot set it off against any other income, including gains from
@@ -191,9 +190,9 @@ export default function Page() {
         </div>
       }
       sources={[
-        { label: "Income Tax Department - Section 115BBH", href: "https://www.incometax.gov.in" },
-        { label: "Finance Act 2022 - VDA Taxation", href: "https://incometaxindia.gov.in/Pages/acts/finance-acts.aspx" },
-        { label: "CBDT - TDS on VDA (Section 194S)", href: "https://www.incometax.gov.in" },
+        { label: "Income Tax Department: Section 115BBH", href: "https://www.incometax.gov.in" },
+        { label: "Finance Act 2022: VDA Taxation", href: "https://incometaxindia.gov.in/Pages/acts/finance-acts.aspx" },
+        { label: "CBDT: TDS on VDA (Section 194S)", href: "https://www.incometax.gov.in" },
       ]}
     />
   );

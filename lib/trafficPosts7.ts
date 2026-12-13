@@ -5,7 +5,7 @@ export const trafficPosts7: Post[] = [
     slug: "how-to-earn-money-online-india-2026",
     title: "How to Earn Money Online in India 2026: 20 Proven Methods",
     excerpt:
-      "Discover 20 legitimate ways to earn money online in India in 2026 - from freelancing and content creation to stock trading and affiliate marketing, with realistic income expectations and step-by-step guidance.",
+      "Discover 20 legitimate ways to earn money online in India in 2026, from freelancing and content creation to stock trading and affiliate marketing, with realistic income expectations and step-by-step guidance.",
     category: "Career",
     readMinutes: 14,
     date: "Sep 3, 2026",
@@ -238,7 +238,7 @@ The best time to start was yesterday. The second-best time is today.
     title:
       "PM Vishwakarma Yojana 2026: Eligibility, Benefits, How to Apply Online",
     excerpt:
-      "Complete guide to PM Vishwakarma Yojana 2026 - eligibility criteria, list of 18 trades, financial benefits, skill training details and step-by-step online application process.",
+      "Complete guide to PM Vishwakarma Yojana 2026, eligibility criteria, list of 18 trades, financial benefits, skill training details and step-by-step online application process.",
     category: "Government Schemes",
     readMinutes: 12,
     date: "Sep 3, 2026",
@@ -462,7 +462,7 @@ The government reports that over 60 percent of beneficiaries have reported an in
       "PM Internship Scheme 2026: ₹5,000 Stipend, Top 500 Companies & How to Apply Online",
     metaTitle: "PM Internship Scheme 2026: ₹5,000 Stipend & Apply",
     excerpt:
-      "Everything about the PM Internship Scheme 2026 - monthly stipend of Rs 5,000, eligible companies, age and education criteria, application process and selection timeline.",
+      "Everything about the PM Internship Scheme 2026, monthly stipend of Rs 5,000, eligible companies, age and education criteria, application process and selection timeline.",
     category: "Government Schemes",
     readMinutes: 11,
     date: "Sep 3, 2026",
@@ -682,7 +682,7 @@ Even saving Rs 1,000 per month in a SIP can build a small corpus over time. Use 
     title:
       "Sukanya Samriddhi Yojana 2026: Interest Rate, Calculator, Benefits",
     excerpt:
-      "Complete guide to Sukanya Samriddhi Yojana (SSY) 2026 - current interest rate, tax benefits, eligibility, deposit rules, maturity calculation and how to open an account.",
+      "Complete guide to Sukanya Samriddhi Yojana (SSY) 2026, current interest rate, tax benefits, eligibility, deposit rules, maturity calculation and how to open an account.",
     category: "Government Schemes",
     readMinutes: 12,
     date: "Sep 3, 2026",
@@ -887,7 +887,7 @@ The SSY account can be transferred from one post office to another, from a post 
     title:
       "ELSS vs PPF vs NPS 2026: Best Tax Saving Investment Compared",
     excerpt:
-      "A detailed comparison of ELSS, PPF and NPS for tax saving under Section 80C and 80CCD in 2026 - returns, lock-in, risk, tax treatment and which one suits your financial goals.",
+      "A detailed comparison of ELSS, PPF and NPS for tax saving under Section 80C and 80CCD in 2026, returns, lock-in, risk, tax treatment and which one suits your financial goals.",
     category: "Tax",
     readMinutes: 13,
     date: "Sep 3, 2026",
@@ -1132,7 +1132,7 @@ This gives you the full Rs 2,00,000 tax deduction (Rs 1,50,000 under 80C + Rs 50
     slug: "lic-best-plans-2026",
     title: "LIC Best Plans 2026: Top Policies, Returns & Review",
     excerpt:
-      "An honest review of the best LIC plans in 2026 - endowment, term, ULIP and pension policies compared on returns, premiums, claim settlement and suitability for different financial goals.",
+      "An honest review of the best LIC plans in 2026, endowment, term, ULIP and pension policies compared on returns, premiums, claim settlement and suitability for different financial goals.",
     category: "Insurance",
     readMinutes: 13,
     date: "Sep 3, 2026",
@@ -1211,7 +1211,7 @@ For comparison, Rs 50,000 invested annually in a mutual fund SIP at 12 percent r
 
 ## Best LIC money-back plan
 
-### LIC Jeevan Tarun (Plan No. 934) - for children
+### LIC Jeevan Tarun (Plan No. 934): for children
 
 | Feature | Details |
 |---|---|
@@ -1341,7 +1341,7 @@ This means if you are paying a high premium for a low sum assured (common in end
       "Gold Rate Today India 2026: Digital Gold vs Physical Gold Guide",
     metaTitle: "Gold Rate India 2026: Digital Gold vs Physical vs ETF",
     excerpt:
-      "A comprehensive guide to gold investment in India in 2026 - current gold rates, digital gold vs physical gold comparison, Sovereign Gold Bonds, Gold ETFs and which option suits your portfolio.",
+      "A comprehensive guide to gold investment in India in 2026, current gold rates, digital gold vs physical gold comparison, Sovereign Gold Bonds, Gold ETFs and which option suits your portfolio.",
     category: "Investing",
     readMinutes: 12,
     date: "Sep 3, 2026",
@@ -1581,7 +1581,7 @@ If you need cash urgently, consider a gold loan before selling your gold. Gold l
     title:
       "Best Health Insurance for Family in India 2026: Plans & Comparison",
     excerpt:
-      "A thorough comparison of the best family health insurance plans in India for 2026 - coverage, premiums, claim settlement, network hospitals and how to choose the right floater policy.",
+      "A thorough comparison of the best family health insurance plans in India for 2026, coverage, premiums, claim settlement, network hospitals and how to choose the right floater policy.",
     category: "Insurance",
     readMinutes: 14,
     date: "Sep 3, 2026",

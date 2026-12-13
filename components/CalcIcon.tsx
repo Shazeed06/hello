@@ -1,124 +1,100 @@
-/* Duotone 24x24 icons drawn for this site: [gold shapes, ink lines]. */
-const ICONS: Record<string, [string, string]> = {
-  "bag": ["M9 9h6c4 3 5 6 5 8 0 3-3 4-8 4s-8-1-8-4c0-2 1-5 5-8z", "M9 9h6c4 3 5 6 5 8 0 3-3 4-8 4s-8-1-8-4c0-2 1-5 5-8zM9 9 7 4c2 1 3-1 5-1s3 2 5 1l-2 5M10 14h4M12 12v6"],
-  "balloon": ["M12 3c4 0 6 3 6 6.500 0 4-4 7-6 7s-6-3-6-7C6 6 8 3 12 3z", "M12 3c4 0 6 3 6 6.500 0 4-4 7-6 7s-6-3-6-7C6 6 8 3 12 3zM12 16.5l-1 2h2zM12 18.500c-2 1 2 2 0 3"],
-  "bars": ["M4 15h4v5H4zM10 11h4v9h-4z", "M4 15h4v5H4zM10 11h4v9h-4zM16 7h4v13h-4zM4 9l6-4 4 2 6-4M16 3h4v4"],
-  "brief": ["M3 8h18v12H3z", "M3 8h18v12H3zM9 8V4h6v4M12 17v-6M9.5 13.5 12 11l2.5 2.5"],
-  "building": ["M4 3h11v18H4z", "M4 21V3h11v18M15 9h5v12M2 21h20M7.5 7h1M11 7h1M7.5 11h1M11 11h1M7.5 15h1M11 15h1"],
-  "buoy": ["M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0z", "M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0zM8 12a4 4 0 1 0 8 0a4 4 0 1 0 -8 0zM5.600 5.600l3.600 3.600M14.800 14.800l3.600 3.600M18.400 5.600l-3.600 3.600M9.200 14.800l-3.600 3.600"],
-  "cake": ["M4 13h16v8H4z", "M4 13h16v8H4zM4 16c2.700 2 5.300 2 8 0 2.700 2 5.300 2 8 0M12 13V8M12 3c2 2 1 4 0 4s-2-2 0-4z"],
-  "calrepeat": ["M4 6h16v4H4z", "M4 6h16v14H4zM4 10h16M8 3v5M16 3v5M9 15a3 3 0 0 1 5-1.5M15 15a3 3 0 0 1-5 1.5M14 11.8v1.8h-1.8"],
-  "cap": ["M2 9l10-5 10 5-10 5z", "M2 9l10-5 10 5-10 5zM6 11.5V16c3 2.6 9 2.6 12 0v-4.5M22 9v6"],
-  "car": ["M3 12.5h18V16H3z", "M3 16v-3.5l2.2-5h13.6l2.2 5V16zM3 12.5h18M6 16v3M18 16v3M6.5 14.2h.1M17.4 14.2h.1"],
-  "certificate": ["M9 16a3 3 0 1 0 6 0a3 3 0 1 0 -6 0z", "M5 14H3V4h18v10h-2M9 16a3 3 0 1 0 6 0a3 3 0 1 0 -6 0zM10 18.500 9 22l3-1.500 3 1.500-1-3.500M7 8h10"],
-  "chair": ["M7 12h10v4H7z", "M6 11V6a3 3 0 0 1 3-3h6a3 3 0 0 1 3 3v5M4 11a2 2 0 0 1 3 2v3h10v-3a2 2 0 0 1 3-2v8H4zM6 19v2M18 19v2"],
-  "cloche": ["M4 17a8 8 0 0 1 16 0z", "M4 17a8 8 0 0 1 16 0zM2 20h20M12 9V6M10 6h4"],
-  "clock": ["M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0z", "M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0zM12 7v5l3.500 2"],
-  "coin": ["M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0z", "M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0zM9.500 8h4a2 2 0 0 1 0 4h-4h4.500a2 2 0 0 1 0 4H9.500M9.500 8v8M11 6v2M11 16v2"],
-  "curve": ["M3 20c8 0 14-4 17-14v14z", "M3 4v16h18M3 17c8 0 13-3 17-12M15 5h5v5"],
-  "exchange": ["M8 12a4 4 0 1 0 8 0a4 4 0 1 0 -8 0z", "M8 12a4 4 0 1 0 8 0a4 4 0 1 0 -8 0zM4 9a9 9 0 0 1 15-3M20 15a9 9 0 0 1-15 3M19 2v4h-4M5 22v-4h4"],
-  "flag": ["M6 4h12l-3 4.500 3 4.500H6z", "M6 21V4h12l-3 4.500 3 4.500H6"],
-  "flame": ["M12 21c-3 0-5-2-5-5 0-2 2-4 3-5 0 2 1 3 2 3 0-3 1-6 1-8 3 3 6 7 6 10 0 3-3 5-7 5z", "M12 21c-4 0-7-2-7-6 0-3 2-5 4-7 0 2 .500 3 2 3.500C11 8 12 5 13 3c3 3 6 7 6 11.500 0 4-3 6.500-7 6.500z"],
-  "flower": ["M9.5 9a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0z", "M9.5 9a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0zM10 4.5a2 2 0 1 0 4 0a2 2 0 1 0 -4 0zM14.3 7.6a2 2 0 1 0 4 0a2 2 0 1 0 -4 0zM12.6 12.7a2 2 0 1 0 4 0a2 2 0 1 0 -4 0zM7.4 12.7a2 2 0 1 0 4 0a2 2 0 1 0 -4 0zM5.7 7.6a2 2 0 1 0 4 0a2 2 0 1 0 -4 0zM12 14.500V22M12 19c2-3 4-3 6-3-1 3-3 4-6 3"],
-  "gift": ["M4 9h16v4H4z", "M4 9h16v4H4zM5.5 13v8h13v-8M12 9v12M12 9C7 9 7 3 10 4s2 5 2 5 0-4 2-5 3 5-2 5"],
-  "heart": ["M12 20C5 15 3 12 3 8.500 3 4 9 3 12 7c3-4 9-3 9 1.500 0 3.500-2 6.500-9 11.500z", "M12 20C5 15 3 12 3 8.500 3 4 9 3 12 7c3-4 9-3 9 1.500 0 3.500-2 6.500-9 11.500zM6 12h3l2-3 2 6 2-3h3"],
-  "housecheck": ["M5.5 10 12 5l6.5 5v10h-13z", "M3 11.5 12 4l9 7.5M5.5 10v10h13V10M8.5 14.5l2.5 2.5 4.5-4.5"],
-  "housepct": ["M5.5 10 12 5l6.5 5v10h-13z", "M3 11.5 12 4l9 7.5M5.5 10v10h13V10M9 17l6-6M9.3 11.5h.1M14.6 16.5h.1"],
-  "key": ["M3 8a5 5 0 1 0 10 0a5 5 0 1 0 -10 0z", "M3 8a5 5 0 1 0 10 0a5 5 0 1 0 -10 0zM6 7a1 1 0 1 0 2 0a1 1 0 1 0 -2 0zM11.5 11.5 20 20M16 16l2.5-2.5M18.5 18.5 21 16"],
-  "line": ["M14 7a3 3 0 1 0 6 0a3 3 0 1 0 -6 0z", "M3 20h18M4 17 14.500 8.500M14 7a3 3 0 1 0 6 0a3 3 0 1 0 -6 0z"],
-  "mail": ["M3 6l9 7 9-7z", "M3 6h18v13H3zM3 6l9 7 9-7"],
-  "percent": ["M4.5 7.5a3 3 0 1 0 6 0a3 3 0 1 0 -6 0zM13.5 16.5a3 3 0 1 0 6 0a3 3 0 1 0 -6 0z", "M4.5 7.5a3 3 0 1 0 6 0a3 3 0 1 0 -6 0zM13.5 16.5a3 3 0 1 0 6 0a3 3 0 1 0 -6 0zM19 5 5 19"],
-  "person": ["M5 8a4 4 0 1 0 8 0a4 4 0 1 0 -8 0z", "M5 8a4 4 0 1 0 8 0a4 4 0 1 0 -8 0zM2 21c0-9 14-9 14 0M15 8a3 3 0 1 0 6 0a3 3 0 1 0 -6 0zM18 6.5v3"],
-  "pie": ["M12 12V3a9 9 0 0 1 9 9z", "M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0zM12 3v9h9M12 12l-6 6.500"],
-  "piggy": ["M5 9c4-4 13-3 14 3l2 1v3h-2.500L17 19h-3l-.500-1.500h-4L9 19H6l-.500-3C3 13 3.500 11 5 9z", "M5 9c4-4 13-3 14 3l2 1v3h-2.500L17 19h-3l-.500-1.500h-4L9 19H6l-.500-3C3 13 3.500 11 5 9zM16 11.500h.100M10 8h4M5 9 3 7"],
-  "play": ["M10 9l6 3-6 3z", "M3 6h18v12H3zM10 9l6 3-6 3z"],
-  "range": ["M8 13h8v4H8z", "M4 6h16v14H4zM4 10h16M8 3v5M16 3v5M8 15h8M10 13l-2 2 2 2M14 13l2 2-2 2"],
-  "receipt": ["M5 3h14v18l-2.3-1.6L14.4 21 12 19.4 9.6 21l-2.3-1.6L5 21z", "M5 3h14v18l-2.3-1.6L14.4 21 12 19.4 9.6 21l-2.3-1.6L5 21zM8.5 8h7M8.5 12h7M8.5 16h4"],
-  "rings": ["M2.5 14a6 6 0 1 0 12 0a6 6 0 1 0 -12 0z", "M2.5 14a6 6 0 1 0 12 0a6 6 0 1 0 -12 0zM9.5 14a6 6 0 1 0 12 0a6 6 0 1 0 -12 0zM6.500 4h4l-2 3.500z"],
-  "scale": ["M2 13h8a4 3.500 0 0 1-8 0zM14 13h8a4 3.500 0 0 1-8 0z", "M12 4v16M8 20h8M4 6h16M6 6l-4 7h8zM18 6l-4 7h8z"],
-  "scissors": ["M3 7a3 3 0 1 0 6 0a3 3 0 1 0 -6 0zM3 17a3 3 0 1 0 6 0a3 3 0 1 0 -6 0z", "M3 7a3 3 0 1 0 6 0a3 3 0 1 0 -6 0zM3 17a3 3 0 1 0 6 0a3 3 0 1 0 -6 0zM8.5 8.5 20 18M8.5 15.5 20 6"],
-  "shield": ["M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z", "M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6zM8.5 12l2.5 2.5 4.5-5"],
-  "sliders": ["M6.5 6a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0zM12.5 12a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0zM5.5 18a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0z", "M3 6h3.500M11.500 6H21M3 12h9.500M17.500 12H21M3 18h2.500M10.500 18H21M6.5 6a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0zM12.5 12a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0zM5.5 18a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0z"],
-  "sprout": ["M12 11C12 6 8 5 4 5c0 4 3 7 8 6zM12 9c0-4 3-6 8-6 0 4-2 7-8 6z", "M12 21V9M12 11C12 6 8 5 4 5c0 4 3 7 8 6zM12 9c0-4 3-6 8-6 0 4-2 7-8 6zM6 21h12"],
-  "stairs": ["M3 17h5v4H3zM8 13h5v8H8zM13 9h5v12h-5z", "M3 21v-4h5v-4h5V9h5V5h3v16zM4 11l7-7M7 4h4v4"],
-  "tag": ["M3 3h8l10 10-8 8L3 11z", "M3 3h8l10 10-8 8L3 11zM6.5 8a1.5 1.5 0 1 0 3.0 0a1.5 1.5 0 1 0 -3.0 0z"],
-  "target": ["M8 12a4 4 0 1 0 8 0a4 4 0 1 0 -8 0z", "M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0zM8 12a4 4 0 1 0 8 0a4 4 0 1 0 -8 0zM12 12l8-8M17 3h4v4"],
-  "taxdoc": ["M5 3h10l4 4v14H5z", "M5 3h10l4 4v14H5zM15 3v4h4M9 16l6-6M9.3 10.5h.1M14.7 15.5h.1"],
-  "trend": ["M3 20l5-7 4 3 9-11v15z", "M3 20h18M3 17l5-7 4 3 8-9M15 4h5v5"],
-  "trophy": ["M7 4h10v5a5 5 0 0 1-10 0z", "M7 4h10v5a5 5 0 0 1-10 0zM7 6H4c0 3 1 4 3.500 4M17 6h3c0 3-1 4-3.500 4M12 14v4M8 21h8M9.500 18h5"],
-  "umbrella": ["M3 12a9 9 0 0 1 18 0z", "M3 12a9 9 0 0 1 18 0zM12 3v0M12 12v6a2.5 2.5 0 0 1-5 0"],
-  "vault": ["M8 11a4 4 0 1 0 8 0a4 4 0 1 0 -8 0z", "M3 4h18v15H3zM6 19v2M18 19v2M8 11a4 4 0 1 0 8 0a4 4 0 1 0 -8 0zM12 7v2M12 13v2M8 11h2M14 11h2"],
-  "wallet": ["M14 11h7v5h-7a2.5 2.5 0 0 1 0-5z", "M19 7V5H5a2 2 0 0 0 0 4h16v12H5a2 2 0 0 1-2-2V7M14 12.5h7v5h-7a2.5 2.5 0 0 1 0-5z"],
-  "withdraw": ["M3 8h16v11H3z", "M3 8h16v11H3zM3 8l12-4v4M15 13h4M9 11v5M7 14l2 2 2-2"],
-  "zero": ["M8 12a4 4 0 1 0 8 0a4 4 0 1 0 -8 0z", "M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6zM8.5 12a3.5 3.5 0 1 0 7.0 0a3.5 3.5 0 1 0 -7.0 0zM9.500 14.500l5-5"],
+/* Line drawings made for this site, on a 200x200 grid. No fills: black strokes only.
+   A string is a path, [cx, cy, r] is a circle. */
+type Shape = string | [number, number, number];
+
+const lines = (xs: number[], top: (i: number) => number) => xs.map((x, i) => `M${x} 170V${top(i)}`);
+
+const HOUSE: Shape[] = ["M28 92L100 32l72 60", "M44 80v90h112V80"];
+
+const ICONS: Record<string, Shape[]> = {
+  sip: ["M24 170C78 164 122 138 144 96S168 40 176 28", "M24 170L176 118"],
+  "crorepati-calculator": [[100, 100, 70], [100, 100, 44], [100, 100, 18], "M100 100L170 30M150 30h20v20"],
+  "zero-tax-salary": [[100, 100, 72], "M76 70h50M76 88h50M80 70c34 0 34 36 0 36h-4l38 36", "M48 152L152 48"],
+  "income-tax": ["M40 170V76h44v94M116 170V40h44v130M24 170h152"],
+  "youtube-earnings": ["M50 50h100a22 22 0 0 1 22 22v56a22 22 0 0 1-22 22H50a22 22 0 0 1-22-22V72a22 22 0 0 1 22-22z", "M88 78l36 22-36 22z"],
+  emi: [...lines([34, 49, 63, 78, 93, 107, 122, 137, 151], () => 74), "M24 170h152"],
+  fd: ["M24 170h30v-24h30v-24h30v-24h30V74h32", "M24 170h152V74"],
+  ppf: lines([34, 43, 52, 60, 69, 78, 87, 96, 104, 113, 122, 131, 140, 148, 157], (i) => 150 - i * 8),
+  retirement: ["M24 140h152M52 140a48 48 0 0 1 96 0M100 58v-24M46 86L30 70M154 86l16-16M44 160h112M70 178h60"],
+
+  "8th-pay-commission": ["M28 66h144v102H28z", "M76 66V42h48v24", "M100 146V94M78 116l22-22 22 22"],
+  "age-calculator": ["M40 170v-60h120v60M24 170h152", "M40 132c10 12 20 12 30 0s20-12 30 0 20 12 30 0 20-12 30 0", "M70 110V82M100 110V82M130 110V82", [70, 64, 6], [100, 64, 6], [130, 64, 6]],
+  cagr: [[44, 156, 12], [156, 44, 12], "M56 152C106 146 146 106 152 56", "M24 180h152"],
+  "capital-gains": ["M100 36v134M60 170h80M36 60h128", "M36 60l-18 54h36zM18 114a18 16 0 0 0 36 0", "M164 60l-18 54h36zM146 114a18 16 0 0 0 36 0"],
+  "car-loan-emi": ["M28 134v-28l20-8 24-36h52l34 34 18 8v30H28", [62, 138, 18], [142, 138, 18], "M24 170h152", "M62 98l14-22h40l22 22z"],
+  "compound-interest": ["M30 30h140v140H30z", "M30 82h88v88", "M30 122h48v48", "M30 148h22v22"],
+  "crypto-tax": ["M100 24l66 38v76l-66 38-66-38V62z", "M84 66v68M84 66h20c24 0 24 34 0 34H84M104 100c26 0 26 34 0 34H84", "M96 52v14M96 134v14"],
+  "currency-converter": [[74, 108, 46], [126, 108, 46], "M62 34h76l-16-16M138 34l-16 16", "M138 180H62l16-16M62 180l16 16"],
+  "date-difference-calculator": ["M30 46h140v124H30zM30 84h140", "M66 30v32M134 30v32", "M58 127h84M76 111l-18 16 18 16M124 111l18 16-18 16"],
+  discount: ["M30 30h68l72 72-68 68-72-72z", [62, 62, 12], [86, 106, 10], [118, 132, 10], "M122 96L82 142"],
+  "education-loan-emi": ["M20 78l80-36 80 36-80 36z", "M56 96v44c24 24 64 24 88 0V96", "M180 78v58", [180, 146, 8]],
+  epf: ["M26 100v64c0 8 16 14 34 14s34-6 34-14v-64", [60, 100, 34], "M26 132c0 8 16 14 34 14s34-6 34-14", "M112 52v112c0 8 14 14 32 14s32-6 32-14V52", [144, 52, 32], "M112 90c0 8 14 14 32 14s32-6 32-14M112 128c0 8 14 14 32 14s32-6 32-14"],
+  "financial-health": ["M100 170C50 136 24 110 24 80c0-24 18-42 40-42 14 0 28 8 36 22 8-14 22-22 36-22 22 0 40 18 40 42 0 30-26 56-76 90z", "M48 104h28l12-26 22 48 12-22h30"],
+  fire: ["M100 22c8 34 54 52 54 100a54 54 0 0 1-108 0c0-22 10-40 26-52 2 16 8 24 18 28-6-30 0-54 10-76z", "M100 176c-18 0-28-12-28-26 0-18 18-24 28-44 10 20 28 26 28 44 0 14-10 26-28 26z"],
+  goal: ["M22 170l52-76 28 36 20-26 58 66z", "M122 104V30M122 30h46l-14 18 14 18h-46"],
+  "goal-car": ["M46 110l16-46h76l16 46", "M36 110h128v48H36z", [62, 134, 10], [138, 134, 10], "M54 158v18M146 158v18M88 134h24"],
+  "goal-child-education": ["M100 56c-22-16-50-18-76-12v114c26-6 54-4 76 12 22-16 50-18 76-12V44c-26-6-54-4-76 12z", "M100 56v114", "M46 76c12-2 22 0 32 6M46 104c12-2 22 0 32 6M154 76c-12-2-22 0-32 6M154 104c-12-2-22 0-32 6"],
+  "goal-emergency-fund": [[100, 100, 74], [100, 100, 32], "M48 48l29 29M123 123l29 29M152 48l-29 29M77 123l-29 29"],
+  "goal-house-down-payment": [...HOUSE, "M82 170v-52h36v52", "M24 170h152"],
+  "goal-marriage": [[76, 120, 46], [124, 120, 46], "M86 28h28l14 18-28 26-28-26zM72 46h56"],
+  "goal-sip": [...lines([40, 72, 104], (i) => 140 - i * 28), "M142 170V34h34l-12 17 12 17h-34", "M24 170h152"],
+  gratuity: ["M32 80h136v32H32z", "M46 112v62h108v-62", "M100 80v94", "M100 80c-42 0-52-48-24-48s24 48 24 48zM100 80c42 0 52-48 24-48s-24 48-24 48z"],
+  gst: ["M48 24h104v152l-18-13-17 13-17-13-17 13-17-13-18 13z", "M74 60h52M74 90h52M74 120h28"],
+  "home-loan-eligibility": [...HOUSE, "M70 122l22 22 40-42"],
+  "hourly-to-salary": [[100, 100, 74], "M100 52v48l34 22", "M100 26v10M100 164v10M26 100h10M164 100h10"],
+  hra: ["M48 172V32h74v140M122 80h36v92M24 172h152", "M70 60h10M92 60h10M70 90h10M92 90h10M70 120h10M92 120h10M135 108h10M135 138h10", "M76 172v-24h20v24"],
+  inflation: ["M100 24c34 0 56 24 56 56 0 34-32 64-56 64s-56-30-56-64c0-32 22-56 56-56z", "M90 144h20l8 14H82z", "M100 158c-18 10 18 16 0 26", "M74 56c-6 6-9 14-9 24"],
+  lumpsum: ["M80 62h40c34 22 54 52 54 76 0 26-24 36-74 36s-74-10-74-36c0-24 20-54 54-76z", "M80 62L66 28c14 6 22-6 34-6s20 12 34 6l-14 34", "M84 98h34M84 114h34M90 98c26 0 26 32 0 32h-6l28 26"],
+  mortgage: [...HOUSE, "M74 152l52-58", [80, 106, 10], [120, 142, 10]],
+  "mutual-fund-returns": [[92, 108, 68], "M92 40v68h68", "M92 108l-48 48", "M108 92V24a68 68 0 0 1 68 68z"],
+  "net-worth": ["M100 28l78 38-78 38-78-38z", "M22 100l78 38 78-38", "M22 134l78 38 78-38"],
+  nps: ["M54 100V60c0-18 12-28 28-28h36c16 0 28 10 28 28v40", "M54 100c-4-18-32-16-32 6v44h156v-44c0-22-28-24-32-6v22H54z", "M42 150v26M158 150v26"],
+  nsc: ["M112 142H24V34h152v108h-10", "M52 66h96M52 92h58", [140, 132, 26], "M128 156l-8 28 20-13 20 13-8-28"],
+  "percentage-calculator": [[60, 60, 30], [140, 140, 30], "M166 34L34 166"],
+  "personal-loan-emi": [[100, 62, 34], "M38 174c0-84 124-84 124 0", "M24 174h152"],
+  "post-office-mis": ["M24 48h152v104H24z", "M24 52l76 60 76-60", "M24 150l58-52M176 150l-58-52"],
+  rd: ["M156 72a62 62 0 0 0-108 4M44 128a62 62 0 0 0 108-4", "M44 46v32h32M156 154v-32h-32", "M84 80h34M84 96h34M90 80c26 0 26 30 0 30h-4l24 24"],
+  "rent-vs-buy": [[62, 100, 40], [52, 100, 10], "M102 100h74M150 100v28M176 100v38"],
+  "sales-tax": ["M44 66h112l12 108H32z", "M72 86V58c0-40 56-40 56 0v28", [84, 116, 8], [116, 144, 8], "M118 108l-36 44"],
+  scss: ["M100 22l68 26v48c0 40-28 68-68 82-40-14-68-42-68-82V48z", "M68 100l22 22 42-44"],
+  "simple-interest": ["M30 26v144h146", "M30 170L166 56", [64, 141, 8], [98, 113, 8], [132, 85, 8]],
+  "step-up-sip": ["M22 174h38v-34h38v-34h38V72h40", "M34 106l72-72M80 32h28v28"],
+  "sukanya-samriddhi": ["M100 150c-32-22-32-72 0-108 32 36 32 86 0 108z", "M100 150c-46 4-72-24-78-66 42 0 70 22 78 66z", "M100 150c46 4 72-24 78-66-42 0-70 22-78 66z", "M36 174h128"],
+  swp: ["M26 112v62h148v-62", "M100 138V28M66 62l34-34 34 34"],
+  "take-home-salary": ["M28 62h144v106H28z", "M36 62l102-34 10 34", "M172 96h-42c-26 0-26 40 0 40h42", [134, 116, 5]],
+  tds: [[50, 58, 26], [50, 142, 26], "M72 72l104 70M72 128l104-70"],
+  "tip-calculator": ["M32 142a68 68 0 0 1 136 0z", "M20 166h160", "M100 74V54M84 54h32"],
+  "what-if-simulator": ["M24 52h34M90 52h86M24 100h98M154 100h22M24 148h56M112 148h64", [74, 52, 16], [138, 100, 16], [96, 148, 16]],
+  bmi: [[100, 100, 74], "M46 100a54 54 0 0 1 108 0", "M100 116l32-42", [100, 116, 8]],
+  "ideal-weight": ["M40 62h120l14 110H26z", [100, 44, 18]],
+  calorie: ["M100 64c-20-16-66-10-66 40 0 40 26 72 44 72 8 0 14-4 22-4s14 4 22 4c18 0 44-32 44-72 0-50-46-56-66-40z", "M100 64c0-22 10-36 28-40"],
+  "pregnancy-due-date": ["M30 46h140v124H30zM30 84h140", "M66 30v32M134 30v32", "M100 152c-22-14-32-24-32-36 0-18 24-20 32-4 8-16 32-14 32 4 0 12-10 22-32 36z"],
 };
 
-const FOR: Record<string, string> = {
-  "8th-pay-commission": "brief",
-  "age-calculator": "cake",
-  "cagr": "trend",
-  "capital-gains": "scale",
-  "car-loan-emi": "car",
-  "compound-interest": "curve",
-  "crorepati-calculator": "trophy",
-  "crypto-tax": "coin",
-  "currency-converter": "exchange",
-  "date-difference-calculator": "range",
-  "discount": "tag",
-  "education-loan-emi": "cap",
-  "emi": "calrepeat",
-  "epf": "piggy",
-  "fd": "vault",
-  "financial-health": "heart",
-  "fire": "flame",
-  "goal": "flag",
-  "goal-car": "car",
-  "goal-child-education": "cap",
-  "goal-emergency-fund": "buoy",
-  "goal-house-down-payment": "housecheck",
-  "goal-marriage": "rings",
-  "goal-sip": "target",
-  "gratuity": "gift",
-  "gst": "receipt",
-  "home-loan-eligibility": "housecheck",
-  "hourly-to-salary": "clock",
-  "hra": "building",
-  "income-tax": "taxdoc",
-  "inflation": "balloon",
-  "lumpsum": "bag",
-  "mortgage": "housepct",
-  "mutual-fund-returns": "pie",
-  "net-worth": "scale",
-  "nps": "chair",
-  "nsc": "certificate",
-  "percentage-calculator": "percent",
-  "personal-loan-emi": "person",
-  "post-office-mis": "mail",
-  "ppf": "sprout",
-  "rd": "calrepeat",
-  "rent-vs-buy": "key",
-  "retirement": "umbrella",
-  "sales-tax": "tag",
-  "scss": "shield",
-  "simple-interest": "line",
-  "sip": "bars",
-  "step-up-sip": "stairs",
-  "sukanya-samriddhi": "flower",
-  "swp": "withdraw",
-  "take-home-salary": "wallet",
-  "tds": "scissors",
-  "tip-calculator": "cloche",
-  "what-if-simulator": "sliders",
-  "youtube-earnings": "play",
-  "zero-tax-salary": "zero",
+/* Fewer strokes, so the dense drawings stay readable at list size. */
+const SMALL: Record<string, Shape[]> = {
+  emi: [...lines([40, 70, 100, 130, 160], () => 60), "M22 170h156"],
+  ppf: lines([34, 67, 100, 133, 166], (i) => 140 - i * 27),
 };
 
 export default function CalcIcon({ slug, size = 32 }: { slug: string; size?: number | string }) {
-  const [fill, line] = ICONS[FOR[slug] ?? "bars"];
+  const px = typeof size === "number" ? size : 40;
+  const small = px < 60;
+  const shapes = (small ? SMALL[slug] : undefined) ?? ICONS[slug] ?? ICONS["income-tax"];
+  // Line weight in screen pixels, turned into grid units so it stays thin at every size.
+  const stroke = ((px >= 90 ? 3 : px >= 60 ? 2.2 : 1.5) * (small ? 176 : 200)) / px;
   return (
-    <svg width={size} height={size} viewBox="0 0 24 24" aria-hidden="true" style={{ overflow: "visible" }}>
-      <path d={fill} fill="var(--color-gold)" />
-      <path d={line} fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
+    <svg
+      className="calc-ic"
+      width={size}
+      height={size}
+      viewBox={small ? "12 12 176 176" : "0 0 200 200"}
+      strokeWidth={Math.round(stroke * 10) / 10}
+      aria-hidden="true"
+    >
+      {shapes.map((s, i) =>
+        typeof s === "string" ? <path key={i} pathLength={1} d={s} /> : <circle key={i} pathLength={1} cx={s[0]} cy={s[1]} r={s[2]} />,
+      )}
     </svg>
   );
 }

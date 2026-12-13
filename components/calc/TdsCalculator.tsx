@@ -79,7 +79,7 @@ export default function TdsCalculator() {
   const valid = !isSalary && amount > 0;
 
   return (
-    <div className="grid lg:grid-cols-[1fr_0.85fr] gap-6">
+    <div className="calc-grid grid lg:grid-cols-[1fr_0.85fr] gap-6">
       <div className="rounded-2xl border border-line bg-card p-6 sm:p-7">
         <h2 className="font-display text-xl text-ink">Payment details</h2>
         <div className="mt-6 space-y-7">
@@ -172,10 +172,10 @@ export default function TdsCalculator() {
         ) : (
           <>
             <p className="mt-1 font-display text-4xl font-600 text-forest break-words">
-              {valid ? formatCurrency(tds) : "-"}
+              {valid ? formatCurrency(tds) : "N/A"}
             </p>
             <p className="mt-1 text-sm text-ink-faint">
-              at {Number.isFinite(rate) ? `${rate}%` : "-"} under Section{" "}
+              at {Number.isFinite(rate) ? `${rate}%` : "N/A"} under Section{" "}
               {section.code}
             </p>
 
@@ -194,22 +194,22 @@ export default function TdsCalculator() {
             <div className="mt-6">
               <Stat
                 label="Gross payment"
-                value={valid ? formatCurrency(amount) : "-"}
+                value={valid ? formatCurrency(amount) : "N/A"}
                 accent="ink"
               />
               <Stat
                 label={`TDS rate (${section.code})`}
-                value={Number.isFinite(rate) ? `${rate}%` : "-"}
+                value={Number.isFinite(rate) ? `${rate}%` : "N/A"}
                 accent="brass"
               />
               <Stat
                 label="TDS amount"
-                value={valid ? formatCurrency(tds) : "-"}
+                value={valid ? formatCurrency(tds) : "N/A"}
                 accent="brass"
               />
               <Stat
                 label="Net amount after TDS"
-                value={valid ? formatCurrency(net) : "-"}
+                value={valid ? formatCurrency(net) : "N/A"}
                 accent="forest"
               />
             </div>

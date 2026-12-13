@@ -71,7 +71,7 @@ export default function Page() {
                     {item.source} · {item.date} · {item.readMinutes} min read
                   </p>
                 </div>
-                <ArrowRight className="h-4 w-4 shrink-0 mt-1 text-text-muted group-hover:text-brand transition-colors" />
+                <ArrowRight className="h-4 w-4 shrink-0 mt-1 text-text-muted group-hover:text-ink transition-colors" />
               </div>
             </Link>
           ))}

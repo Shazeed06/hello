@@ -6,20 +6,20 @@ import Link from "next/link";
 import FaqAccordion from "@/components/FaqAccordion";
 
 export const metadata: Metadata = {
-  title: "ELSS vs PPF - Which is Better for 80C Tax Saving?",
+  title: "ELSS vs PPF: Which is Better for 80C Tax Saving?",
   description: "ELSS vs PPF: returns, lock-in, tax treatment and who should choose what for Section 80C tax saving in India. Data-backed comparison for 2026.",
   keywords: ["elss vs ppf", "elss vs ppf for 80c", "ppf vs elss returns 2026", "which is better elss or ppf"],
   alternates: { canonical: `${site.url}/comparisons/elss-vs-ppf` },
   openGraph: {
     locale: "en_IN",
-    title: "ELSS vs PPF - Which is Better for 80C Tax Saving?",
+    title: "ELSS vs PPF: Which is Better for 80C Tax Saving?",
     description: "ELSS vs PPF: returns, lock-in, tax treatment and who should choose what for Section 80C tax saving in India. Data-backed comparison for 2026.",
     url: `${site.url}/comparisons/elss-vs-ppf`,
     images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: site.name }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "ELSS vs PPF - Which is Better for 80C Tax Saving?",
+    title: "ELSS vs PPF: Which is Better for 80C Tax Saving?",
     description: "ELSS vs PPF: returns, lock-in, tax treatment and who should choose what for Section 80C tax saving in India. Data-backed comparison for 2026.",
     images: ["/opengraph-image"],
   },
@@ -31,19 +31,19 @@ const TABLE = [
   { param: "Lock-in period", elss: "3 years (shortest among 80C options)", ppf: "15 years (extendable in 5-yr blocks)" },
   { param: "Max 80C deduction", elss: "₹1.5 lakh/year", ppf: "₹1.5 lakh/year" },
   { param: "Returns (historical)", elss: "12-15% CAGR (Nifty 50 index: ~12-14%)", ppf: "7.1% p.a. (current, compounded annually)" },
-  { param: "Risk", elss: "High - can fall 30-50% in bear markets", ppf: "Zero - sovereign guarantee" },
+  { param: "Risk", elss: "High: can fall 30-50% in bear markets", ppf: "Zero: sovereign guarantee" },
   { param: "Tax on returns", elss: "LTCG 12.5% above ₹1.25L/year", ppf: "Completely tax-free (EEE status)" },
   { param: "Liquidity", elss: "After 3-year lock-in; fully liquid then", ppf: "Partial withdrawal after year 7; premature closure only after 5 years" },
   { param: "Loan against", elss: "Not available against ELSS", ppf: "Available from year 3 to 6 (up to 25% of balance)" },
-  { param: "SIP option", elss: "Yes - monthly SIP of ₹500+", ppf: "Manual deposits; no auto-SIP" },
+  { param: "SIP option", elss: "Yes: monthly SIP of ₹500+", ppf: "Manual deposits; no auto-SIP" },
   { param: "Demat needed", elss: "No (direct plan via MFU/CAMS/AMC)", ppf: "No (post office or bank)" },
-  { param: "Applicable regime", elss: "80C deduction - only old tax regime", ppf: "80C deduction - only old tax regime" },
+  { param: "Applicable regime", elss: "80C deduction: only old tax regime", ppf: "80C deduction: only old tax regime" },
 ];
 
 const ELSS_PPF_FAQS = [
   {
     q: "Which gives a larger 15-year corpus on ₹1.5L/year: ELSS or PPF?",
-    a: "Over 15 years at ₹1.5 lakh/year, PPF at 7.1% builds ~₹41.0L tax-free (EEE), whereas ELSS at 12% CAGR reaches ~₹74.9L pre-tax (~₹70–72L after 12.5% LTCG above ₹1.25L/year), subject to market risk.",
+    a: "Over 15 years at ₹1.5 lakh/year, PPF at 7.1% builds ~₹41.0L tax-free (EEE), whereas ELSS at 12% CAGR reaches ~₹74.9L pre-tax (~₹70 to 72L after 12.5% LTCG above ₹1.25L/year), subject to market risk.",
   },
   {
     q: "Do ELSS and PPF save tax under the New Tax Regime?",
@@ -51,14 +51,14 @@ const ELSS_PPF_FAQS = [
   },
   {
     q: "What is the lock-in difference between ELSS and PPF?",
-    a: "ELSS has a 3-year lock-in per instalment — the shortest among Section 80C options — while PPF has a 15-year lock-in with partial withdrawals allowed from year 7.",
+    a: "ELSS has a 3-year lock-in per instalment, the shortest among Section 80C options, while PPF has a 15-year lock-in with partial withdrawals allowed from year 7.",
   },
 ];
 
 export default function ElssVsPpfPage() {
   const schema = graph([
     article(
-      "ELSS vs PPF - Which is Better for 80C Tax Saving?",
+      "ELSS vs PPF: Which is Better for 80C Tax Saving?",
       "Comparison of ELSS mutual funds and Public Provident Fund (PPF) for Section 80C tax saving in India.",
       "2026-11-25"
     ),
@@ -84,7 +84,7 @@ export default function ElssVsPpfPage() {
       {/* Key note on new regime */}
       <div className="mt-6 rounded-xl border border-brass/40 bg-brass/10 p-4 text-sm">
         <p className="font-semibold text-brass mb-1">Important: New vs Old Tax Regime</p>
-        <p className="text-ink-soft">Both ELSS and PPF give 80C deductions only under the <strong>old tax regime</strong>. If you are under the new tax regime (default from FY 2023-24), neither gives you a tax deduction - though PPF interest remains tax-free either way.</p>
+        <p className="text-ink-soft">Both ELSS and PPF give 80C deductions only under the <strong>old tax regime</strong>. If you are under the new tax regime (default from FY 2023-24), neither gives you a tax deduction, though PPF interest remains tax-free either way.</p>
       </div>
 
       {/* Verdict */}
@@ -113,7 +113,7 @@ export default function ElssVsPpfPage() {
 
       {/* ₹1.5L for 15 years example */}
       <section className="mt-10">
-        <h2 className="font-display text-xl text-ink mb-3">₹1.5 lakh/year for 15 years - what you get</h2>
+        <h2 className="font-display text-xl text-ink mb-3">₹1.5 lakh/year for 15 years: what you get</h2>
         <div className="rounded-xl border border-line overflow-hidden">
           <table className="w-full text-sm">
             <thead><tr className="bg-paper-2">
@@ -136,7 +136,7 @@ export default function ElssVsPpfPage() {
             </tbody>
           </table>
         </div>
-        <p className="text-xs text-ink-faint mt-2">ELSS corpus is pre-tax. After 12.5% LTCG on gains above ₹1.25L/year, net ELSS at 12% CAGR ≈ ₹70-72L - still well ahead of PPF, but with market risk.</p>
+        <p className="text-xs text-ink-faint mt-2">ELSS corpus is pre-tax. After 12.5% LTCG on gains above ₹1.25L/year, net ELSS at 12% CAGR ≈ ₹70-72L, still well ahead of PPF, but with market risk.</p>
       </section>
 
       {/* Full comparison */}

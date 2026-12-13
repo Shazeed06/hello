@@ -44,7 +44,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
   const faqs = [
     { q: `Which AI is best for the ${p.title} prompt?`, a: `It works on ${p.bestWith.join(", ")}. ${p.bestWith[0]} is a strong first choice for this kind of task. Paste the prompt, fill in your numbers, and ask follow-up questions to refine the output.` },
     { q: "Is the result financial advice?", a: "No. These prompts make an AI reason like an analyst, but AI can make mistakes and does not know your full situation. Treat the output as educational, verify every number (CoinMind's free calculators help), and consult a SEBI-registered adviser or a licensed professional before any major decision." },
-    { q: "Is it safe to paste my financial details?", a: "Share amounts, categories and rates — never account numbers, passwords, card numbers, PAN or Aadhaar. You don't need identifiers for the analysis." },
+    { q: "Is it safe to paste my financial details?", a: "Share amounts, categories and rates, never account numbers, passwords, card numbers, PAN or Aadhaar. You don't need identifiers for the analysis." },
   ];
 
   const related = FINANCE_PROMPTS.filter((x) => x.slug !== p.slug && x.category === p.category).slice(0, 3);
@@ -82,7 +82,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
         </header>
 
         <div className="mt-8">
-          <PromptBox label={`Prompt — paste into ${p.bestWith[0]}`} prompt={p.prompt} />
+          <PromptBox label={`Prompt: paste into ${p.bestWith[0]}`} prompt={p.prompt} />
         </div>
 
         <div className="mt-6">

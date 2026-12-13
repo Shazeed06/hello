@@ -29,7 +29,7 @@ export const metadata: Metadata = {
 const LAST_UPDATED = "25 October 2026";
 
 const IPO_DETAILS = [
-  { label: "Price Band", value: "₹313 - ₹330 per share" },
+  { label: "Price Band", value: "₹313 to ₹330 per share" },
   { label: "Lot Size", value: "45 shares (1 lot)" },
   { label: "Min. Investment (retail)", value: "₹14,850 (45 × ₹330)" },
   { label: "Issue Size", value: "~₹667.53 crore" },
@@ -57,7 +57,7 @@ const PROS = [
 const CONS = [
   "Project and EPC-linked revenues can be lumpy and dependent on government order flow and execution timelines",
   "A large part of the issue (₹517.53 cr) is an Offer for Sale, so most proceeds go to selling shareholders",
-  "GMP has been volatile (₹31 on 21 Oct, dipping to ₹21, back to ₹32 on 25 Oct) - sentiment is not settled",
+  "GMP has been volatile (₹31 on 21 Oct, dipping to ₹21, back to ₹32 on 25 Oct): sentiment is not settled",
   "Smaller, specialised company with concentration in one technology and sector",
   "GMP is unofficial and can swing before listing; it does not guarantee listing gains",
 ];
@@ -167,7 +167,7 @@ export default function SfcEnvironmentalIpoPage() {
       <div className="container-main py-10 sm:py-14 space-y-12">
         {/* Quick answer box */}
         <section className="rounded-2xl border border-border bg-surface p-5">
-          <h2 className="text-base font-bold text-text mb-2">SFC Environmental Technologies IPO - quick summary</h2>
+          <h2 className="text-base font-bold text-text mb-2">SFC Environmental Technologies IPO: quick summary</h2>
           <p className="text-sm text-text-muted leading-relaxed">
             The <strong className="text-text">SFC Environmental Technologies IPO</strong> opens{" "}
             <strong className="text-text">27 October 2026</strong> and closes{" "}
@@ -224,7 +224,7 @@ export default function SfcEnvironmentalIpoPage() {
 
         {/* Pros & cons */}
         <section>
-          <h2 className="text-xl font-bold text-text mb-4">Pros &amp; Cons - Should You Apply?</h2>
+          <h2 className="text-xl font-bold text-text mb-4">Pros &amp; Cons: Should You Apply?</h2>
           <div className="grid sm:grid-cols-2 gap-4">
             <div className="rounded-2xl border border-sky-200 bg-sky-50/70 p-5">
               <h3 className="text-sm font-bold text-[#0e0e10] mb-3">✓ Strengths</h3>

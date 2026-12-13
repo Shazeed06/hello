@@ -5,18 +5,18 @@ import WordCounter from "@/components/tools/WordCounter";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "Word Counter - Count Words & Characters Free" },
+  title: { absolute: "Word Counter: Count Words & Characters Free" },
   description:
-    "Free online word counter. Get live word, character, sentence and paragraph counts plus reading and speaking time. 100% private - runs in your browser.",
+    "Free online word counter. Get live word, character, sentence and paragraph counts plus reading and speaking time. 100% private: runs in your browser.",
   alternates: { canonical: "/tools/word-counter" },
   robots: { index: false, follow: true },
   openGraph: {
     type: "website",
     siteName: site.name,
     url: "https://coinmind.in/tools/word-counter",
-    title: "Word Counter - Count Words & Characters Free",
+    title: "Word Counter: Count Words & Characters Free",
     description:
-      "Live word, character, sentence and paragraph counts with reading and speaking time. 100% private - your text never leaves your browser.",
+      "Live word, character, sentence and paragraph counts with reading and speaking time. 100% private: your text never leaves your browser.",
     locale: "en_IN",
     images: [
       {

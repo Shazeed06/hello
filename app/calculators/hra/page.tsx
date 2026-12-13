@@ -14,7 +14,7 @@ import {
 const CALC = calculators.find((c) => c.slug === "hra")!;
 export const metadata = calcMeta(
   "hra",
-  "HRA Calculator India FY 2026-27 - Calculate House Rent Allowance Exemption",
+  "HRA Calculator India FY 2026-27: Calculate House Rent Allowance Exemption",
   CALC.blurb
 );
 
@@ -74,14 +74,14 @@ export default function Page() {
               </div>
 
               {/* Formula Banner */}
-              <div className="rounded-xl border border-forest/20 bg-forest-soft/60 p-4">
+              <div className="rounded-card border border-gold/40 bg-forest-soft/60 p-5 text-center">
                 <p className="text-xs font-bold uppercase tracking-wider text-forest">
                   Statutory Exemption Formula
                 </p>
-                <p className="mt-1 font-mono text-sm font-semibold text-ink">
+                <p className="mt-2 text-lg font-semibold leading-relaxed text-ink">
                   Exempt HRA = Minimum(Actual HRA, 50% / 40% of Basic, Rent Paid − 10% of Basic)
                 </p>
-                <p className="mt-1 font-mono text-xs text-ink-soft">
+                <p className="mt-2 text-sm text-ink-soft">
                   Taxable HRA = Actual HRA Received − Exempt HRA (Added to gross salary)
                 </p>
               </div>
@@ -118,7 +118,7 @@ export default function Page() {
                     </tr>
                     <tr className="bg-forest-soft/40">
                       <td className="p-3 font-medium text-forest flex items-center gap-1.5">
-                        <CheckCircle2 className="h-4 w-4 text-forest shrink-0" />
+                        <CheckCircle2 className="h-4 w-4 text-ink shrink-0" />
                         3. Rent Paid − 10% of Basic
                       </td>
                       <td className="p-3 text-forest">₹2,16,000 − ₹60,000 (10% of ₹6L)</td>
@@ -158,15 +158,15 @@ export default function Page() {
                   </div>
                   <ul className="mt-3 space-y-2 text-xs text-ink-soft leading-relaxed">
                     <li className="flex items-start gap-1.5">
-                      <CheckCircle2 className="h-3.5 w-3.5 text-forest shrink-0 mt-0.5" />
+                      <CheckCircle2 className="h-3.5 w-3.5 text-ink shrink-0 mt-0.5" />
                       <span>Section 10(13A) HRA tax exemption can be claimed in full.</span>
                     </li>
                     <li className="flex items-start gap-1.5">
-                      <CheckCircle2 className="h-3.5 w-3.5 text-forest shrink-0 mt-0.5" />
+                      <CheckCircle2 className="h-3.5 w-3.5 text-ink shrink-0 mt-0.5" />
                       <span>Allows 80C (₹1.5L), 80D health insurance, and home loan interest.</span>
                     </li>
                     <li className="flex items-start gap-1.5">
-                      <CheckCircle2 className="h-3.5 w-3.5 text-forest shrink-0 mt-0.5" />
+                      <CheckCircle2 className="h-3.5 w-3.5 text-ink shrink-0 mt-0.5" />
                       <span>Standard deduction of ₹50,000 for salaried employees.</span>
                     </li>
                   </ul>
@@ -179,15 +179,15 @@ export default function Page() {
                   </div>
                   <ul className="mt-3 space-y-2 text-xs text-ink-soft leading-relaxed">
                     <li className="flex items-start gap-1.5">
-                      <AlertTriangle className="h-3.5 w-3.5 text-amber-600 shrink-0 mt-0.5" />
+                      <AlertTriangle className="h-3.5 w-3.5 text-ink shrink-0 mt-0.5" />
                       <span>No HRA exemption: 100% of HRA received is added to taxable salary.</span>
                     </li>
                     <li className="flex items-start gap-1.5">
-                      <CheckCircle2 className="h-3.5 w-3.5 text-forest shrink-0 mt-0.5" />
+                      <CheckCircle2 className="h-3.5 w-3.5 text-ink shrink-0 mt-0.5" />
                       <span>Offers lower slab rates and zero tax up to ₹7.75 Lakhs (with standard deduction).</span>
                     </li>
                     <li className="flex items-start gap-1.5">
-                      <CheckCircle2 className="h-3.5 w-3.5 text-forest shrink-0 mt-0.5" />
+                      <CheckCircle2 className="h-3.5 w-3.5 text-ink shrink-0 mt-0.5" />
                       <span>Standard deduction increased to ₹75,000 for salaried employees.</span>
                     </li>
                   </ul>
@@ -195,7 +195,7 @@ export default function Page() {
               </div>
 
               <p className="text-xs text-ink-faint">
-                💡 <em>Rule of thumb:</em> If your total deductions (HRA + 80C + 80D + home loan interest) exceed ₹3.75 Lakhs to ₹4.25 Lakhs (depending on income), the Old Regime usually saves more tax. Compare both regimes with our{" "}
+                <em>Rule of thumb:</em> If your total deductions (HRA + 80C + 80D + home loan interest) exceed ₹3.75 Lakhs to ₹4.25 Lakhs (depending on income), the Old Regime usually saves more tax. Compare both regimes with our{" "}
                 <Link href="/calculators/income-tax" className="text-forest underline font-medium">
                   Income Tax Calculator
                 </Link>{" "}
@@ -218,7 +218,7 @@ export default function Page() {
               <div className="grid gap-3 sm:grid-cols-2">
                 <div className="rounded-xl border border-line bg-card p-4">
                   <div className="flex items-center gap-2 font-semibold text-sm text-ink">
-                    <FileText className="h-4 w-4 text-forest" />
+                    <FileText className="h-4 w-4 text-ink" />
                     <span>Rent Receipts</span>
                   </div>
                   <p className="mt-1 text-xs text-ink-soft leading-relaxed">
@@ -228,7 +228,7 @@ export default function Page() {
 
                 <div className="rounded-xl border border-line bg-card p-4">
                   <div className="flex items-center gap-2 font-semibold text-sm text-ink">
-                    <ShieldCheck className="h-4 w-4 text-forest" />
+                    <ShieldCheck className="h-4 w-4 text-ink" />
                     <span>Landlord PAN (If Rent &gt; ₹1 Lakh)</span>
                   </div>
                   <p className="mt-1 text-xs text-ink-soft leading-relaxed">
@@ -238,7 +238,7 @@ export default function Page() {
 
                 <div className="rounded-xl border border-line bg-card p-4">
                   <div className="flex items-center gap-2 font-semibold text-sm text-ink">
-                    <Building2 className="h-4 w-4 text-forest" />
+                    <Building2 className="h-4 w-4 text-ink" />
                     <span>Rental Agreement</span>
                   </div>
                   <p className="mt-1 text-xs text-ink-soft leading-relaxed">
@@ -248,7 +248,7 @@ export default function Page() {
 
                 <div className="rounded-xl border border-line bg-card p-4">
                   <div className="flex items-center gap-2 font-semibold text-sm text-ink">
-                    <CheckCircle2 className="h-4 w-4 text-forest" />
+                    <CheckCircle2 className="h-4 w-4 text-ink" />
                     <span>Banking Proof / Bank Statement</span>
                   </div>
                   <p className="mt-1 text-xs text-ink-soft leading-relaxed">
@@ -331,8 +331,8 @@ export default function Page() {
         },
       ]}
       sources={[
-        { label: "Income Tax Department - Section 10(13A)", href: "https://www.incometax.gov.in" },
-        { label: "Income Tax Rules 1962 - Rule 2A", href: "https://incometaxindia.gov.in/rules/income-tax-rules-1962.aspx" },
+        { label: "Income Tax Department: Section 10(13A)", href: "https://www.incometax.gov.in" },
+        { label: "Income Tax Rules 1962: Rule 2A", href: "https://incometaxindia.gov.in/rules/income-tax-rules-1962.aspx" },
         { label: "CBDT Circular on Tax Deduction from Salaries", href: "https://www.incometaxindia.gov.in" },
       ]}
     />

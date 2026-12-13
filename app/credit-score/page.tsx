@@ -52,27 +52,27 @@ Why the 750 threshold matters in rupees: on a ₹50 lakh home loan over 20 years
 
 Bureaus do not publish exact weights, but the broad hierarchy is consistent and well established:
 
-**1. Payment history - roughly 30-35%**
+**1. Payment history: roughly 30-35%**
 
 This is the single biggest factor. The report carries a month-by-month payment grid for every account going back three years. A payment 30 days late is a real mark; 90 days late is serious; a write-off or settlement is severe and lingers for years. **One missed EMI can cost 50-80 points.**
 
-**2. Credit utilisation - roughly 25-30%**
+**2. Credit utilisation: roughly 25-30%**
 
 The share of your total card limit that you use. Keep it **below 30%, and below 10% if you want to reach the 800s**. Critically, utilisation is measured on your **statement date, not your due date**, so paying in full every month does not help if your statement is generated while the balance is high.
 
-**3. Length of credit history - roughly 15%**
+**3. Length of credit history: roughly 15%**
 
 Older accounts are better. This is why closing your oldest credit card is usually a mistake, even one you barely use.
 
-**4. Credit mix - roughly 10%**
+**4. Credit mix: roughly 10%**
 
 A blend of secured credit (home, car, gold loans) and unsecured credit (cards, personal loans), all handled well, scores better than only one type.
 
-**5. Recent enquiries and new accounts - roughly 10%**
+**5. Recent enquiries and new accounts, roughly 10%**
 
 Every formal application triggers a **hard enquiry**, and several within a few months signal credit hunger. Checking your own score is a **soft enquiry** and never affects it.
 
-## How to go from 600 to 750 - a realistic plan
+## How to go from 600 to 750, a realistic plan
 
 This is achievable in 9 to 18 months for most people. There is no legitimate 30-day fix, and anyone selling one is running a scam.
 

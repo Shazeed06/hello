@@ -368,7 +368,7 @@ export default function IncomePercentile() {
         ) : (
           <>
             <p className="mt-2 font-display text-6xl font-600 text-ink-faint leading-none">
-              -
+              N/A
             </p>
             <p className="mt-3 text-sm text-ink-faint">
               Enter an income on the left and we&apos;ll estimate your income

@@ -5,16 +5,16 @@ import { ToolPageLayout } from "@/components/ToolPageLayout";
 
 export const metadata: Metadata = {
   robots: { index: false, follow: true },
-  title: { absolute: "Split PDF - Extract Pages from a PDF Free" },
+  title: { absolute: "Split PDF: Extract Pages from a PDF Free" },
   description:
-    "Free split PDF tool. Extract a page range into a new PDF or split every page into separate files - in your browser. No upload, no sign-up, fully private.",
+    "Free split PDF tool. Extract a page range into a new PDF or split every page into separate files, in your browser. No upload, no sign-up, fully private.",
   alternates: { canonical: "/tools/split-pdf" },
   openGraph: {
     type: "website",
     url: "https://coinmind.in/tools/split-pdf",
     siteName: site.name,
     locale: "en_IN",
-    title: "Split PDF - Extract Pages from a PDF Free",
+    title: "Split PDF: Extract Pages from a PDF Free",
     description:
       "Extract a page range or split every page into separate PDFs, entirely in your browser. No upload, no sign-up.",
     images: [

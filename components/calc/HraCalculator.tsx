@@ -109,7 +109,7 @@ export default function HraCalculator() {
   const cityPctLabel = city === "metro" ? "50%" : "40%";
 
   return (
-    <div className="grid lg:grid-cols-[1.1fr_0.9fr] gap-6 items-start">
+    <div className="calc-grid grid lg:grid-cols-[1.1fr_0.9fr] gap-6 items-start">
       {/* Left Input Form Panel */}
       <div className="rounded-2xl border border-line bg-card p-5 sm:p-7 shadow-sm">
         <div className="flex flex-wrap items-center justify-between gap-3 border-b border-line pb-4">
@@ -162,7 +162,7 @@ export default function HraCalculator() {
               }`}
             >
               <div className="flex items-center gap-1.5 font-semibold text-sm">
-                <Building2 className={`h-4 w-4 ${city === "metro" ? "text-forest" : "text-ink-faint"}`} />
+                <Building2 className={`h-4 w-4 ${city === "metro" ? "text-ink" : "text-ink-faint"}`} />
                 <span>Metro City (50%)</span>
               </div>
               <span className="text-xs text-ink-faint mt-1">Delhi, Mumbai, Kolkata, Chennai</span>
@@ -178,7 +178,7 @@ export default function HraCalculator() {
               }`}
             >
               <div className="flex items-center gap-1.5 font-semibold text-sm">
-                <Home className={`h-4 w-4 ${city === "nonmetro" ? "text-forest" : "text-ink-faint"}`} />
+                <Home className={`h-4 w-4 ${city === "nonmetro" ? "text-ink" : "text-ink-faint"}`} />
                 <span>Non-Metro (40%)</span>
               </div>
               <span className="text-xs text-ink-faint mt-1">Bengaluru, Hyderabad, Pune, etc.</span>
@@ -236,7 +236,7 @@ export default function HraCalculator() {
             {[
               { rate: 0.05, label: "5% (Up to ₹5L)" },
               { rate: 0.10, label: "10%" },
-              { rate: 0.20, label: "20% (₹5L - ₹10L)" },
+              { rate: 0.20, label: "20% (₹5L to ₹10L)" },
               { rate: 0.30, label: "30% (Above ₹10L)" },
             ].map((slab) => (
               <button
@@ -260,7 +260,7 @@ export default function HraCalculator() {
 
         {/* Small Regime Advisory */}
         <div className="mt-6 rounded-xl bg-paper-2 p-3.5 border border-line flex items-start gap-2.5 text-xs text-ink-soft">
-          <Info className="h-4 w-4 text-forest shrink-0 mt-0.5" />
+          <Info className="h-4 w-4 text-ink shrink-0 mt-0.5" />
           <p className="leading-relaxed">
             HRA exemption under Section 10(13A) is valid under the <strong className="text-ink">Old Tax Regime</strong> only. Under the New Tax Regime, all HRA received is fully taxable.
           </p>
@@ -420,14 +420,14 @@ export default function HraCalculator() {
           <div className="mt-5 rounded-xl border border-line bg-card p-4 text-xs text-ink-soft leading-relaxed">
             {isRentTooLow ? (
               <div className="flex items-start gap-2 text-amber-800">
-                <AlertCircle className="h-4 w-4 text-amber-600 shrink-0 mt-0.5" />
+                <AlertCircle className="h-4 w-4 text-ink shrink-0 mt-0.5" />
                 <span>
                   <strong>No exemption available:</strong> Your annual rent ({formatCurrency(rentPaidAnnual, "INR")}) is less than or equal to 10% of your basic salary ({formatCurrency(0.1 * basicAnnual, "INR")}). Under Rule 2A, rent must exceed 10% of basic salary to claim any HRA tax exemption.
                 </span>
               </div>
             ) : isFullyExempt ? (
               <div className="flex items-start gap-2 text-forest">
-                <CheckCircle2 className="h-4 w-4 text-forest shrink-0 mt-0.5" />
+                <CheckCircle2 className="h-4 w-4 text-ink shrink-0 mt-0.5" />
                 <span>
                   <strong>100% Tax-Free:</strong> Your entire HRA is exempt from income tax because the actual HRA received ({formatCurrency(actualHra, "INR")}) is the lowest of all three statutory rules.
                 </span>
@@ -450,7 +450,7 @@ export default function HraCalculator() {
         {/* Landlord PAN Advisory Banner if Rent > 1 Lakh */}
         {rentPaidAnnual > 100000 && (
           <div className="rounded-xl border border-amber-200 bg-amber-50/80 p-4 text-xs text-amber-900 flex items-start gap-2.5">
-            <AlertCircle className="h-4 w-4 text-amber-700 shrink-0 mt-0.5" />
+            <AlertCircle className="h-4 w-4 text-ink shrink-0 mt-0.5" />
             <div className="leading-relaxed">
               <strong className="font-semibold text-amber-950">Landlord PAN Required:</strong> Since your total annual rent of{" "}
               {formatCurrency(rentPaidAnnual, "INR")} ({formatCurrency(rentPaidMonthly, "INR")}/month) exceeds{" "}

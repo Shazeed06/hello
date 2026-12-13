@@ -85,7 +85,7 @@ export default function Page() {
               </button>
             ))}
             <button type="button" className={s.az} aria-expanded={showLetters} onClick={() => setShowLetters(!showLetters)}>
-              {letter ? `A–Z: ${letter}` : "A–Z"}
+              {letter ? `A-Z: ${letter}` : "A-Z"}
             </button>
           </div>
           {showLetters && (

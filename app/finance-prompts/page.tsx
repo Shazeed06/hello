@@ -5,9 +5,9 @@ import { FINANCE_PROMPTS, PROMPT_CATEGORIES } from "@/lib/financePrompts";
 import { breadcrumb, collectionPage, graph } from "@/lib/ld";
 import { ArrowRight, Sparkles } from "lucide-react";
 
-const title = "Finance Prompts for Claude, ChatGPT & Gemini — 20 Premium Prompts";
+const title = "Finance Prompts for Claude, ChatGPT & Gemini: 20 Premium Prompts";
 const description =
-  "20 advanced, copy-paste finance prompts for Claude, ChatGPT and Gemini — financial plans, portfolio x-ray, tax optimisation, debt payoff, FIRE and more. Expert-grade, not basic. Free, for India and worldwide.";
+  "20 advanced, copy-paste finance prompts for Claude, ChatGPT and Gemini, financial plans, portfolio x-ray, tax optimisation, debt payoff, FIRE and more. Expert-grade, not basic. Free, for India and worldwide.";
 
 export const metadata: Metadata = {
   title: { absolute: title },
@@ -41,13 +41,13 @@ export default function Page() {
         <div className="pointer-events-none absolute -top-40 left-1/2 h-[520px] w-[520px] -translate-x-1/2 rounded-full bg-[#8a5c00]/15 blur-3xl" aria-hidden="true" />
         <div className="relative container-main py-16 text-center sm:py-20">
           <span className="inline-flex items-center gap-2 rounded-pill border border-[#d4e7f3] bg-white/80 px-4 py-1.5 text-xs font-medium text-text-muted shadow-sm backdrop-blur">
-            <Sparkles className="h-3.5 w-3.5 text-brand" /> For Claude · ChatGPT · Gemini
+            <Sparkles className="h-3.5 w-3.5 text-ink" /> For Claude · ChatGPT · Gemini
           </span>
           <h1 className="mx-auto mt-6 max-w-[800px] text-[2.25rem] font-extrabold leading-[1.06] tracking-tight text-text sm:text-5xl">
             Premium finance prompts that do the <span className="text-brand">real work</span>
           </h1>
           <p className="mx-auto mt-5 max-w-[620px] text-base leading-relaxed text-text-muted sm:text-lg">
-            {FINANCE_PROMPTS.length} copy-paste prompts that turn any AI into a financial analyst — full plans, portfolio x-rays, tax optimisation, debt strategy and more. Not the basic &ldquo;make me a budget&rdquo; ones: each assigns an expert role, takes your numbers, and returns an adviser-grade result. Free, and built for India and worldwide.
+            {FINANCE_PROMPTS.length} copy-paste prompts that turn any AI into a financial analyst, full plans, portfolio x-rays, tax optimisation, debt strategy and more. Not the basic &ldquo;make me a budget&rdquo; ones: each assigns an expert role, takes your numbers, and returns an adviser-grade result. Free, and built for India and worldwide.
           </p>
         </div>
       </section>

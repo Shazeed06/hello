@@ -162,7 +162,7 @@ export default function AgeCalculator() {
   const nf = useMemo(() => new Intl.NumberFormat("en-US"), []);
 
   return (
-    <div className="grid lg:grid-cols-[1fr_0.85fr] gap-6">
+    <div className="calc-grid grid lg:grid-cols-[1fr_0.85fr] gap-6">
       {/* Inputs */}
       <div className="rounded-2xl border border-line bg-card p-6 sm:p-7">
         <h2 className="font-display text-xl text-ink">Your dates</h2>
@@ -275,7 +275,7 @@ export default function AgeCalculator() {
               </p>
               {result.isBirthdayToday ? (
                 <p className="mt-1 font-display text-lg font-600 text-forest">
-                  Today! 🎉
+                  Today!
                 </p>
               ) : (
                 <p className="mt-1 text-ink">

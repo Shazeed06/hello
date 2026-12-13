@@ -2,9 +2,10 @@ import { calcMeta } from "@/lib/seo";
 import { calculators } from "@/lib/data";
 import DateDifferenceCalculator from "@/components/calc/DateDifferenceCalculator";
 import CalcPage from "@/components/calc/CalcPage";
+import { Formula, Eq } from "@/components/calc/Formula";
 
 const CALC = calculators.find((c) => c.slug === "date-difference-calculator")!;
-export const metadata = calcMeta("date-difference-calculator", CALC.title + " - Days Between Dates", CALC.blurb);
+export const metadata = calcMeta("date-difference-calculator", CALC.title + ": Days Between Dates", CALC.blurb);
 
 export default function Page() {
   return (
@@ -32,9 +33,9 @@ export default function Page() {
               days can be &ldquo;1 month and 2 days&rdquo; in a short month and
               &ldquo;1 month and 4 days&rdquo; in a long one.
             </p>
-            <p className="rounded-xl bg-paper-2 px-4 py-3 font-mono text-sm text-ink">
-              total days = (later date − earlier date)
-            </p>
+            <Formula>
+              <Eq name="total days">(later date − earlier date)</Eq>
+            </Formula>
             <p>
               Weekday and weekend totals are found by walking each elapsed day
               and checking whether it falls on a Saturday or Sunday, giving you a

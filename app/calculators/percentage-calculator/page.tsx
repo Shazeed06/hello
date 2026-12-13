@@ -2,9 +2,10 @@ import { calcMeta } from "@/lib/seo";
 import { calculators } from "@/lib/data";
 import PercentageCalculator from "@/components/calc/PercentageCalculator";
 import CalcPage from "@/components/calc/CalcPage";
+import { Formula, Eq } from "@/components/calc/Formula";
 
 const CALC = calculators.find((c) => c.slug === "percentage-calculator")!;
-export const metadata = calcMeta("percentage-calculator", CALC.title + " - % of a Number, Change & More", CALC.blurb);
+export const metadata = calcMeta("percentage-calculator", CALC.title + ": % of a Number, Change & More", CALC.blurb);
 
 export default function Page() {
   return (
@@ -23,15 +24,15 @@ export default function Page() {
               this page comes down to one of three simple formulas, depending on
               what you already know and what you want to find.
             </p>
-            <p className="rounded-xl bg-paper-2 px-4 py-3 font-mono text-sm text-ink">
-              % of a number: result = (X ÷ 100) × Y
-            </p>
-            <p className="rounded-xl bg-paper-2 px-4 py-3 font-mono text-sm text-ink">
-              X is what % of Y: result = (X ÷ Y) × 100
-            </p>
-            <p className="rounded-xl bg-paper-2 px-4 py-3 font-mono text-sm text-ink">
-              % change from X to Y: result = ((Y − X) ÷ X) × 100
-            </p>
+            <Formula>
+              <Eq name="% of a number: result">(X ÷ 100) × Y</Eq>
+            </Formula>
+            <Formula>
+              <Eq name="X is what % of Y: result">(X ÷ Y) × 100</Eq>
+            </Formula>
+            <Formula>
+              <Eq name="% change from X to Y: result">((Y − X) ÷ X) × 100</Eq>
+            </Formula>
             <p>
               For percentage change, a positive result is an increase and a
               negative result is a decrease. For example, going from 200 to 250

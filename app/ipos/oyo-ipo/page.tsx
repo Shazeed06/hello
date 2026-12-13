@@ -26,14 +26,14 @@ export const metadata: Metadata = {
     locale: "en_IN",
     title: "OYO IPO 2026: Price Band, GMP, Date & Full Review",
     description:
-      "OYO (PRISM Hospitality) IPO - ₹6,650 crore fresh issue, SEBI observation June 2026. Full review, expected price ₹55-58.",
+      "OYO (PRISM Hospitality) IPO: ₹6,650 crore fresh issue, SEBI observation June 2026. Full review, expected price ₹55-58.",
     url: `${site.url}/ipos/oyo-ipo`,
     images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: site.name }],
   },
   twitter: {
     card: "summary_large_image",
     title: "OYO IPO 2026: Price Band, GMP, Date & Full Review",
-    description: "OYO (PRISM Hospitality) IPO - ₹6,650 crore fresh issue, SEBI observation June 2026. Full review, expected price ₹55-58.",
+    description: "OYO (PRISM Hospitality) IPO: ₹6,650 crore fresh issue, SEBI observation June 2026. Full review, expected price ₹55-58.",
     images: ["/opengraph-image"],
   },
 };
@@ -54,8 +54,8 @@ const IPO_DETAILS = [
 ];
 
 const PROS = [
-  "100% fresh issue - all ₹6,650 crore goes into business expansion and debt reduction",
-  "SEBI observation received June 2026 - regulatory hurdle cleared, listing imminent",
+  "100% fresh issue: all ₹6,650 crore goes into business expansion and debt reduction",
+  "SEBI observation received June 2026: regulatory hurdle cleared, listing imminent",
   "Largest asset-light hospitality platform in India and Southeast Asia",
   "Turned EBITDA positive; revenue from hotels, coworking (OYO Workspaces), and holiday homes",
   "International footprint: UK (Motel 6 acquisition), USA (Leisure Inn), and Europe",
@@ -63,7 +63,7 @@ const PROS = [
 ];
 
 const CONS = [
-  "Long IPO journey - first filed in 2021; multiple delays signal corporate governance concerns",
+  "Long IPO journey: first filed in 2021; multiple delays signal corporate governance concerns",
   "Highly leveraged; still carries significant debt even after partial repayment",
   "Asset-light model means heavy dependence on property partner relationships",
   "Ritesh Agarwal's buyback of shares in 2019 at $10B valuation raised red flags",
@@ -78,19 +78,19 @@ const FAQS = [
   },
   {
     q: "When will OYO IPO open for subscription?",
-    a: "No official dates have been announced. OYO received SEBI observation in June 2026. The original target of August 2026 was delayed. Analysts now expect Q4 2026 (October - December). Subscribe to CoinMind alerts for updates.",
+    a: "No official dates have been announced. OYO received SEBI observation in June 2026. The original target of August 2026 was delayed. Analysts now expect Q4 2026 (October to December). Subscribe to CoinMind alerts for updates.",
   },
   {
-    q: "What is PRISM Hospitality - same as OYO?",
+    q: "What is PRISM Hospitality: same as OYO?",
     a: "Yes. OYO (Oravel Stays Pvt. Ltd.) rebranded its parent entity for IPO purposes. The IPO is filed under PRISM Hospitality Ltd. but the operating brand remains OYO for hotels and vacation homes.",
   },
   {
     q: "How much is OYO IPO issue size?",
-    a: "OYO plans a 100% fresh issue of ₹6,650 crore. There is no OFS component, meaning no promoter or early investor exit - all money goes to the company.",
+    a: "OYO plans a 100% fresh issue of ₹6,650 crore. There is no OFS component, meaning no promoter or early investor exit, all money goes to the company.",
   },
   {
     q: "Is OYO IPO a good investment?",
-    a: "OYO has made progress - EBITDA positive, international expansion, and a more realistic valuation. However, the delayed IPO journey, governance concerns, and competitive landscape make it a moderate-to-high risk investment. Best suited for investors with a 3-5 year horizon.",
+    a: "OYO has made progress: EBITDA positive, international expansion, and a more realistic valuation. However, the delayed IPO journey, governance concerns, and competitive landscape make it a moderate-to-high risk investment. Best suited for investors with a 3-5 year horizon.",
   },
   {
     q: "What will OYO use the IPO proceeds for?",
@@ -104,7 +104,7 @@ export default function OyoIpoPage() {
     "@type": "Article",
     headline: "OYO IPO 2026 (PRISM): Expected Date, Price Band, GMP & Complete Review",
     description:
-      "Full analysis of OYO (PRISM Hospitality) IPO - ₹6,650 crore fresh issue, SEBI observation June 2026, expected price ₹55-58, valuation $7-8B.",
+      "Full analysis of OYO (PRISM Hospitality) IPO: ₹6,650 crore fresh issue, SEBI observation June 2026, expected price ₹55-58, valuation $7-8B.",
     url: `${site.url}/ipos/oyo-ipo`,
     author: { "@type": "Person", name: site.author.fullName },
     publisher: { "@type": "Organization", name: site.name, url: site.url },
@@ -153,7 +153,7 @@ export default function OyoIpoPage() {
             OYO IPO 2026 (PRISM Hospitality)
           </h1>
           <p className="mt-3 text-white/60 text-base sm:text-lg max-w-2xl">
-            India's largest hospitality platform plans to raise ₹6,650 crore - 100% fresh issue.
+            India's largest hospitality platform plans to raise ₹6,650 crore to 100% fresh issue.
             SEBI observation received June 2026. Dates TBA.
           </p>
           <p className="mt-4 text-xs text-white/60">Last updated: 18 October 2026 · Dates and figures are unconfirmed until the RHP is filed.</p>
@@ -213,7 +213,7 @@ export default function OyoIpoPage() {
         </section>
 
         <section>
-          <h2 className="text-xl font-bold text-text mb-4">Pros & Cons - Should You Apply?</h2>
+          <h2 className="text-xl font-bold text-text mb-4">Pros & Cons: Should You Apply?</h2>
           <div className="grid sm:grid-cols-2 gap-4">
             <div className="rounded-2xl border border-sky-200 bg-sky-50/70 p-5">
               <h3 className="text-sm font-bold text-[#0e0e10] mb-3">✓ Strengths</h3>

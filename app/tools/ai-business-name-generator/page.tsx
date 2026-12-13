@@ -6,7 +6,7 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   robots: { index: false, follow: true },
-  title: { absolute: "AI Business Name Generator - Startup Name Ideas" },
+  title: { absolute: "AI Business Name Generator: Startup Name Ideas" },
   description:
     "Free AI business name generator. Describe your idea, pick a style, and get 15 creative, brandable startup name ideas in seconds. No sign-up.",
   alternates: { canonical: "/tools/ai-business-name-generator" },
@@ -14,9 +14,9 @@ export const metadata: Metadata = {
     type: "website",
     siteName: site.name,
     url: `${site.url}/tools/ai-business-name-generator`,
-    title: "AI Business Name Generator - Free",
+    title: "AI Business Name Generator: Free",
     description:
-      "Describe your idea, pick a style, and get 15 creative, brandable startup name ideas in seconds - free and instant.",
+      "Describe your idea, pick a style, and get 15 creative, brandable startup name ideas in seconds, free and instant.",
     locale: "en_IN",
     images: [
       {

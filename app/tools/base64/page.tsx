@@ -5,18 +5,18 @@ import Base64Tool from "@/components/tools/Base64Tool";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "Base64 Encode & Decode - Free Online Tool" },
+  title: { absolute: "Base64 Encode & Decode: Free Online Tool" },
   description:
-    "Free online Base64 encoder and decoder. Convert text to Base64 and back with full Unicode and emoji support. 100% private - everything runs in your browser.",
+    "Free online Base64 encoder and decoder. Convert text to Base64 and back with full Unicode and emoji support. 100% private: everything runs in your browser.",
   alternates: { canonical: "/tools/base64" },
   robots: { index: false, follow: true },
   openGraph: {
     type: "website",
     siteName: site.name,
     url: "https://coinmind.in/tools/base64",
-    title: "Base64 Encode & Decode - Free Online Tool",
+    title: "Base64 Encode & Decode: Free Online Tool",
     description:
-      "Encode text to Base64 or decode it back, with correct UTF-8 handling. 100% private - your text never leaves your browser.",
+      "Encode text to Base64 or decode it back, with correct UTF-8 handling. 100% private: your text never leaves your browser.",
     locale: "en_IN",
     images: [
       {

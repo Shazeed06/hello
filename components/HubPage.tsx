@@ -189,7 +189,7 @@ export default function HubPage({
                     Put the numbers to work
                   </p>
                   <p className="mt-1 text-xs text-ink-soft">
-                    CoinMind&apos;s calculators are instant, private and free - no sign-up.
+                    CoinMind&apos;s calculators are instant, private and free, no sign-up.
                   </p>
                   <Link
                     href="/calculators"

@@ -12,36 +12,36 @@ export const metadata: Metadata = {
   alternates: { canonical: `${site.url}/comparisons/term-vs-ulip-vs-endowment` },
   openGraph: {
     locale: "en_IN",
-    title: "Term vs ULIP vs Endowment - Which Life Insurance Is Best?",
+    title: "Term vs ULIP vs Endowment: Which Life Insurance Is Best?",
     description: "Term plan vs ULIP vs endowment: a clear comparison of returns, costs, cover and who should choose what. Why most financial planners recommend term-only.",
     url: `${site.url}/comparisons/term-vs-ulip-vs-endowment`,
     images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: site.name }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Term vs ULIP vs Endowment - Which Life Insurance Is Best?",
+    title: "Term vs ULIP vs Endowment: Which Life Insurance Is Best?",
     description: "Term plan vs ULIP vs endowment: a clear comparison of returns, costs, cover and who should choose what. Why most financial planners recommend term-only.",
     images: ["/opengraph-image"],
   },
 };
 
 const TABLE = [
-  { param: "Type", term: "Pure risk cover - no savings", ulip: "Insurance + market-linked investment", endo: "Insurance + guaranteed savings" },
+  { param: "Type", term: "Pure risk cover: no savings", ulip: "Insurance + market-linked investment", endo: "Insurance + guaranteed savings" },
   { param: "Sum assured (₹50L cover)", term: "₹800-1,500/month premium", ulip: "₹5,000-15,000/month premium", endo: "₹4,000-12,000/month premium" },
   { param: "Maturity benefit", term: "Nil (unless return-of-premium)", ulip: "Fund value (market-linked, can lose value)", endo: "Sum assured + bonus (4-5%)" },
   { param: "Death benefit", term: "Full sum assured to nominee", ulip: "Higher of sum assured or fund value", endo: "Sum assured (sometimes + bonus)" },
-  { param: "Investment return (internal)", term: "N/A - it is pure insurance", ulip: "4-8% (net of charges) - highly variable", endo: "3.5-5% (implicit IRR)" },
-  { param: "Transparency", term: "Very clear - premium, cover, term", ulip: "Complex: mortality charge, fund management fee, admin charges", endo: "Low - bonus rates not guaranteed" },
+  { param: "Investment return (internal)", term: "N/A: it is pure insurance", ulip: "4-8% (net of charges): highly variable", endo: "3.5-5% (implicit IRR)" },
+  { param: "Transparency", term: "Very clear: premium, cover, term", ulip: "Complex: mortality charge, fund management fee, admin charges", endo: "Low: bonus rates not guaranteed" },
   { param: "Lock-in / surrender", term: "No lock-in; cancel anytime", ulip: "5-year lock-in; heavy surrender charges before 5 years", endo: "Heavy loss if surrendered early (below paid-up value)" },
   { param: "Tax benefit", term: "80C (premium); 10(10D) (death benefit)", ulip: "80C; 10(10D) maturity tax-free if premium ≤ 10% of sum assured", endo: "80C; 10(10D) if premium ≤ 10% of sum assured" },
-  { param: "Flexibility", term: "Can be increased/decreased or canceled", ulip: "Can switch funds; top-up allowed", endo: "Very rigid - fixed premium for full term" },
+  { param: "Flexibility", term: "Can be increased/decreased or canceled", ulip: "Can switch funds; top-up allowed", endo: "Very rigid: fixed premium for full term" },
   { param: "Recommended by?", term: "Virtually all financial planners, SEBI registered advisors", ulip: "Primarily insurance agents (high commission)", endo: "LIC agents / traditional bank advisors (high commission)" },
 ];
 
 const TERM_ULIP_FAQS = [
   {
     q: "Why do financial planners recommend Term Insurance + SIP over a ULIP?",
-    a: "On a ₹10,000/month budget over 30 years, a ₹1Cr term plan costs ~₹900/month while investing the remaining ₹9,100 in equity SIP at 12% CAGR builds ~₹1.5–2Cr — far ahead of a ULIP's ~₹40–80L or an endowment's 4–5% IRR.",
+    a: "On a ₹10,000/month budget over 30 years, a ₹1Cr term plan costs ~₹900/month while investing the remaining ₹9,100 in equity SIP at 12% CAGR builds ~₹1.5 to 2Cr, far ahead of a ULIP's ~₹40 to 80L or an endowment's 4 to 5% IRR.",
   },
   {
     q: "How much does ₹1 crore term insurance cost compared to endowment plans?",
@@ -49,7 +49,7 @@ const TERM_ULIP_FAQS = [
   },
   {
     q: "Is there any situation where a ULIP makes sense?",
-    a: "Only rarely — if you have already exhausted all tax-saving avenues and want an extra Section 80C bucket, and even then only after scrutinizing allocation, mortality, and fund management charges.",
+    a: "Only rarely: if you have already exhausted all tax-saving avenues and want an extra Section 80C bucket, and even then only after scrutinizing allocation, mortality, and fund management charges.",
   },
 ];
 
@@ -75,7 +75,7 @@ export default function TermVsUlipVsEndowmentPage() {
         <Link href="/comparisons" className="text-xs text-ink-faint hover:text-forest">← Comparison Engine</Link>
       </div>
       <h1 className="font-display text-3xl sm:text-4xl text-ink mt-4">Term vs ULIP vs Endowment</h1>
-      <p className="mt-3 text-ink-soft">Three types of life insurance - but only one of them is actually good value. Here's the honest breakdown that insurance agents won't tell you.</p>
+      <p className="mt-3 text-ink-soft">Three types of life insurance, but only one of them is actually good value. Here's the honest breakdown that insurance agents won't tell you.</p>
 
       <VsBand sides={["Term", "ULIP", "Endowment"]} />
 
@@ -83,13 +83,13 @@ export default function TermVsUlipVsEndowmentPage() {
       <div className="mt-8 rounded-2xl border-2 border-forest bg-forest-soft p-5">
         <p className="text-sm font-bold text-forest-deep mb-2">The financial planner consensus</p>
         <p className="text-sm text-forest-deep">
-          <strong>Buy term insurance for protection. Invest separately in mutual funds for wealth creation.</strong> Mixing insurance and investment (ULIP or endowment) almost always gives you poor insurance cover AND poor investment returns - the worst of both worlds. The one exception: if you&apos;ve already maxed all tax-saving options and need one more 80C avenue, some ULIPs can work - but evaluate the charges carefully.
+          <strong>Buy term insurance for protection. Invest separately in mutual funds for wealth creation.</strong> Mixing insurance and investment (ULIP or endowment) almost always gives you poor insurance cover AND poor investment returns, the worst of both worlds. The one exception: if you&apos;ve already maxed all tax-saving options and need one more 80C avenue, some ULIPs can work, but evaluate the charges carefully.
         </p>
       </div>
 
       {/* Cost comparison example */}
       <section className="mt-10">
-        <h2 className="font-display text-xl text-ink mb-3">₹1 crore cover for 30 years - what you pay</h2>
+        <h2 className="font-display text-xl text-ink mb-3">₹1 crore cover for 30 years: what you pay</h2>
         <div className="rounded-xl border border-line overflow-hidden">
           <table className="w-full text-sm">
             <thead><tr className="bg-paper-2">

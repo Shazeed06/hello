@@ -7,7 +7,7 @@ export const aiGuides: Post[] = [
     slug: "best-ai-for-writing",
     title: "Best AI for Writing in 2026",
     excerpt:
-      "An honest guide to the best AI for writing in 2026 - Claude for nuanced long-form, ChatGPT for versatility, Grammarly for polish, and who each one suits.",
+      "An honest guide to the best AI for writing in 2026: Claude for nuanced long-form, ChatGPT for versatility, Grammarly for polish, and who each one suits.",
     category: "AI",
     readMinutes: 8,
     date: "Jul 19, 2026",
@@ -20,7 +20,7 @@ export const aiGuides: Post[] = [
     slug: "best-ai-for-coding",
     title: "Best AI for Coding in 2026",
     excerpt:
-      "An honest guide to the best AI for coding in 2026 - Claude and GPT for reasoning, Cursor and Copilot in the editor, and which coding assistant suits you.",
+      "An honest guide to the best AI for coding in 2026: Claude and GPT for reasoning, Cursor and Copilot in the editor, and which coding assistant suits you.",
     category: "AI",
     readMinutes: 9,
     date: "Jul 19, 2026",
@@ -33,7 +33,7 @@ export const aiGuides: Post[] = [
     slug: "best-ai-for-resume",
     title: "Best AI for Resume Writing & Job Applications",
     excerpt:
-      "An honest guide to the best AI for resume writing and job applications in 2026 - resume builders, ATS help, cover letters, and how to use them without sounding generic.",
+      "An honest guide to the best AI for resume writing and job applications in 2026, resume builders, ATS help, cover letters, and how to use them without sounding generic.",
     category: "AI",
     readMinutes: 8,
     date: "Jul 19, 2026",
@@ -46,7 +46,7 @@ export const aiGuides: Post[] = [
     slug: "best-ai-for-excel",
     title: "Best AI for Excel & Spreadsheets",
     excerpt:
-      "An honest guide to the best AI for Excel and spreadsheets in 2026 - Copilot inside Excel, ChatGPT and Claude for formulas, and Gemini for Google Sheets.",
+      "An honest guide to the best AI for Excel and spreadsheets in 2026: Copilot inside Excel, ChatGPT and Claude for formulas, and Gemini for Google Sheets.",
     category: "AI",
     readMinutes: 8,
     date: "Jul 19, 2026",

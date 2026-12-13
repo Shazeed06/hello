@@ -248,7 +248,7 @@ export default async function Page({
           <aside className="lg:col-span-4">
             <div className="sticky top-24 space-y-6">
               <div className="p-5 rounded-card border border-border bg-gradient-to-br from-brand/5 to-transparent shadow-2xs">
-                <Calculator className="h-8 w-8 text-brand" />
+                <Calculator className="h-8 w-8 text-ink" />
                 <p className="text-sm font-semibold text-text mt-3">Run your own numbers</p>
                 <p className="text-xs text-text-muted mt-1">
                   Free calculators, nothing leaves your browser

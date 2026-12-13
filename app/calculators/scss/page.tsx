@@ -2,9 +2,10 @@ import { calcMeta } from "@/lib/seo";
 import { calculators } from "@/lib/data";
 import ScssCalculator from "@/components/calc/ScssCalculator";
 import CalcPage from "@/components/calc/CalcPage";
+import { Formula, Eq } from "@/components/calc/Formula";
 
 const CALC = calculators.find((c) => c.slug === "scss")!;
-export const metadata = calcMeta("scss", CALC.title + " - Senior Citizen Savings Scheme", CALC.blurb);
+export const metadata = calcMeta("scss", CALC.title + ": Senior Citizen Savings Scheme", CALC.blurb);
 
 export default function Page() {
   return (
@@ -26,9 +27,9 @@ export default function Page() {
               and returns your principal untouched at the end of the 5-year term.
               The scss interest calculator works out each figure like this:
             </p>
-            <p className="rounded-xl bg-paper-2 px-4 py-3 font-mono text-sm text-ink">
-              Quarterly payout = P &times; r/100 &divide; 4
-            </p>
+            <Formula>
+              <Eq name="Quarterly payout">P × r/100 ÷ 4</Eq>
+            </Formula>
             <p>
               Where <strong>P</strong> is your deposit and <strong>r</strong> is
               the annual interest rate (a current rate, set and revised by the

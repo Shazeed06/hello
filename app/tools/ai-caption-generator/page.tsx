@@ -6,7 +6,7 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   robots: { index: false, follow: true },
-  title: { absolute: "Instagram Caption Generator - AI Captions & Hashtags" },
+  title: { absolute: "Instagram Caption Generator: AI Captions & Hashtags" },
   description:
     "Free AI caption and hashtag generator. Describe your post, pick a platform and tone, and get 5 ready-to-use captions plus 10-15 matching hashtags in seconds.",
   alternates: { canonical: "/tools/ai-caption-generator" },
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     type: "website",
     siteName: site.name,
     url: "https://coinmind.in/tools/ai-caption-generator",
-    title: "AI Caption & Hashtag Generator - Free",
+    title: "AI Caption & Hashtag Generator: Free",
     description:
       "Describe your post, pick a platform and tone, and get 5 engaging captions plus 10-15 relevant hashtags, powered by AI.",
     locale: "en_IN",

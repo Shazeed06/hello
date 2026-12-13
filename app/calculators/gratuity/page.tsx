@@ -2,9 +2,10 @@ import { calcMeta } from "@/lib/seo";
 import { calculators } from "@/lib/data";
 import GratuityCalculator from "@/components/calc/GratuityCalculator";
 import CalcPage from "@/components/calc/CalcPage";
+import { Formula, Eq, Frac } from "@/components/calc/Formula";
 
 const CALC = calculators.find((c) => c.slug === "gratuity")!;
-export const metadata = calcMeta("gratuity", CALC.title + " - How Much Gratuity Will You Get?", CALC.blurb);
+export const metadata = calcMeta("gratuity", CALC.title + ": How Much Gratuity Will You Get?", CALC.blurb);
 
 export default function Page() {
   return (
@@ -20,7 +21,9 @@ export default function Page() {
         body: (
           <>
             <p>For employees covered by the Gratuity Act, the formula is:</p>
-            <p className="rounded-xl bg-paper-2 px-4 py-3 font-mono text-sm text-ink">Gratuity = (15 / 26) × last salary × years of service</p>
+            <Formula>
+              <Eq name="Gratuity"><Frac top="15" bottom="26" /> × last salary × years of service</Eq>
+            </Formula>
             <p>
               The <strong>last salary</strong> is your most recent basic pay plus dearness allowance. <strong>26</strong> is the assumed number of working days in a month, and <strong>15</strong> represents 15 days&apos; wages for each completed year of service.
             </p>

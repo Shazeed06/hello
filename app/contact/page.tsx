@@ -3,7 +3,7 @@ import ContactForm from "@/components/ContactForm";
 import { site } from "@/lib/site";
 import { LegalPage } from "@/components/LegalPage";
 
-const OG_TITLE = "Contact CoinMind - Feedback, Corrections & Tool Ideas";
+const OG_TITLE = "Contact CoinMind: Feedback, Corrections & Tool Ideas";
 const OG_DESC =
   "Get in touch with the CoinMind team: feedback, corrections, partnership enquiries or a tool you'd like us to build. We read and answer every genuine message.";
 
@@ -51,7 +51,7 @@ export default function Page() {
             >
               {site.email}
             </a>
-            <p className="mt-2 text-xs text-text-muted">Expected response time: Within 24–48 business hours.</p>
+            <p className="mt-2 text-xs text-text-muted">Expected response time: Within 24 to 48 business hours.</p>
           </div>
 
           <div className="p-6 rounded-2xl bg-white border border-border shadow-sm">

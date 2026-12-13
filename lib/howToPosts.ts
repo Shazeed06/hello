@@ -445,10 +445,10 @@ Let us calculate HRA exemption for Priya, who works in Mumbai.
 | Component | Amount |
 |---|---|
 | Actual HRA received | Rs 3,00,000 |
-| Rent paid minus 10% of basic (2,40,000 - 60,000) | Rs 1,80,000 |
+| Rent paid minus 10% of basic (2,40,000 to 60,000) | Rs 1,80,000 |
 | 50% of basic salary (metro city) | Rs 3,00,000 |
 
-**Minimum of the three = Rs 1,80,000.** This is Priya's HRA exemption. The remaining Rs 1,20,000 (Rs 3,00,000 - Rs 1,80,000) is taxable.
+**Minimum of the three = Rs 1,80,000.** This is Priya's HRA exemption. The remaining Rs 1,20,000 (Rs 3,00,000 to Rs 1,80,000) is taxable.
 
 If Priya is in the 30 percent tax bracket, this exemption saves her approximately Rs 56,000 in taxes (Rs 1,80,000 x 31.2 percent including cess).
 
@@ -465,7 +465,7 @@ Now consider Rahul, who works in Pune (non-metro).
 | Component | Amount |
 |---|---|
 | Actual HRA received | Rs 2,00,000 |
-| Rent paid minus 10% of basic (1,80,000 - 50,000) | Rs 1,30,000 |
+| Rent paid minus 10% of basic (1,80,000 to 50,000) | Rs 1,30,000 |
 | 40% of basic salary (non-metro) | Rs 2,00,000 |
 
 **Minimum = Rs 1,30,000.** This is Rahul's exempt HRA. Use our [HRA calculator](/calculators/hra) to compute your own exemption instantly.
@@ -824,7 +824,7 @@ Start with gross salary (all payments received from the employer) and subtract e
 - LTA exemption (under old regime)
 - Standard deduction: Rs 75,000 (new regime) or Rs 50,000 (old regime)
 
-**Net Taxable Salary** = Gross Salary - Exempt Allowances - Standard Deduction
+**Net Taxable Salary** = Gross Salary − Exempt Allowances − Standard Deduction
 
 ## Step 3: Add income from other sources
 
@@ -853,7 +853,7 @@ Under the old regime, you can claim deductions:
 
 Under the new regime, only the standard deduction of Rs 75,000 and employer NPS contribution under 80CCD(2) are available.
 
-**Taxable Income** = Gross Total Income - Deductions
+**Taxable Income** = Gross Total Income − Deductions
 
 ## Step 5: Apply the tax slab rates
 
@@ -908,7 +908,7 @@ Tax calculation:
 ### Old Regime Calculation
 
 Gross Salary: Rs 8,00,000
-Less: HRA exemption (minimum of Rs 2,00,000; Rs 1,44,000 - Rs 40,000 = Rs 1,04,000; Rs 1,60,000): Rs 1,04,000
+Less: HRA exemption (minimum of Rs 2,00,000; Rs 1,44,000 − Rs 40,000 = Rs 1,04,000; Rs 1,60,000): Rs 1,04,000
 Less: Standard deduction: Rs 50,000
 Net salary income: Rs 6,46,000
 
@@ -949,7 +949,7 @@ Tax calculation:
 ### Old Regime Calculation
 
 Gross Salary: Rs 12,00,000
-Less: HRA exemption (minimum of Rs 3,00,000; Rs 2,16,000 - Rs 60,000 = Rs 1,56,000; Rs 3,00,000): Rs 1,56,000
+Less: HRA exemption (minimum of Rs 3,00,000; Rs 2,16,000 − Rs 60,000 = Rs 1,56,000; Rs 3,00,000): Rs 1,56,000
 Less: Standard deduction: Rs 50,000
 Net salary income: Rs 9,94,000
 
@@ -995,7 +995,7 @@ Tax calculation:
 ### Old Regime Calculation
 
 Gross Salary: Rs 18,00,000
-Less: HRA exemption (minimum of Rs 4,50,000; Rs 3,00,000 - Rs 90,000 = Rs 2,10,000; Rs 4,50,000): Rs 2,10,000
+Less: HRA exemption (minimum of Rs 4,50,000; Rs 3,00,000 − Rs 90,000 = Rs 2,10,000; Rs 4,50,000): Rs 2,10,000
 Less: Standard deduction: Rs 50,000
 Net salary income: Rs 15,40,000
 
@@ -1333,7 +1333,7 @@ Using SBI Net Banking as an example:
 1. Log in to SBI Net Banking.
 2. Navigate to "e-Services" or "e-Fixed Deposit" and find "Sovereign Gold Bond Scheme."
 3. Enter the quantity (number of grams), nominee details and demat account number (optional but recommended).
-4. The amount is calculated automatically: (number of grams) x (issue price - Rs 50 discount).
+4. The amount is calculated automatically: (number of grams) x (issue price, Rs 50 discount).
 5. Review and confirm the application.
 6. Payment is debited from your linked savings account.
 
@@ -1540,10 +1540,10 @@ Go through this checklist and add up the deductions you can actually claim (not 
 - [ ] Sukanya Samriddhi Account: Rs ______
 **Total 80C (capped at Rs 1,50,000): Rs ______**
 
-### Section 80CCD(1B) - NPS
+### Section 80CCD(1B): NPS
 - [ ] Additional NPS contribution (max Rs 50,000): Rs ______
 
-### Section 80D - Health Insurance
+### Section 80D: Health Insurance
 - [ ] Self and family premium (max Rs 25,000): Rs ______
 - [ ] Parents' premium (max Rs 25,000, or Rs 50,000 if senior citizen): Rs ______
 **Total 80D: Rs ______**
@@ -1551,7 +1551,7 @@ Go through this checklist and add up the deductions you can actually claim (not 
 ### HRA Exemption
 - [ ] HRA exempt amount (use the three-condition formula): Rs ______
 
-### Section 24 - Home Loan Interest
+### Section 24: Home Loan Interest
 - [ ] Interest paid on home loan for self-occupied property (max Rs 2,00,000): Rs ______
 
 ### Other deductions

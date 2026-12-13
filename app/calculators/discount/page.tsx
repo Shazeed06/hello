@@ -2,9 +2,10 @@ import { calcMeta } from "@/lib/seo";
 import { calculators } from "@/lib/data";
 import DiscountCalculator from "@/components/calc/DiscountCalculator";
 import CalcPage from "@/components/calc/CalcPage";
+import { Formula, Eq } from "@/components/calc/Formula";
 
 const CALC = calculators.find((c) => c.slug === "discount")!;
-export const metadata = calcMeta("discount", CALC.title + " - Sale Price & Savings", CALC.blurb);
+export const metadata = calcMeta("discount", CALC.title + ": Sale Price & Savings", CALC.blurb);
 
 export default function Page() {
   return (
@@ -23,10 +24,10 @@ export default function Page() {
               multiply the price by the discount rate to get the saving, then
               subtract it to get the final sale price:
             </p>
-            <p className="rounded-xl bg-paper-2 px-4 py-3 font-mono text-sm text-ink">
-              amount saved = original price × (discount% ÷ 100) · final price =
-              original price − amount saved
-            </p>
+            <Formula>
+              <Eq name="amount saved">original price × (discount% ÷ 100)</Eq>
+              <Eq name="final price">original price − amount saved</Eq>
+            </Formula>
             <p>
               For example, a 25% discount on a $100 item saves you $25 and brings
               the price to $75. Stacked or extra discounts are applied one after

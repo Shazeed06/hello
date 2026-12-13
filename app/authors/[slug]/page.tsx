@@ -26,7 +26,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (slug !== site.author.slug) return {};
 
   const author = site.author;
-  const title = `${author.fullName} - ${author.role} at ${site.name}`;
+  const title = `${author.fullName}, ${author.role} at ${site.name}`;
   const description = `${author.fullName} is the ${author.role.toLowerCase()} of ${site.name} and a ${author.credential}. Read about his background, editorial approach and the finance guides and calculators he writes.`;
   const canonical = `${site.url}/authors/${slug}`;
 
@@ -65,7 +65,7 @@ export default async function AuthorPage({ params }: { params: Promise<{ slug: s
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "ProfilePage",
-    name: `${author.fullName} - ${author.role} at ${site.name}`,
+    name: `${author.fullName}, ${author.role} at ${site.name}`,
     url: profileUrl,
     description: author.bio,
     mainEntity: {
@@ -214,7 +214,7 @@ export default async function AuthorPage({ params }: { params: Promise<{ slug: s
           </section>
 
           <div className="p-5 rounded-card bg-bg-alt border border-border flex items-start gap-3">
-            <ShieldAlert className="h-5 w-5 text-brand shrink-0 mt-0.5" />
+            <ShieldAlert className="h-5 w-5 text-ink shrink-0 mt-0.5" />
             <p className="text-sm text-text-muted">{author.sebiDisclaimer}</p>
           </div>
         </div>

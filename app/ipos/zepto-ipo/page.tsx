@@ -27,14 +27,14 @@ export const metadata: Metadata = {
     locale: "en_IN",
     title: "Zepto IPO 2026: Price Band, GMP, Date & Full Review",
     description:
-      "Zepto quick-commerce IPO - ₹8,010 crore fresh issue + OFS, SEBI approved. Expected price ₹300-350, valuation $5.6B. Full review.",
+      "Zepto quick-commerce IPO: ₹8,010 crore fresh issue + OFS, SEBI approved. Expected price ₹300-350, valuation $5.6B. Full review.",
     url: `${site.url}/ipos/zepto-ipo`,
     images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: site.name }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Zepto IPO 2026: Price Band, GMP, Date & Full Review",
-    description: "Zepto quick-commerce IPO - ₹8,010 crore fresh issue + OFS, SEBI approved. Expected price ₹300-350, valuation $5.6B. Full review.",
+    description: "Zepto quick-commerce IPO: ₹8,010 crore fresh issue + OFS, SEBI approved. Expected price ₹300-350, valuation $5.6B. Full review.",
     images: ["/opengraph-image"],
   },
 };
@@ -47,7 +47,7 @@ const IPO_DETAILS = [
   { label: "Expected Valuation", value: "$5.5-$6 billion" },
   { label: "DRHP Filed", value: "25 December 2025 (updated June 9, 2026)" },
   { label: "SEBI Approval", value: "8 May 2026" },
-  { label: "Expected Open Date", value: "TBA (Oct - Dec 2026 window)" },
+  { label: "Expected Open Date", value: "TBA (Oct to Dec 2026 window)" },
   { label: "Exchange", value: "BSE + NSE" },
   { label: "Category", value: "Mainboard IPO" },
   { label: "Promoters", value: "Aadit Palicha & Kaivalya Vohra (co-founders)" },
@@ -55,19 +55,19 @@ const IPO_DETAILS = [
 ];
 
 const PROS = [
-  "Quick commerce leader - operates in 40+ Indian cities with 10-minute delivery promise",
+  "Quick commerce leader: operates in 40+ Indian cities with 10-minute delivery promise",
   "Fastest-growing food & grocery delivery platform; competition directly with Blinkit, Swiggy Instamart",
-  "₹8,010 Cr entirely fresh issue - all funds go into business expansion, no promoter cashout from fresh proceeds",
+  "₹8,010 Cr entirely fresh issue: all funds go into business expansion, no promoter cashout from fresh proceeds",
   "Revenue grew sharply YoY; moving towards profitability with improving unit economics",
   "Strong backer base: Y Combinator, Glade Brook, Nexus, Motilal Oswal, Avenir Growth",
-  "Valuation cut from $7B to $5.6B - more realistic multiple vs Blinkit (part of Zomato) comparables",
+  "Valuation cut from $7B to $5.6B: more realistic multiple vs Blinkit (part of Zomato) comparables",
 ];
 
 const CONS = [
-  "Not yet profitable - still burning cash to scale; EBITDA positive timeline uncertain",
+  "Not yet profitable: still burning cash to scale; EBITDA positive timeline uncertain",
   "Intense competition: Blinkit (Zomato), Swiggy Instamart, BigBasket Now, JioMart Express",
   "Customer acquisition and retention costs remain high in quick commerce",
-  "Unit economics depend on high order frequency and basket size - vulnerable to consumer slowdowns",
+  "Unit economics depend on high order frequency and basket size: vulnerable to consumer slowdowns",
   "OFS component means some early investors and employees are exiting",
   "Quick commerce regulatory risks: local body restrictions on dark stores in some cities",
 ];
@@ -105,7 +105,7 @@ export default function ZeptoIpoPage() {
     "@type": "Article",
     headline: "Zepto IPO 2026: Expected Date, Price Band, GMP & Complete Review",
     description:
-      "Full analysis of Zepto IPO - ₹8,010 crore fresh issue + OFS, SEBI approved May 2026, expected price ₹300-350, valuation $5.6B.",
+      "Full analysis of Zepto IPO: ₹8,010 crore fresh issue + OFS, SEBI approved May 2026, expected price ₹300-350, valuation $5.6B.",
     url: `${site.url}/ipos/zepto-ipo`,
     author: { "@type": "Person", name: site.author.fullName },
     publisher: { "@type": "Organization", name: site.name, url: site.url },
@@ -221,7 +221,7 @@ export default function ZeptoIpoPage() {
 
         {/* Pros & Cons */}
         <section>
-          <h2 className="text-xl font-bold text-text mb-4">Pros & Cons - Should You Apply?</h2>
+          <h2 className="text-xl font-bold text-text mb-4">Pros & Cons: Should You Apply?</h2>
           <div className="grid sm:grid-cols-2 gap-4">
             <div className="rounded-2xl border border-sky-200 bg-sky-50/70 p-5">
               <h3 className="text-sm font-bold text-[#0e0e10] mb-3">✓ Strengths</h3>

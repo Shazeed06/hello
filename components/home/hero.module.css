@@ -1,0 +1,70 @@
+/* Home hero only. Its own typeface (Plus Jakarta Sans), loaded just for this page. */
+@font-face { font-family: "Jakarta Hero"; font-weight: 200 800; font-display: swap; src: url("./fonts/jakarta-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2122, U+2191, U+2193, U+2212, U+2215; }
+@font-face { font-family: "Jakarta Hero"; font-weight: 200 800; font-display: swap; src: url("./fonts/jakarta-latin-ext.woff2") format("woff2"); unicode-range: U+0100-02BA, U+1E00-1E9F, U+2020, U+20A0-20AB, U+20AD-20C0; }
+
+.hero, .popular { font-family: "Jakarta Hero", var(--font-sans); font-variant-ligatures: no-contextual; }
+.hero input, .hero button, .hero canvas { font-family: inherit; }
+
+.inner { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 40px; align-items: center; min-height: min(700px, calc(100svh - 150px)); padding-block: 40px 32px; }
+
+.badge { display: inline-flex; align-items: center; gap: 10px; margin: 0 0 22px; padding: 8px 16px; border: 1px solid var(--color-line); border-radius: 99px; background: #fff; font-size: 0.86rem; font-weight: 600; }
+.badge::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--color-gold); }
+
+.hero h1 { font-family: inherit; font-size: clamp(2.5rem, 0.9rem + 3.9vw, 4.4rem); font-weight: 800; line-height: 1.08; letter-spacing: -0.035em; margin: 0; }
+.hero h1 > span { display: block; }
+.mark { background: linear-gradient(var(--color-gold), var(--color-gold)) 0 88% / 100% 0.26em no-repeat; padding-right: 0.06em; }
+
+.lead { color: var(--color-ink-soft); font-size: 1.125rem; line-height: 1.65; max-width: 50ch; margin: 22px 0 0; }
+.find { display: flex; gap: 6px; margin-top: 30px; max-width: 580px; border-radius: 99px; padding: 7px; background: #fff; box-shadow: 0 0 0 1px var(--color-line), 0 22px 44px -18px #0e0e1033; }
+.find input { flex: 1; min-width: 0; border: 0; background: none; padding: 10px 18px; font-size: 1rem; }
+.find:focus-within { box-shadow: 0 0 0 2px var(--color-ink); }
+.find input:focus { outline: 0; }
+.find button { flex: none; border: 0; border-radius: 99px; background: var(--color-gold); color: var(--color-ink); font-weight: 700; padding: 0 26px; min-height: 48px; cursor: pointer; }
+.acts { display: flex; flex-wrap: wrap; gap: 14px 26px; align-items: center; margin-top: 26px; }
+
+.coinArea { display: grid; justify-items: center; gap: 6px; }
+.stage::before { content: ""; position: absolute; inset: -4%; z-index: -1; border-radius: 50%; background: radial-gradient(closest-side, var(--color-gold-soft) 45%, rgba(253, 241, 211, 0)); }
+.stage { isolation: isolate; }
+.stage { position: relative; width: 100%; max-width: 470px; aspect-ratio: 1; }
+.stage::after { content: ""; position: absolute; left: 22%; right: 22%; bottom: 1%; height: 6%; border-radius: 50%; background: radial-gradient(closest-side, rgba(138, 92, 0, 0.28), rgba(138, 92, 0, 0)); }
+.flat { position: absolute; inset: 0; display: grid; align-items: center; }
+.canvas { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: pan-y; cursor: grab; opacity: 0; transition: opacity 0.3s; font-family: inherit; }
+.canvas[data-ready] { opacity: 1; }
+.canvas:active { cursor: grabbing; }
+.coinNote { display: flex; align-items: center; gap: 14px; margin: 0; font-size: 0.86rem; color: var(--color-ink-soft); }
+.coinNote button { min-height: 36px; border: 1px solid var(--color-line); border-radius: 99px; background: #fff; padding: 4px 16px; font-weight: 700; color: var(--color-ink); cursor: pointer; }
+
+.popular { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; align-items: center; margin-bottom: 8px; }
+.popular b { margin-right: 6px; font-size: 0.9rem; }
+.popular a { font-size: 0.875rem; font-weight: 500; border: 1px solid var(--color-line); background: #fff; border-radius: 99px; padding: 8px 16px; transition: background 0.2s, border-color 0.2s, transform 0.2s; }
+.popular a:hover { background: var(--color-gold); border-color: var(--color-gold); transform: translateY(-3px); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .badge, .lead, .find, .acts { animation: rise 0.7s cubic-bezier(0.2, 0.9, 0.2, 1) both; }
+  .hero h1 > span { animation: rise 0.8s cubic-bezier(0.2, 1.2, 0.35, 1) both; }
+  .hero h1 > span:nth-of-type(2) { animation-delay: 0.08s; }
+  .hero h1 > span:nth-of-type(3) { animation-delay: 0.16s; }
+  .lead { animation-delay: 0.24s; }
+  .find { animation-delay: 0.32s; }
+  .acts { animation-delay: 0.4s; }
+  .mark { animation: draw 0.8s 0.7s cubic-bezier(0.4, 0, 0.2, 1) both; }
+}
+@keyframes rise { from { opacity: 0.01; transform: translateY(28px); } }
+@keyframes draw { from { background-size: 0 0.26em; } }
+
+@media (max-width: 900px) {
+  .inner { grid-template-columns: minmax(0, 1fr); gap: 18px; min-height: 0; padding-block: 12px 32px; }
+  .coinArea { order: -1; }
+  .stage { max-width: min(240px, 56vw); }
+  .coinArea { gap: 0; }
+}
+@media (max-width: 600px) {
+  .hero h1 { font-size: clamp(1.9rem, 8.4vw, 2.75rem); }
+  .badge { margin-bottom: 16px; font-size: 0.8rem; }
+  .lead { font-size: 1rem; }
+  .find { flex-wrap: wrap; border-radius: 26px; }
+  .find input { flex-basis: 100%; font-size: 0.95rem; text-overflow: ellipsis; }
+  .find button { flex: 1; }
+  .popular { flex-wrap: nowrap; overflow-x: auto; justify-content: flex-start; scrollbar-width: none; padding-block: 4px; }
+  .popular > * { flex: none; }
+}

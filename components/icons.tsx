@@ -1,6 +1,6 @@
 // Lightweight inline icons (stroke style). No icon library dependency.
 type P = { className?: string };
-const base = "1.6";
+const base = "1.4";
 
 export const IconCalculator = ({ className }: P) => (
   <svg className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={base} strokeLinecap="round" strokeLinejoin="round">

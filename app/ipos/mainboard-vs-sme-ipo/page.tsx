@@ -72,8 +72,8 @@ const COMPARISON: Row[] = [
   },
   {
     feature: "Liquidity after listing",
-    mainboard: "High - large public float, active trading",
-    sme: "Low - thin volumes, wider spreads",
+    mainboard: "High: large public float, active trading",
+    sme: "Low: thin volumes, wider spreads",
   },
   {
     feature: "Risk profile",
@@ -90,7 +90,7 @@ const COMPARISON: Row[] = [
 const FAQS = [
   {
     q: "What is the main difference between mainboard and SME IPO?",
-    a: "A mainboard IPO lists directly on the main board of the NSE and/or BSE and is open to all investors with a small minimum application (about ₹14,000-₹15,000). An SME IPO lists on a dedicated platform (NSE Emerge or BSE SME), carries lighter disclosure requirements, and has a much larger minimum application - typically ₹1-1.5 lakh - because the lot size is deliberately bigger.",
+    a: "A mainboard IPO lists directly on the main board of the NSE and/or BSE and is open to all investors with a small minimum application (about ₹14,000-₹15,000). An SME IPO lists on a dedicated platform (NSE Emerge or BSE SME), carries lighter disclosure requirements, and has a much larger minimum application, typically ₹1-1.5 lakh, because the lot size is deliberately bigger.",
   },
   {
     q: "Is an SME IPO riskier than a mainboard IPO?",
@@ -106,11 +106,11 @@ const FAQS = [
   },
   {
     q: "Do SME IPOs migrate to the mainboard?",
-    a: "They can. After an SME company meets the eligibility criteria - such as minimum market capitalisation, profitability track record and public shareholding norms - it can migrate from the SME platform to the main board of the exchange. Migration is a milestone, not a guarantee, and many SME companies never make the move.",
+    a: "They can. After an SME company meets the eligibility criteria, such as minimum market capitalisation, profitability track record and public shareholding norms, it can migrate from the SME platform to the main board of the exchange. Migration is a milestone, not a guarantee, and many SME companies never make the move.",
   },
   {
     q: "Which gives better returns, mainboard or SME IPO?",
-    a: "Neither is better by default. SME IPOs can post sharp listing gains but also sharper losses, and their illiquidity makes those gains hard to realise. Mainboard IPOs tend to be steadier with more coverage. Returns depend on the specific company's fundamentals, valuation and timing - not on the category label.",
+    a: "Neither is better by default. SME IPOs can post sharp listing gains but also sharper losses, and their illiquidity makes those gains hard to realise. Mainboard IPOs tend to be steadier with more coverage. Returns depend on the specific company's fundamentals, valuation and timing, not on the category label.",
   },
 ];
 
@@ -120,7 +120,7 @@ export default function MainboardVsSmeIpoPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
-    headline: "Mainboard vs SME IPO - Key Differences Explained",
+    headline: "Mainboard vs SME IPO: Key Differences Explained",
     description:
       "A side-by-side comparison of mainboard and SME IPOs in India: listing platform, minimum investment, lot size, compliance, liquidity, risk and who each suits.",
     url: `${site.url}/ipos/mainboard-vs-sme-ipo`,
@@ -184,7 +184,7 @@ export default function MainboardVsSmeIpoPage() {
           {/* Quick answer */}
           <div className="rounded-2xl border border-border bg-surface p-5">
             <p className="text-text font-bold leading-relaxed">
-              The core difference: a mainboard IPO lists a large, fully-scrutinised company on the NSE/BSE main board with a small ~₹15,000 minimum application, while an SME IPO lists a smaller company on NSE Emerge or the BSE SME platform with lighter disclosure and a much bigger minimum of roughly ₹1-1.5 lakh - making SME IPOs higher-risk and aimed at informed investors.
+              The core difference: a mainboard IPO lists a large, fully-scrutinised company on the NSE/BSE main board with a small ~₹15,000 minimum application, while an SME IPO lists a smaller company on NSE Emerge or the BSE SME platform with lighter disclosure and a much bigger minimum of roughly ₹1-1.5 lakh, making SME IPOs higher-risk and aimed at informed investors.
             </p>
           </div>
 
@@ -218,10 +218,10 @@ export default function MainboardVsSmeIpoPage() {
           <div className="rounded-2xl border border-border bg-white p-5">
             <h2 className="font-bold text-text mb-3">What is a Mainboard IPO?</h2>
             <p className="text-sm text-text-muted leading-relaxed">
-              A mainboard IPO is a public offer by a larger, established company that lists directly on the main board of the National Stock Exchange (NSE) and/or the Bombay Stock Exchange (BSE). These are the IPOs you hear about most - banks, manufacturers, consumer brands and large new-age companies. To qualify, issuers must meet stricter size, track-record and public-shareholding thresholds, and the offer document (the RHP) carries full, detailed disclosures that the exchanges review.
+              A mainboard IPO is a public offer by a larger, established company that lists directly on the main board of the National Stock Exchange (NSE) and/or the Bombay Stock Exchange (BSE). These are the IPOs you hear about most, banks, manufacturers, consumer brands and large new-age companies. To qualify, issuers must meet stricter size, track-record and public-shareholding thresholds, and the offer document (the RHP) carries full, detailed disclosures that the exchanges review.
             </p>
             <p className="text-sm text-text-muted leading-relaxed mt-3">
-              Because the public float is large, a mainboard stock usually trades actively from day one with tight bid-ask spreads, so entering and exiting is easy. The minimum application is kept small - typically in the ₹14,000-₹15,000 range - so ordinary retail investors can participate with one lot. Mainboard issues also attract analyst coverage, anchor investors and institutional demand, which adds a layer of scrutiny to the pricing.
+              Because the public float is large, a mainboard stock usually trades actively from day one with tight bid-ask spreads, so entering and exiting is easy. The minimum application is kept small, typically in the ₹14,000-₹15,000 range, so ordinary retail investors can participate with one lot. Mainboard issues also attract analyst coverage, anchor investors and institutional demand, which adds a layer of scrutiny to the pricing.
             </p>
           </div>
 
@@ -229,7 +229,7 @@ export default function MainboardVsSmeIpoPage() {
           <div className="rounded-2xl border border-border bg-white p-5">
             <h2 className="font-bold text-text mb-3">What is an SME IPO?</h2>
             <p className="text-sm text-text-muted leading-relaxed">
-              An SME IPO is a public offer by a small or medium enterprise that lists on a dedicated exchange platform - <strong className="text-text">NSE Emerge</strong> or the <strong className="text-text">BSE SME</strong> platform - rather than the main board. These platforms exist to give smaller, growing businesses access to public capital without the full weight of mainboard requirements. Disclosure and compliance obligations are lighter, and a merchant banker is typically required to act as a market maker for a defined period after listing to support some liquidity.
+              An SME IPO is a public offer by a small or medium enterprise that lists on a dedicated exchange platform, <strong className="text-text">NSE Emerge</strong> or the <strong className="text-text">BSE SME</strong> platform: rather than the main board. These platforms exist to give smaller, growing businesses access to public capital without the full weight of mainboard requirements. Disclosure and compliance obligations are lighter, and a merchant banker is typically required to act as a market maker for a defined period after listing to support some liquidity.
             </p>
             <p className="text-sm text-text-muted leading-relaxed mt-3">
               The defining feature for investors is the ticket size. Lot sizes on SME platforms are set so that a single application usually costs around ₹1 lakh or more. That is deliberate: it steers participation toward investors who can take on higher risk and are expected to research the company themselves. Post-listing, SME stocks tend to trade thinly, so prices can swing hard and selling a position can take time or move the price against you.
@@ -240,7 +240,7 @@ export default function MainboardVsSmeIpoPage() {
           <div className="rounded-2xl border border-border bg-white p-5">
             <h2 className="font-bold text-text mb-3">Which Should You Choose?</h2>
             <p className="text-sm text-text-muted leading-relaxed">
-              The right choice depends on your capital, risk appetite and how much independent research you are willing to do - not on which category is &quot;better&quot;.
+              The right choice depends on your capital, risk appetite and how much independent research you are willing to do, not on which category is &quot;better&quot;.
             </p>
             <div className="grid sm:grid-cols-2 gap-4 mt-4">
               <div className="rounded-xl border border-border bg-bg-alt p-4">
@@ -277,7 +277,7 @@ export default function MainboardVsSmeIpoPage() {
 
           {/* FAQ */}
           <section className="space-y-4">
-            <h2 className="font-display text-xl sm:text-2xl text-ink">Mainboard vs SME IPO - FAQs</h2>
+            <h2 className="font-display text-xl sm:text-2xl text-ink">Mainboard vs SME IPO: FAQs</h2>
             <FaqAccordion items={FAQS} />
           </section>
 

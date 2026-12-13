@@ -5,20 +5,20 @@ import Link from "next/link";
 import FaqAccordion from "@/components/FaqAccordion";
 
 export const metadata: Metadata = {
-  title: { absolute: "RBI Repo Rate Today (2026): 5.75% + History (2010–2026)" },
+  title: { absolute: "RBI Repo Rate Today (2026): 5.75% + History (2010-2026)" },
   description: "Current RBI repo rate is 5.75%. Check complete RBI Monetary Policy Committee (MPC) repo rate history from 2010 to 2026 & home loan EMI / FD impact.",
   keywords: ["rbi repo rate today", "current rbi repo rate 2026", "rbi repo rate history", "rbi mpc decisions"],
   alternates: { canonical: `${site.url}/research/rbi-repo-rate-history` },
   openGraph: {
     locale: "en_IN",
-    title: "RBI Repo Rate History 2010-2026 - All MPC Decisions",
+    title: "RBI Repo Rate History 2010-2026: All MPC Decisions",
     description: "Complete RBI repo rate history from 2010 to 2026. All Monetary Policy Committee (MPC) rate decisions, dates and reasons. Official data from RBI.",
     url: `${site.url}/research/rbi-repo-rate-history`,
     images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: site.name }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "RBI Repo Rate History 2010-2026 - All MPC Decisions",
+    title: "RBI Repo Rate History 2010-2026: All MPC Decisions",
     description: "Complete RBI repo rate history from 2010 to 2026. All Monetary Policy Committee (MPC) rate decisions, dates and reasons. Official data from RBI.",
     images: ["/opengraph-image"],
   },
@@ -28,13 +28,13 @@ const REPO_RATES = [
   { date: "Jun 2025", rate: "5.75%", change: "−0.25%", action: "Cut" },
   { date: "Apr 2025", rate: "6.00%", change: "−0.25%", action: "Cut" },
   { date: "Feb 2025", rate: "6.25%", change: "−0.25%", action: "Cut" },
-  { date: "Feb 2023 - Jan 2025", rate: "6.50%", change: "Held", action: "Hold" },
+  { date: "Feb 2023 to Jan 2025", rate: "6.50%", change: "Held", action: "Hold" },
   { date: "Dec 2022", rate: "6.25%", change: "+0.35%", action: "Hike" },
   { date: "Sep 2022", rate: "5.90%", change: "+0.50%", action: "Hike" },
   { date: "Aug 2022", rate: "5.40%", change: "+0.50%", action: "Hike" },
   { date: "Jun 2022", rate: "4.90%", change: "+0.50%", action: "Hike" },
   { date: "May 2022", rate: "4.40%", change: "+0.40%", action: "Hike" },
-  { date: "May 2020 - Apr 2022", rate: "4.00%", change: "Held", action: "Hold" },
+  { date: "May 2020 to Apr 2022", rate: "4.00%", change: "Held", action: "Hold" },
   { date: "Mar 2020 (emergency)", rate: "4.40%", change: "−0.75%", action: "Cut" },
   { date: "Feb 2020", rate: "5.15%", change: "Held", action: "Hold" },
   { date: "Oct 2019", rate: "5.15%", change: "−0.25%", action: "Cut" },
@@ -42,29 +42,29 @@ const REPO_RATES = [
   { date: "Jun 2019", rate: "5.75%", change: "−0.25%", action: "Cut" },
   { date: "Apr 2019", rate: "6.00%", change: "−0.25%", action: "Cut" },
   { date: "Feb 2019", rate: "6.25%", change: "−0.25%", action: "Cut" },
-  { date: "Jun 2018 - Jan 2019", rate: "6.50%", change: "Held/Hiked", action: "Hike" },
+  { date: "Jun 2018 to Jan 2019", rate: "6.50%", change: "Held/Hiked", action: "Hike" },
   { date: "Jun 2018", rate: "6.25%", change: "+0.25%", action: "Hike" },
-  { date: "Aug 2017 - May 2018", rate: "6.00%", change: "Held", action: "Hold" },
+  { date: "Aug 2017 to May 2018", rate: "6.00%", change: "Held", action: "Hold" },
   { date: "Aug 2017", rate: "6.00%", change: "−0.25%", action: "Cut" },
-  { date: "Oct 2016 - Jun 2017", rate: "6.25%", change: "Held", action: "Hold" },
+  { date: "Oct 2016 to Jun 2017", rate: "6.25%", change: "Held", action: "Hold" },
   { date: "Oct 2016", rate: "6.25%", change: "−0.25%", action: "Cut" },
-  { date: "Apr 2016 - Sep 2016", rate: "6.50%", change: "Held", action: "Hold" },
+  { date: "Apr 2016 to Sep 2016", rate: "6.50%", change: "Held", action: "Hold" },
   { date: "Apr 2016", rate: "6.50%", change: "−0.25%", action: "Cut" },
-  { date: "Sep 2015 - Mar 2016", rate: "6.75%", change: "Held", action: "Hold" },
+  { date: "Sep 2015 to Mar 2016", rate: "6.75%", change: "Held", action: "Hold" },
   { date: "Sep 2015", rate: "6.75%", change: "−0.50%", action: "Cut" },
   { date: "Jun 2015", rate: "7.25%", change: "−0.25%", action: "Cut" },
   { date: "Mar 2015", rate: "7.50%", change: "−0.25%", action: "Cut" },
   { date: "Jan 2015", rate: "7.75%", change: "−0.25%", action: "Cut" },
-  { date: "Jan 2014 - Dec 2014", rate: "8.00%", change: "Held/Hiked", action: "Hold" },
+  { date: "Jan 2014 to Dec 2014", rate: "8.00%", change: "Held/Hiked", action: "Hold" },
   { date: "Jan 2014", rate: "8.00%", change: "+0.25%", action: "Hike" },
   { date: "Oct 2013", rate: "7.75%", change: "+0.25%", action: "Hike" },
-  { date: "Mar 2012 - Sep 2013", rate: "7.25-8.00%", change: "Various", action: "Various" },
+  { date: "Mar 2012 to Sep 2013", rate: "7.25-8.00%", change: "Various", action: "Various" },
 ];
 
 const REPO_FAQS = [
   {
     q: "What is the current RBI repo rate in November 2026?",
-    a: "The RBI repo rate stands at 5.75%, following three consecutive 0.25% rate cuts in February, April, and June 2025 from the 2023–25 peak of 6.50%.",
+    a: "The RBI repo rate stands at 5.75%, following three consecutive 0.25% rate cuts in February, April, and June 2025 from the 2023-25 peak of 6.50%.",
   },
   {
     q: "How does an RBI repo rate cut affect my home loan EMI and FD rates?",
@@ -72,14 +72,14 @@ const REPO_FAQS = [
   },
   {
     q: "What was the lowest and highest RBI repo rate between 2012 and 2026?",
-    a: "During this period, the repo rate peaked at 8.00% (2012–2014) and hit a pandemic-era low of 4.00% between May 2020 and April 2022.",
+    a: "During this period, the repo rate peaked at 8.00% (2012-2014) and hit a pandemic-era low of 4.00% between May 2020 and April 2022.",
   },
 ];
 
 export default function RbiRepoRateHistoryPage() {
   const schema = graph([
     article(
-      "RBI Repo Rate Today (2026): 5.75% + Full History (2010–2026)",
+      "RBI Repo Rate Today (2026): 5.75% + Full History (2010-2026)",
       "Complete RBI Monetary Policy Committee (MPC) repo rate history from 2010 to 2026.",
       "2026-11-25"
     ),
@@ -99,7 +99,7 @@ export default function RbiRepoRateHistoryPage() {
       </div>
 
       <h1 className="font-display text-3xl sm:text-4xl text-ink mt-4">RBI Repo Rate History (2010-2026)</h1>
-      <p className="mt-3 text-ink-soft">All Reserve Bank of India Monetary Policy Committee (MPC) rate decisions. The repo rate is the rate at which RBI lends to commercial banks - it drives home loan, car loan and FD rates across India.</p>
+      <p className="mt-3 text-ink-soft">All Reserve Bank of India Monetary Policy Committee (MPC) rate decisions. The repo rate is the rate at which RBI lends to commercial banks, it drives home loan, car loan and FD rates across India.</p>
       <p className="mt-1 text-xs text-ink-faint">Source: Reserve Bank of India (rbi.org.in) · Last updated: September 2026</p>
 
       {/* Current rate */}
@@ -114,7 +114,7 @@ export default function RbiRepoRateHistoryPage() {
         {[
           { label: "Current rate", value: "5.75%", sub: "As of June 2025" },
           { label: "Recent peak (2023-25)", value: "6.50%", sub: "Held for ~2 years" },
-          { label: "COVID-era low", value: "4.00%", sub: "May 2020 - Apr 2022" },
+          { label: "COVID-era low", value: "4.00%", sub: "May 2020 to Apr 2022" },
         ].map((s) => (
           <div key={s.label} className="rounded-xl border border-line bg-card p-4 text-center">
             <p className="font-display text-2xl text-ink">{s.value}</p>
@@ -128,10 +128,10 @@ export default function RbiRepoRateHistoryPage() {
       <div className="mt-8 rounded-xl bg-paper-2 border border-line p-5 text-sm">
         <p className="font-semibold text-ink mb-2">Why the repo rate matters to you</p>
         <ul className="space-y-1.5 text-ink-soft">
-          <li>📉 <strong>Rate cut</strong> → banks lower home loan, car loan EMIs within weeks</li>
-          <li>📈 <strong>Rate hike</strong> → floating rate EMIs increase; FD rates typically rise</li>
-          <li>💰 <strong>FD rates</strong> are loosely linked - banks raise/lower FD rates in the same direction</li>
-          <li>🏠 <strong>Home loans</strong>: most modern home loans are EBLR (external benchmark linked) - repo rate changes flow through directly, usually within one billing cycle</li>
+          <li><strong>Rate cut</strong> → banks lower home loan, car loan EMIs within weeks</li>
+          <li><strong>Rate hike</strong> → floating rate EMIs increase; FD rates typically rise</li>
+          <li><strong>FD rates</strong> are loosely linked: banks raise/lower FD rates in the same direction</li>
+          <li><strong>Home loans</strong>: most modern home loans are EBLR (external benchmark linked), repo rate changes flow through directly, usually within one billing cycle</li>
         </ul>
       </div>
 

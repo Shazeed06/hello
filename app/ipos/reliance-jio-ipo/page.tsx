@@ -43,7 +43,7 @@ const IPO_DETAILS = [
   { label: "Company", value: "Jio Platforms Limited (Reliance Industries subsidiary)" },
   { label: "Current Status", value: "Upcoming / Awaited (Official RHP & dates not yet declared)" },
   { label: "Price Band", value: "TBA (announced in RHP ~5 days before open)" },
-  { label: "Lot Size & Min. Bid", value: "TBA (SEBI mainboard retail lot target ~₹14,000–₹15,000)" },
+  { label: "Lot Size & Min. Bid", value: "TBA (SEBI mainboard retail lot target ~₹14,000 to ₹15,000)" },
   { label: "Issue Size", value: "Awaits SEBI RHP / DRHP disclosure" },
   { label: "IPO Open / Close Dates", value: "Not yet announced by company or exchanges" },
   { label: "Listing Exchanges", value: "Expected BSE & NSE (Mainboard)" },
@@ -76,7 +76,7 @@ const FAQS = [
   },
   {
     q: "Will existing Reliance Industries (RIL) shareholders get a separate reservation quota?",
-    a: "Companies with listed parent entities sometimes include a Shareholder Reservation Category in the DRHP/RHP. Whether an RIL shareholder quota applies—and the exact cut-off record date—will only be confirmed when the formal offer document is published.",
+    a: "Companies with listed parent entities sometimes include a Shareholder Reservation Category in the DRHP/RHP. Whether an RIL shareholder quota applies, and the exact cut-off record date, will only be confirmed when the formal offer document is published.",
   },
   {
     q: "How can retail investors prepare and apply when it opens?",
@@ -94,7 +94,7 @@ export default function RelianceJioIpoPage() {
     "@type": "Article",
     headline: "Reliance Jio IPO: Expected Dates, Valuation & Pipeline Guide",
     description:
-      "Educational overview of the awaited Reliance Jio Platforms IPO — regulatory filing stages, business segments, risks, and how retail allotment works in India.",
+      "Educational overview of the awaited Reliance Jio Platforms IPO, regulatory filing stages, business segments, risks, and how retail allotment works in India.",
     url: `${site.url}/ipos/reliance-jio-ipo`,
     author: { "@type": "Person", name: site.author.fullName },
     publisher: { "@type": "Organization", name: site.name, url: site.url },
@@ -156,7 +156,7 @@ export default function RelianceJioIpoPage() {
 
       <div className="container-main py-10 sm:py-14 space-y-12">
         <section className="rounded-2xl border border-border bg-surface p-5">
-          <h2 className="text-base font-bold text-text mb-2">Reliance Jio IPO — Quick Summary</h2>
+          <h2 className="text-base font-bold text-text mb-2">Reliance Jio IPO: Quick Summary</h2>
           <p className="text-sm text-text-muted leading-relaxed">
             As of <strong className="text-text">{LAST_UPDATED}</strong>, Reliance Jio Platforms has{" "}
             <strong className="text-text">not yet announced confirmed IPO open/close dates or a final price band</strong>.
