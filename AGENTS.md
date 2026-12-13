@@ -23,6 +23,7 @@ This folder is a redesign **mockup** of https://coinmind.in/. The goal is to com
 | Homepage | `index.html` | `/` |
 | Calculator | `sip-calculator.html` | `/calculators/sip` |
 | Blog guide | `blog.html` | `/blog/sip-to-become-crorepati` |
+| Glossary list | `glossary.html` | `/glossary` |
 | Glossary term | `glossary-term.html` | `/glossary/sip` |
 | In-hand salary | `in-hand-salary.html` | `/in-hand-salary/10-lpa` |
 | Gold rate by city | `gold-rate.html` | `/gold-rate/mumbai` |
