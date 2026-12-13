@@ -1,16 +1,24 @@
-# Coinmind mockup
+# CoinMind
 
-Sample redesign mockup. This is not the live website; forms and some links do not work.
+The redesigned site for [coinmind.in](https://coinmind.in/): finance calculators, guides, glossary and tools.
+Built with Next.js 16, React 19 and Tailwind CSS 4, deployed to Cloudflare with OpenNext.
 
-One sample page for each page type. Start at `index.html`; `AGENTS.md` lists them all.
+## Run it
 
-To view it, run `python -m http.server 8000` in this folder and open http://localhost:8000/. Opening the files by double-click will not run all the scripts. An internet connection is needed for fonts and animation.
+```
+npm install
+npm run dev
+```
 
-## Continue with an AI assistant
+## Build
 
-Open this folder in Claude Code, Codex or Antigravity and say: "Read AGENTS.md first, then build the next page from PAGES.md."
+```
+npm run build:next   # Next.js build only
+npm run build        # Next.js build plus the Cloudflare worker
+npm run deploy:cf    # deploy
+```
 
-- `DESIGN.md`: colours, fonts, components
-- `theme.css`, `blog.css`, `pages.css`: shared styles
-- `blog-template.html`: blank guide page
-- `PAGES.md`: all live pages, with the finished ones ticked
+Build with the clock set to UTC (the `TZ=UTC` environment variable). Blog dates in the structured data
+are worked out from the machine's time zone.
+
+Settings the site reads are listed in `.env.example`. Never commit real keys.

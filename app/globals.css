@@ -1,0 +1,810 @@
+@import "tailwindcss";
+
+/* Ensure dark: variant only applies when .dark class is explicitly present,
+   preventing system OS dark-mode from breaking light-themed pages. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Theme "Coin": white, near-black, one gold accent, Onest. */
+@theme {
+  --color-bg: #ffffff;
+  --color-bg-alt: #f5f4f1;
+  --color-bg-invert: #0e0e10;
+  --color-bg-invert-end: #0e0e10;
+  --color-text: #0e0e10;
+  --color-text-muted: #5b5b64;
+  --color-border: #e7e5e0;
+  --color-brand: #8a5c00;
+  --color-accent: #8a5c00;
+  --color-ink: #0e0e10;
+  --color-ink-soft: #5b5b64;
+  --color-ink-faint: #6b6b73;
+  --color-ink-muted: #5b5b64;
+  --color-line: #e7e5e0;
+  --color-line-strong: #cfccc4;
+  --color-card: #ffffff;
+  --color-paper: #ffffff;
+  --color-paper-2: #f5f4f1;
+  --color-gold: #f4b21b;
+  --color-gold-soft: #fdf1d3;
+  --color-gold-ink: #8a5c00;
+  --color-forest: #8a5c00;
+  --color-forest-soft: #fdf1d3;
+  --color-brass: #8a5c00;
+  --color-brass-soft: #fdf1d3;
+  --color-blue: #8a5c00;
+  --color-blue-soft: #f5f4f1;
+  --color-amber: #8a5c00;
+  --color-amber-soft: #fdf1d3;
+  --color-purple: #8a5c00;
+  --color-purple-soft: #f5f4f1;
+  --color-sky: #8a5c00;
+  --color-sky-soft: #f5f4f1;
+  --color-berry: #8a5c00;
+  --color-berry-soft: #f5f4f1;
+  --color-forest-deep: #6f4a00;
+  --color-sky-50: #faf9f6;
+  --color-sky-100: #f5f4f1;
+  --color-sky-200: #e7e5e0;
+  --color-sky-300: #f8cf6a;
+  --color-sky-400: #f4b21b;
+  --color-sky-500: #d99a0b;
+  --color-sky-600: #8a5c00;
+  --color-sky-700: #6f4a00;
+  --color-sky-800: #2b2b30;
+  --color-sky-900: #0e0e10;
+  --color-sky-950: #0e0e10;
+  --color-blue-50: #faf9f6;
+  --color-blue-100: #f5f4f1;
+  --color-blue-200: #e7e5e0;
+  --color-blue-300: #f8cf6a;
+  --color-blue-400: #f4b21b;
+  --color-blue-500: #d99a0b;
+  --color-blue-600: #8a5c00;
+  --color-blue-700: #6f4a00;
+  --color-blue-800: #2b2b30;
+  --color-blue-900: #0e0e10;
+  --color-blue-950: #0e0e10;
+  --color-cyan-50: #faf9f6;
+  --color-cyan-100: #f5f4f1;
+  --color-cyan-200: #e7e5e0;
+  --color-cyan-300: #f8cf6a;
+  --color-cyan-400: #f4b21b;
+  --color-cyan-500: #d99a0b;
+  --color-cyan-600: #8a5c00;
+  --color-cyan-700: #6f4a00;
+  --color-cyan-800: #2b2b30;
+  --color-cyan-900: #0e0e10;
+  --color-cyan-950: #0e0e10;
+  --color-indigo-50: #faf9f6;
+  --color-indigo-100: #f5f4f1;
+  --color-indigo-200: #e7e5e0;
+  --color-indigo-300: #f8cf6a;
+  --color-indigo-400: #f4b21b;
+  --color-indigo-500: #d99a0b;
+  --color-indigo-600: #8a5c00;
+  --color-indigo-700: #6f4a00;
+  --color-indigo-800: #2b2b30;
+  --color-indigo-900: #0e0e10;
+  --color-indigo-950: #0e0e10;
+  --color-violet-50: #faf9f6;
+  --color-violet-100: #f5f4f1;
+  --color-violet-200: #e7e5e0;
+  --color-violet-300: #d6d3cc;
+  --color-violet-400: #8b8b93;
+  --color-violet-500: #6b6b73;
+  --color-violet-600: #4c4c54;
+  --color-violet-700: #35353c;
+  --color-violet-800: #222228;
+  --color-violet-900: #0e0e10;
+  --color-violet-950: #0e0e10;
+  --color-slate-50: #faf9f6;
+  --color-slate-100: #f5f4f1;
+  --color-slate-200: #e7e5e0;
+  --color-slate-300: #d6d3cc;
+  --color-slate-400: #8b8b93;
+  --color-slate-500: #6b6b73;
+  --color-slate-600: #4c4c54;
+  --color-slate-700: #35353c;
+  --color-slate-800: #222228;
+  --color-slate-900: #0e0e10;
+  --color-slate-950: #0e0e10;
+  --color-gray-50: #faf9f6;
+  --color-gray-100: #f5f4f1;
+  --color-gray-200: #e7e5e0;
+  --color-gray-300: #d6d3cc;
+  --color-gray-400: #8b8b93;
+  --color-gray-500: #6b6b73;
+  --color-gray-600: #4c4c54;
+  --color-gray-700: #35353c;
+  --color-gray-800: #222228;
+  --color-gray-900: #0e0e10;
+  --color-gray-950: #0e0e10;
+
+  --shadow-card: none;
+  --shadow-card-lift: 0 14px 32px rgba(14, 14, 16, 0.08);
+  --shadow-overlay: 0 4px 12px rgba(14, 14, 16, 0.08), 0 16px 40px rgba(14, 14, 16, 0.16);
+
+  --font-display: var(--font-onest), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-sans: var(--font-onest), ui-sans-serif, system-ui, -apple-system, sans-serif;
+
+  --radius-card: 20px;
+  --radius-input: 12px;
+  --radius-pill: 999px;
+}
+
+:root {
+  --background: var(--color-bg);
+  --foreground: var(--color-text);
+
+  /* One spacing scale for card and panel interiors, so the same visual role is
+     not p-4 on /tools, p-5 on /calculators and p-6 on /glossary. */
+  --space-card: 1.25rem;      /* 20px: grid cards */
+  --space-panel: 1.5rem;      /* 24px: full-width panels from sm up */
+  --space-stack: 1rem;        /* 16px: gap between a card's body and its footer */
+}
+
+* { border-color: var(--color-border); }
+
+/* Sticky header is ~70px tall; offset anchor jumps so in-page targets (FAQs,
+   section links) are not hidden underneath it. Smooth scroll is gated on
+   prefers-reduced-motion so it respects users who ask for less motion. */
+html { scroll-padding-top: 80px; }
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  font-feature-settings: "kern", "liga", "cv05";
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: clip;
+}
+
+/* ---------------------------------------------------------------------------
+   Type scale.
+
+   The site previously ran two heading systems side by side: the .h1/.h2/.h3
+   utility classes at weight 700/700/600, and inline `font-display ... font-600`
+   at weight 600. So an h1 was 700 on ten pages and 600 on forty-seven, which is
+   what made the weights look uneven from page to page.
+
+   Now there is one rule. Every heading takes its family, weight, tracking and
+   leading from its own element selector below, so the level of the heading is
+   what decides how it looks, not which utility a page happened to use.
+   Descending weight (800 / 700 / 600 / 600) keeps the hierarchy readable at a
+   glance, and the display face carries all of them.
+--------------------------------------------------------------------------- */
+h1, h2, h3, h4, .display, .h1, .h2, .h3 {
+  font-family: var(--font-display);
+  color: var(--color-text);
+  text-wrap: balance;
+}
+
+h1, .display, .h1 {
+  font-size: clamp(2.25rem, 5vw, 3.5rem);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.045em;
+}
+
+h2, .h2 {
+  font-size: clamp(1.625rem, 3.2vw, 2.25rem);
+  font-weight: 700;
+  line-height: 1.18;
+  letter-spacing: -0.035em;
+}
+
+h3, .h3 {
+  font-size: clamp(1.1875rem, 1.8vw, 1.375rem);
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.012em;
+}
+
+h4 {
+  font-size: 1.0625rem;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: -0.008em;
+}
+
+/* Article and news headlines run far longer than a landing-page h1, so they get
+   their own step: still the heaviest thing on the page and clearly above h2,
+   but short of the full 56px, which a two-line title would overwhelm. */
+.h1-article {
+  font-size: clamp(2rem, 4.2vw, 3rem);
+  font-weight: 800;
+  line-height: 1.14;
+  letter-spacing: -0.024em;
+}
+
+.body { font-size: 1rem; font-weight: 400; line-height: 1.65; }
+.small { font-size: 0.875rem; font-weight: 400; line-height: 1.5; }
+.eyebrow { font-size: 0.75rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; }
+
+/* Long-form copy reads better slightly larger with a measure cap. */
+.article-body p, .prose p { font-size: 1.0625rem; line-height: 1.75; }
+
+/* in the components layer so that pt-* / pb-* on a section can tighten it */
+@layer components { .section-pad { padding-top: clamp(3rem, 6vw, 6rem); padding-bottom: clamp(3rem, 6vw, 6rem); } }
+.container-main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-inline: clamp(1rem, 4vw, 1.5rem);
+}
+.prose-container { max-width: 100%; width: 100%; }
+
+/* Long-form review bodies rendered by <ArticleMarkdown/> on the AI tool pages,
+   which use the ink/forest palette rather than the blog's <Prose> wrapper. */
+.article-body h2 {
+  font-family: var(--font-display, inherit);
+  font-size: 1.5rem; font-weight: 600; line-height: 1.25;
+  color: var(--color-ink); margin-top: 2.5rem; margin-bottom: 0.75rem;
+}
+.article-body h3 {
+  font-size: 1.125rem; font-weight: 600; line-height: 1.35;
+  color: var(--color-ink); margin-top: 1.75rem; margin-bottom: 0.5rem;
+}
+.article-body p { color: var(--color-ink-soft); line-height: 1.7; margin-bottom: 1rem; }
+.article-body ul, .article-body ol {
+  color: var(--color-ink-soft); line-height: 1.7;
+  margin: 0 0 1rem 0; padding-left: 1.25rem;
+}
+.article-body ul { list-style: disc; }
+.article-body ol { list-style: decimal; }
+.article-body li { margin-bottom: 0.375rem; }
+/* Tables here and in <DataTable/> are the same visual role, so they get the
+   same frame: one outer rounded border, a tinted header row, and hairlines
+   between rows rather than a full grid of boxes.
+
+   The frame hangs off `.table-scroll`, the wrapper <ArticleMarkdown/> puts round
+   every table, and NOT off `.article-body`, because that component is also
+   rendered outside an .article-body container (HubPage does this). Scoping the
+   scroll wrapper to .article-body would leave those tables with no horizontal
+   overflow and push the page sideways on a phone. */
+.table-scroll {
+  max-width: 100%;
+  margin: 1.5rem 0;
+  overflow-x: auto;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-card);
+}
+:is(.article-body, .table-scroll) table {
+  width: 100%; border-collapse: collapse; font-size: 0.9rem;
+}
+.table-scroll table { margin: 0; }
+.article-body table { margin: 1.5rem 0; }
+:is(.article-body, .table-scroll) :is(th, td) {
+  padding: 0.75rem; text-align: left; vertical-align: top;
+}
+:is(.article-body, .table-scroll) th {
+  background: var(--color-bg-alt); color: var(--color-ink); font-weight: 600;
+  border-bottom: 1px solid var(--color-line);
+}
+:is(.article-body, .table-scroll) td {
+  color: var(--color-ink-soft); border-top: 1px solid var(--color-line);
+}
+:is(.article-body, .table-scroll) tbody tr:first-child td { border-top: 0; }
+
+/* ---------------------------------------------------------------------------
+   Card.
+
+   Hover used to move the card and recolour its border but leave the shadow
+   flat, so the card lifted without casting anything: it read as a glitch rather
+   than elevation. Shadow is now part of the same transition, and there is an
+   active state so a click has a visible bottom.
+--------------------------------------------------------------------------- */
+.card {
+  background: var(--color-bg);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  transition: transform 150ms ease, border-color 150ms ease, box-shadow 150ms ease;
+}
+.card:hover {
+  transform: translateY(-2px);
+  border-color: var(--color-brand);
+  box-shadow: var(--shadow-card-lift);
+}
+.card:active {
+  transform: translateY(0);
+  box-shadow: var(--shadow-card);
+}
+.card-h-full { display: flex; flex-direction: column; height: 100%; }
+.card-h-full .card-body { flex: 1; }
+.card-h-full .card-footer { margin-top: auto; }
+
+.underline-stroke { position: relative; display: inline-block; }
+.underline-stroke::after {
+  content: ""; position: absolute; bottom: -4px; left: 0; width: 100%; height: 10px;
+  background: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 12' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M2 9C40 3 120 3 198 8' stroke='%23f4b21b' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat;
+  background-size: 100% 100%;
+}
+
+@keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+.animate-float { animation: float 6s ease-in-out infinite; }
+
+/* ---------------------------------------------------------------------------
+   Shared component classes.
+
+   These live in @layer components so a page can still override any single
+   property with a utility. They exist so the recurring roles (a bordered
+   panel, a tag, a button) have one definition instead of being re-typed with
+   slightly different padding and radius in each component.
+--------------------------------------------------------------------------- */
+@layer components {
+  /* A card's footer row. Bare `.card-footer` elements previously had no top
+     spacing at all, so in a short card the call to action sat flush against the
+     description while in a tall one `margin-top: auto` opened a large gap. */
+  .card-footer { padding-top: var(--space-stack); }
+
+  /* Bordered surface for asides and callouts: the author box, the affiliate
+     block, the consent bar, the disclaimer. All four were rounded-2xl (16px)
+     while the cards beside them were 12px. */
+  .panel {
+    border: 1px solid var(--color-line);
+    border-radius: var(--radius-card);
+    background: var(--color-bg);
+  }
+
+  /* Static tag. Interactive filter chips are a different role and stay in
+     FilterBar; this is the non-clickable label used by Pill and CardBadge. */
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.375rem;
+    white-space: nowrap;
+    border-radius: var(--radius-pill);
+    padding: 0.25rem 0.75rem;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    border: 1px solid transparent;
+    border-radius: var(--radius-pill);
+    padding: 0.625rem 1.25rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    line-height: 1.25;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease, transform 100ms ease;
+  }
+  .btn:active { transform: translateY(1px); }
+
+  .btn-accent { background: var(--color-accent); color: #fff; }
+  .btn-accent:hover { background: var(--color-forest-deep); }
+
+  .btn-outline {
+    background: var(--color-bg);
+    color: var(--color-text);
+    border-color: var(--color-line-strong);
+  }
+  .btn-outline:hover { border-color: var(--color-accent); color: var(--color-accent); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float { animation: none; }
+  .card, .btn { transition: none; }
+  .card:hover, .card:active, .btn:active { transform: none; }
+}
+
+.bg-gradient-invert { background: linear-gradient(135deg, var(--color-bg-invert), var(--color-bg-invert-end)); }
+
+/* ---------------------------------------------------------------------------
+   Article sidebar.
+
+   From the `lg` breakpoint up, the sidebar sticks beside the article so the
+   calculator and table of contents stay in view while reading. When the
+   sidebar is taller than the viewport (calculator + TOC + related + newsletter)
+   it scrolls within itself, so nothing is pinned out of reach. A thin, quiet
+   scrollbar keeps the premium feel. Arbitrary Tailwind values (max-h-[calc(...)])
+   were not being generated by the dev build, so the rule lives here instead.
+--------------------------------------------------------------------------- */
+@media (min-width: 1024px) {
+  .article-sidebar {
+    position: sticky;
+    top: 6rem;
+    max-height: calc(100dvh - 7rem);
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding-right: 0.375rem;
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-line-strong) transparent;
+  }
+  .article-sidebar::-webkit-scrollbar { width: 6px; }
+  .article-sidebar::-webkit-scrollbar-thumb {
+    background: var(--color-line-strong);
+    border-radius: 999px;
+  }
+  .article-sidebar::-webkit-scrollbar-track { background: transparent; }
+}
+
+input[type="range"] { -webkit-appearance: none; appearance: none; width: 100%; height: 4px; border-radius: 999px; background: var(--color-border); outline: none; }
+input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; width: 18px; height: 18px; border-radius: 50%; background: var(--color-brand); border: 3px solid #fff; box-shadow: 0 1px 4px rgba(14, 14, 16, 0.25); cursor: pointer; }
+input[type="range"]::-moz-range-thumb { width: 18px; height: 18px; border-radius: 50%; background: var(--color-brand); border: 3px solid #fff; cursor: pointer; }
+
+::selection { background: var(--color-brand); color: #fff; }
+
+/* ---------------------------------------------------------------------------
+   Keyboard focus.
+
+   This rule used to also set `border-radius: 4px`. It is unlayered, so it beat
+   every Tailwind utility in the utilities layer: tabbing to a pill, a card or
+   the primary button snapped its corners from 999px / 12px / 8px down to 4px,
+   and the element visibly changed shape under the ring. The radius declaration
+   is gone; browsers already draw an outline that follows the element's own
+   corners, so the ring now traces whatever shape the element actually has.
+
+   `:focus:not(:focus-visible)` clears the ring for mouse users on elements that
+   opt into `focus:` styling of their own, which keeps the two conventions in
+   the codebase from stacking two rings on one input.
+--------------------------------------------------------------------------- */
+:focus-visible {
+  outline: 2px solid var(--color-brand);
+  outline-offset: 2px;
+}
+:focus:not(:focus-visible) { outline: none; }
+
+/* ---------------------------------------------------------------------------
+   Print / Save as PDF
+   Hides chrome (nav, footer, ads, share buttons, cookie banner) and
+   reformats the calculator result into a clean branded PDF.
+--------------------------------------------------------------------------- */
+@media print {
+  /* Hide everything that isn't content */
+  header, footer, nav,
+  [data-noprint], .print\:hidden,
+  #cookie-banner, #adsense-slot,
+  [class*="AdSense"], [class*="affiliate"],
+  .gtm-noscript {
+    display: none !important;
+  }
+
+  /* Page setup */
+  @page {
+    margin: 20mm 15mm;
+    size: A4 portrait;
+  }
+
+  body {
+    background: #fff !important;
+    color: #111 !important;
+    font-size: 11pt;
+    line-height: 1.5;
+  }
+
+  /* Print header - CoinMind branding */
+  body::before {
+    content: "CoinMind  ·  coinmind.in  ·  " attr(data-print-url);
+    display: block;
+    font-size: 9pt;
+    color: #555;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 6pt;
+    margin-bottom: 16pt;
+  }
+
+  /* Print footer - disclaimer */
+  body::after {
+    content: "This report is for informational purposes only and does not constitute financial advice. Verify all figures with a certified financial planner. © CoinMind";
+    display: block;
+    font-size: 8pt;
+    color: #888;
+    border-top: 1px solid #ddd;
+    padding-top: 6pt;
+    margin-top: 16pt;
+  }
+
+  /* Keep cards visible but without shadows/borders */
+  .rounded-2xl, .rounded-xl, [class*="rounded"] {
+    border-radius: 4pt !important;
+    box-shadow: none !important;
+  }
+
+  /* Force content to not break across pages mid-section */
+  section, .space-y-6 > *, details {
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  h1, h2, h3 {
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+
+  /* Ensure links show their href */
+  a[href]::after {
+    content: none; /* suppress - too noisy for a calc report */
+  }
+
+  /* Full width - no sidebar layout */
+  .grid, [class*="lg\:grid-cols"] {
+    display: block !important;
+  }
+
+  /* Inputs and sliders hidden - show only results */
+  input[type="range"] {
+    display: none !important;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   Bleep-style blog article
+   ---------------------------------------------------------------------------
+   Every blog post (app/blog/[slug]) renders inside .bleep-article. It mirrors
+   the bleepsleep.com article look the site owner asked for: a pale-blue page,
+   one wide centred reading column (no sidebar), a big medium-weight centred
+   title, left-aligned near-black body copy and black underlined links. These
+   rules out-specify the generic <Prose> utility string (two classes beat one),
+   so the Prose component itself stays untouched for its other callers.
+   -------------------------------------------------------------------------- */
+.bleep-article {
+  background: #ffffff; /* Bleep pale-blue page */
+}
+/* Hero title: medium weight + black, the airy Bleep headline. The site's global
+   h1 is an unlayered element rule (weight 800), which out-ranks Tailwind
+   utilities, so the Bleep look is set here with a more specific (and still
+   unlayered) selector rather than classes on the element. */
+.bleep-article h1 {
+  color: var(--color-ink);
+  font-size: clamp(2rem, 1rem + 3vw, 3.4rem);
+  line-height: 1.08;
+  letter-spacing: -0.04em;
+}
+/* Section headings sit a touch lighter than the global 700/600 for the Bleep feel. */
+.bleep-article h2,
+.bleep-article h3 {
+  font-weight: 600;
+}
+/* Body copy: near-black, left-aligned (the global default justifies). */
+.bleep-article .prose-container p,
+.bleep-article .prose-container li {
+  color: #1b1b1b;
+  text-align: left;
+}
+/* Section headings: black, left, slightly tighter — the Bleep DM Sans feel. */
+.bleep-article .prose-container h2,
+.bleep-article .prose-container h3 {
+  color: #111111;
+  text-align: left;
+  letter-spacing: -0.01em;
+}
+/* Links: black + black underline, exactly like the reference article. */
+.bleep-article .prose-container a:not([class*="bg-"]) {
+  color: #111111;
+  text-decoration-color: #111111;
+}
+.bleep-article .prose-container a:not([class*="bg-"]):hover {
+  color: #000000;
+  text-decoration-color: #000000;
+}
+/* The Key Takeaways callout fill (forest-soft) equals the page tint, so it
+   would vanish — give it a white sheet that pops on the pale-blue page. */
+.bleep-article .takeaways {
+  background: var(--color-gold-soft);
+}
+/* end bleep-article */
+
+/* ---------- compact FAQ ---------- */
+.fq details { border-bottom: 1px solid var(--color-line); }
+.fq details:first-child { border-top: 1px solid var(--color-line); }
+.fq summary { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 14px 0; font-size: 0.98rem; font-weight: 600; line-height: 1.45; cursor: pointer; list-style: none; }
+.fq summary::-webkit-details-marker { display: none; }
+.fq summary::after { content: "+"; flex: none; width: 24px; height: 24px; border-radius: 50%; background: var(--color-paper-2); display: grid; place-items: center; line-height: 1; transition: rotate 0.3s ease, background-color 0.2s; }
+.fq details[open] > summary::after { background: var(--color-gold); rotate: 45deg; }
+.fq .fq-a { padding-bottom: 14px; font-size: 0.96rem; line-height: 1.65; color: var(--color-ink-soft); text-align: left; }
+.fq .fq-a p { margin: 0; font-size: inherit; line-height: inherit; color: inherit; text-align: left; hyphens: none; }
+.fq .fq-a p + p, .fq .fq-a ul, .fq .fq-a ol { margin-top: 0.5rem; }
+.fq .fq-a a { text-decoration: underline; text-decoration-color: var(--color-gold); text-underline-offset: 3px; }
+.fq.two { position: relative; display: flow-root; }
+.fq.two details { width: 46%; }
+.fq.two summary::after { content: "\2192"; }
+.fq.two details[open] > summary { color: var(--color-gold-ink); }
+.fq.two details[open] > summary::after { rotate: none; }
+.fq.two .fq-a { position: absolute; top: 0; left: 52%; width: 48%; background: var(--color-paper-2); border-radius: var(--radius-card); padding: 24px 28px; color: var(--color-ink); }
+
+/* ---------- calmer boxes: hairlines instead of card walls ---------- */
+main :is(div, section, article, aside, li).rounded-2xl.border:is(.bg-card, .bg-white):not(:has(input, select, textarea, canvas, iframe, table, details)) {
+  border-width: 1px 0 0; border-radius: 0; background: transparent; box-shadow: none; padding-inline: 0;
+}
+main a.rounded-2xl.border:is(.bg-card, .bg-white) {
+  border-width: 0 0 1px; border-radius: 0; box-shadow: none; padding-inline: 0.25rem;
+}
+main a.rounded-2xl.border:is(.bg-card, .bg-white):hover { border-color: var(--color-ink); }
+.card { border-width: 0 0 1px; border-radius: 0; padding-inline: 0.25rem; }
+.card:hover { transform: none; border-color: var(--color-ink); box-shadow: none; }
+
+/* dark buttons stay near-black; gold is for highlights */
+:is(.bg-brand, .bg-accent, .bg-forest, .bg-blue, .bg-sky, .bg-purple).text-white { background-color: var(--color-ink); }
+.btn-accent { background: var(--color-ink); }
+.btn-accent:hover { background: #2b2b30; }
+/* ...except on near-black panels, where a black button would disappear: gold there */
+:is(.bg-bg-invert, .bg-ink, .bg-\[\#0e0e10\]) :is(.bg-brand, .bg-accent, .bg-forest, .bg-blue, .bg-sky, .bg-purple).text-white { background-color: var(--color-gold); color: var(--color-ink); }
+:is(.bg-bg-invert, .bg-ink, .bg-\[\#0e0e10\]) :is(.bg-brand, .bg-accent, .bg-forest).text-white:hover { background-color: #fff; }
+input[type="range"]::-webkit-slider-thumb { background: var(--color-gold); border: 3px solid var(--color-ink); }
+input[type="range"]::-moz-range-thumb { background: var(--color-gold); border: 3px solid var(--color-ink); }
+::selection { background: var(--color-gold); color: var(--color-ink); }
+:focus-visible { outline-color: var(--color-gold-ink); }
+
+/* ---------- motion: headline rises in, sections slide up, a gold reading bar ---------- */
+@keyframes pop { from { translate: 0 28px; opacity: 0.01; } }
+@keyframes rise { from { translate: 0 40px; opacity: 0.3; } }
+@keyframes readbar { from { scale: 0 1; } }
+@media screen and (prefers-reduced-motion: no-preference) {
+  main h1 { animation: pop 0.7s cubic-bezier(0.2, 1.3, 0.4, 1) both; }
+  @supports (animation-timeline: view()) {
+    main section ~ section { animation: rise linear both; animation-timeline: view(); animation-range: entry 0% entry 25%; }
+    body::after { content: ""; position: fixed; left: 0; top: 0; height: 3px; width: 100%; background: var(--color-gold); transform-origin: left; z-index: 60; animation: readbar linear both; animation-timeline: scroll(); }
+  }
+}
+
+/* ---------- calculator result: a dark panel with gold figures ---------- */
+.calc-result {
+  --color-ink: #ffffff;
+  --color-text: #ffffff;
+  --color-ink-soft: #c9c9d1;
+  --color-text-muted: #c9c9d1;
+  --color-ink-faint: #a4a4ae;
+  --color-line: rgba(255, 255, 255, 0.14);
+  --color-border: rgba(255, 255, 255, 0.14);
+  --color-line-strong: rgba(255, 255, 255, 0.3);
+  --color-card: #1c1c20;
+  --color-paper-2: #1c1c20;
+  --color-paper: #1c1c20;
+  --color-paper-3: #26262c;
+  --color-bg-alt: #26262c;
+  --color-forest-soft: #26262c;
+  --color-brand-soft: #26262c;
+  --color-accent-soft: #26262c;
+  --color-brass-soft: #26262c;
+  --color-gold-soft: #26262c;
+  --color-forest-deep: var(--color-gold);
+  --color-bg: #1c1c20;
+  --color-forest: var(--color-gold);
+  --color-brand: var(--color-gold);
+  --color-accent: var(--color-gold);
+  --color-brass: #ffffff;
+  --color-gold-ink: var(--color-gold);
+  background: #0e0e10;
+  color: #ffffff;
+}
+.calc-result :is(h2, h3, h4) { color: #ffffff; }
+.calc-result :is(.bg-forest, .bg-brand, .bg-accent).text-white { background: var(--color-gold); color: #0e0e10; }
+.calc-result :is(.bg-white, .bg-slate-50, .bg-forest-soft, .bg-emerald-50, .bg-amber-50, .bg-rose-50, .bg-sky-50) { background: #1c1c20; }
+.calc-result :is(.text-emerald-600, .text-emerald-700, .text-emerald-800, .text-emerald-900) { color: #6ee7b7; }
+.calc-result :is(.text-rose-600, .text-rose-700, .text-red-600, .text-red-700) { color: #fda4af; }
+.calc-result :is(.text-amber-700, .text-amber-800, .text-amber-900, .text-slate-700, .text-slate-800, .text-slate-900) { color: var(--color-gold); }
+
+/* ---------- comparison pages ---------- */
+.vsband { display: flex; margin: 28px 0 8px; border-radius: 32px; overflow: hidden; }
+.vsband > div { position: relative; flex: 1; min-width: 0; display: grid; place-items: center; min-height: 150px; padding: 20px 28px; text-align: center; background: var(--color-ink); color: #fff; }
+.vsband > div:nth-child(2) { background: var(--color-gold); color: var(--color-ink); }
+.vsband > div:nth-child(3) { background: var(--color-paper-2); color: var(--color-ink); }
+.vsband span { font-size: clamp(1.4rem, 0.6rem + 3.6vw, 3.6rem); font-weight: 800; letter-spacing: -0.045em; line-height: 1.05; overflow-wrap: anywhere; }
+.vsband b { position: absolute; left: 0; top: 50%; translate: -50% -50%; z-index: 1; width: 48px; height: 48px; border-radius: 50%; display: grid; place-items: center; background: #fff; color: var(--color-ink); font-size: 0.9rem; box-shadow: 0 8px 24px #0004; }
+@media (prefers-reduced-motion: no-preference) {
+  .vsband > div:first-child { animation: fromLeft 0.7s cubic-bezier(0.2, 1.1, 0.4, 1) both; }
+  .vsband > div + div { animation: fromRight 0.7s cubic-bezier(0.2, 1.1, 0.4, 1) both; }
+}
+@keyframes fromLeft { from { translate: -48px 0; opacity: 0; } }
+@keyframes fromRight { from { translate: 48px 0; opacity: 0; } }
+.cmp section h2 { font-size: clamp(1.6rem, 1.1rem + 1.8vw, 2.4rem); }
+/* the two sides of a pair keep the band's colours */
+.cmp .grid:has(> :nth-child(2):last-child) > div:is(.rounded-xl, .rounded-2xl):not(:has(table)) { border: 0; border-radius: 26px; padding: 26px; }
+.cmp .grid:has(> :nth-child(2):last-child) > div:is(.rounded-xl, .rounded-2xl):not(:has(table)):first-child { background: var(--color-ink); }
+.cmp .grid:has(> :nth-child(2):last-child) > div:is(.rounded-xl, .rounded-2xl):not(:has(table)):first-child, .cmp .grid:has(> :nth-child(2):last-child) > div:is(.rounded-xl, .rounded-2xl):not(:has(table)):first-child * { color: #fff; }
+.cmp .grid:has(> :nth-child(2):last-child) > div:is(.rounded-xl, .rounded-2xl):not(:has(table)):last-child { background: var(--color-gold); }
+.cmp .grid:has(> :nth-child(2):last-child) > div:is(.rounded-xl, .rounded-2xl):not(:has(table)):last-child, .cmp .grid:has(> :nth-child(2):last-child) > div:is(.rounded-xl, .rounded-2xl):not(:has(table)):last-child * { color: var(--color-ink); }
+.cmp table thead tr, .cmp table tbody tr { background: transparent; }
+.cmp table th { border-bottom: 2px solid var(--color-ink); }
+.cmp table th:nth-child(2) { background: var(--color-ink); color: #fff; }
+.cmp table th:nth-child(3) { background: var(--color-gold); color: var(--color-ink); }
+.cmp table td { border-bottom: 1px solid var(--color-line); }
+.cmp table td:first-child { background: var(--color-paper-2); font-weight: 600; }
+@media (max-width: 600px) {
+  .vsband { border-radius: 22px; }
+  .vsband > div { min-height: 110px; padding: 14px 8px; }
+  .vsband:has(> :nth-child(3)) span { font-size: 1.05rem; letter-spacing: -0.02em; }
+  .vsband b { width: 32px; height: 32px; font-size: 0.7rem; }
+}
+
+/* anything with its own light fill inside the dark panel turns dark too */
+.calc-result :is(.bg-amber-50\/80, .bg-red-50, .bg-slate-100, .bg-emerald-100, .bg-amber-100) { background: #26262c; }
+.calc-result :is(.text-red-500, .text-rose-500) { color: #fda4af; }
+.text-emerald-600 { color: #047857; }
+.calc-result .text-emerald-600 { color: #6ee7b7; }
+/* headings asked to be white must stay white on dark bands */
+:is(h1, h2, h3, h4).text-white { color: #ffffff; }
+/* nothing on the site smaller than 11px */
+.text-\[10px\] { font-size: 0.6875rem; }
+
+/* Long-form text: there is no typography plugin, so headings need their own breathing room. */
+:is(.prose, .article) > :is(h2, h3):not(:first-child) { margin-top: 1.75rem; }
+:is(.prose, .article) > :is(h2, h3) { margin-bottom: 0.75rem; }
+@layer components {
+  .article > p { margin-bottom: 1rem; line-height: 1.75; }
+  .article > :is(ul, ol) { margin-bottom: 1rem; padding-left: 1.25rem; list-style: disc; line-height: 1.75; }
+  .article > ol { list-style: decimal; }
+}
+
+/* Status colours dark enough to read on white. */
+.text-red-500 { color: #dc2626; }
+.text-amber-600 { color: #b45309; }
+.calc-result .text-amber-600 { color: var(--color-gold); }
+
+/* One accent: the old blue, sky, indigo and violet shades all resolve to the gold scale. */
+@theme {
+  --color-blue-50: #fdf8ea;
+  --color-blue-100: #fdf1d3;
+  --color-blue-200: #f5e3ae;
+  --color-blue-300: #f9cf6b;
+  --color-blue-400: #f4b21b;
+  --color-blue-500: #c98d0c;
+  --color-blue-600: #8a5c00;
+  --color-blue-700: #7a5100;
+  --color-blue-800: #4d3500;
+  --color-blue-900: #2f2100;
+  --color-blue-950: #1c1400;
+  --color-sky-50: #fdf8ea;
+  --color-sky-100: #fdf1d3;
+  --color-sky-200: #f5e3ae;
+  --color-sky-300: #f9cf6b;
+  --color-sky-400: #f4b21b;
+  --color-sky-500: #c98d0c;
+  --color-sky-600: #8a5c00;
+  --color-sky-700: #7a5100;
+  --color-sky-800: #4d3500;
+  --color-sky-900: #2f2100;
+  --color-sky-950: #1c1400;
+  --color-indigo-50: #fdf8ea;
+  --color-indigo-100: #fdf1d3;
+  --color-indigo-200: #f5e3ae;
+  --color-indigo-300: #f9cf6b;
+  --color-indigo-400: #f4b21b;
+  --color-indigo-500: #c98d0c;
+  --color-indigo-600: #8a5c00;
+  --color-indigo-700: #7a5100;
+  --color-indigo-800: #4d3500;
+  --color-indigo-900: #2f2100;
+  --color-indigo-950: #1c1400;
+  --color-violet-50: #fdf8ea;
+  --color-violet-100: #fdf1d3;
+  --color-violet-200: #f5e3ae;
+  --color-violet-300: #f9cf6b;
+  --color-violet-400: #f4b21b;
+  --color-violet-500: #c98d0c;
+  --color-violet-600: #8a5c00;
+  --color-violet-700: #7a5100;
+  --color-violet-800: #4d3500;
+  --color-violet-900: #2f2100;
+  --color-violet-950: #1c1400;
+}
+
+/* Phones: nothing may push the page sideways. */
+@layer components {
+  :where(.grid) > * { min-width: 0; }
+  :where(input, select, textarea) { min-width: 0; max-width: 100%; }
+}
+
+/* Phones: number boxes and small text buttons need a finger-sized target. */
+@media (max-width: 640px) {
+  input:not([type="checkbox"], [type="radio"], [type="range"], [type="color"], [type="file"]) { min-height: 36px; }
+  button:is(.text-xs, .text-sm, .text-lg) { min-height: 32px; min-width: 32px; }
+}
+
+/* Phones: tighter table cells, so columns neither run together nor get cut off. */
+@media (max-width: 640px) {
+  :is(.overflow-x-auto, .table-scroll) table :is(th, td) { padding-left: 8px; padding-right: 8px; }
+  :is(.overflow-x-auto, .table-scroll) table :is(th, td):first-child { padding-left: 10px; }
+  .cmp table { font-size: 0.78rem; }
+}
+
+/* buttons placed inside article text keep their own colour, not the link colour */
+.prose-container a.bg-ink.text-white { color: #fff; }

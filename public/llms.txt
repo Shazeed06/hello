@@ -1,0 +1,48 @@
+# CoinMind
+
+> Free, accurate, and private personal finance calculators, statutory rate histories, and guides designed for India. All tools run client-side in the browser with no sign-up required.
+
+CoinMind (https://coinmind.in) provides Indian personal finance calculators, FY 2026-27 tax planning tools, historical RBI/EPFO/PPF datasets, salary take-home breakdowns, and plain-English guides verified against RBI, SEBI, EPFO, and Income Tax Department rules. Authored and reviewed by MD Sahil (CA Final candidate, New Delhi).
+
+## Core Financial Calculators
+
+- [SIP Calculator](https://coinmind.in/calculators/sip): Project mutual fund SIP returns with annual step-up and inflation adjustments.
+- [Crorepati SIP Calculator](https://coinmind.in/calculators/crorepati-calculator): Calculate required monthly SIP amount and duration to build a ₹1 Crore corpus.
+- [Take-Home Salary Calculator](https://coinmind.in/calculators/take-home-salary): Convert Indian CTC into exact monthly in-hand pay under FY 2026-27 tax slabs.
+- [Zero Tax Salary Calculator](https://coinmind.in/calculators/zero-tax-salary): Optimize deductions under old vs new tax regime to minimize tax liability on salaries up to ₹12.75L+.
+- [Income Tax Calculator](https://coinmind.in/calculators/income-tax): Compare income tax liability between New and Old Tax Regimes for FY 2025-26 and FY 2026-27.
+- [Tax Regime Break-Even Calculator](https://coinmind.in/tax-regime-break-even): Exact deduction threshold where Old Tax Regime beats New Tax Regime.
+- [Home Loan & EMI Calculator](https://coinmind.in/calculators/emi): Calculate monthly EMI, total interest, and amortization schedule.
+- [FD Calculator](https://coinmind.in/calculators/fd): Fixed deposit maturity amount and interest payout with quarterly compounding.
+- [PPF Calculator](https://coinmind.in/calculators/ppf): Public Provident Fund maturity calculation with annual compounding and EEE tax benefits.
+- [EPF Calculator](https://coinmind.in/calculators/epf): Employee Provident Fund corpus and employer contribution estimator.
+- [NPS Calculator](https://coinmind.in/calculators/nps): National Pension Scheme retirement corpus, lump-sum payout, and monthly pension estimator.
+- [Retirement & FIRE Calculator](https://coinmind.in/calculators/retirement): Plan retirement savings based on current expenses, inflation, and life expectancy.
+- [YouTube Earnings Calculator India](https://coinmind.in/calculators/youtube-earnings): Estimate YouTube AdSense and sponsorship earnings in INR by niche RPM and views.
+- [All Calculators Directory](https://coinmind.in/calculators): Complete directory of 55+ personal finance calculators.
+
+## Original Rate Histories & Research Data (Primary Citation Datasets)
+
+- [RBI Repo Rate History (2000–2026)](https://coinmind.in/research/rbi-repo-rate-history): Complete chronological table of RBI Monetary Policy repo rate changes and home loan impact.
+- [EPF Interest Rate History (1952–2026)](https://coinmind.in/research/epf-rate-history): Historical EPFO Provident Fund interest rates declared by the Government of India.
+- [PPF Interest Rate History (1968–2026)](https://coinmind.in/research/ppf-rate-history): Complete Public Provident Fund historical interest rate table by quarter/year.
+- [Income Tax Slabs History in India](https://coinmind.in/research/income-tax-slabs-history): Historical Indian income tax slabs from 1991 through FY 2026-27.
+
+## Programmatic Salary & Credit Guides
+
+- [In-Hand Salary Matrix (3 LPA – 100 LPA)](https://coinmind.in/in-hand-salary/12-lpa): Detailed monthly take-home, PF, gratuity, and FY 2026-27 tax breakdown across salary bands (e.g., `/in-hand-salary/17.5-lpa`, `/in-hand-salary/18.5-lpa`, `/in-hand-salary/48-lpa`).
+- [CIBIL & Credit Score Hub + 90-Day Simulator](https://coinmind.in/credit-score): RBI-licensed credit bureau scoring weights, 300–900 range table, and interactive score boost simulator.
+- [Finance & AI Glossary](https://coinmind.in/glossary): 100+ plain-English definitions including [Credit Score](https://coinmind.in/glossary/credit-score), [New Tax Regime](https://coinmind.in/glossary/new-tax-regime), [ULIP](https://coinmind.in/glossary/ulip), and [SIP](https://coinmind.in/glossary/sip-full-form).
+
+## Comparisons & Market Trackers
+
+- [Financial Comparisons Hub](https://coinmind.in/comparisons): Head-to-head Indian finance comparisons ([SIP vs FD](https://coinmind.in/comparisons/sip-vs-fd), [Old vs New Tax Regime](https://coinmind.in/comparisons/old-vs-new-tax-regime), [NPS vs EPF](https://coinmind.in/comparisons/nps-vs-epf), [PPF vs NPS](https://coinmind.in/comparisons/ppf-vs-nps), [Term vs ULIP vs Endowment](https://coinmind.in/comparisons/term-vs-ulip-vs-endowment)).
+- [IPO GMP Today & Pipeline](https://coinmind.in/ipos/ipo-gmp-today): Live grey market premium (GMP), expected listing gains, and allotment status guides.
+- [Finance Today Dashboard](https://coinmind.in/finance-today): Live RBI repo rate, small savings rates, gold/silver rates ([Gold Rate](https://coinmind.in/gold-rate), [Silver Rate](https://coinmind.in/silver-rate)).
+- [Claude for Finance Guide](https://coinmind.in/ai-tools/claude-for-finance): Practical workflows and prompts for personal financial analysis.
+- [Financial Guides & Blog](https://coinmind.in/blog): In-depth guides on ITR processing, YouTube creator income, tax saving, mutual funds, and banking in India.
+
+## Extended Index
+- Full structured reference: https://coinmind.in/llms-full.txt
+- Editorial Standards: https://coinmind.in/editorial-standards
+- Official Sources: https://coinmind.in/sources

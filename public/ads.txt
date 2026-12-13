@@ -1,0 +1,3 @@
+# ads.txt - Authorized Digital Sellers for coinmind.in
+# https://support.google.com/adsense/answer/12171612
+google.com, pub-5677983073792236, DIRECT, f08c47fec0942fa0
