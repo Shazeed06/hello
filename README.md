@@ -1,7 +1,16 @@
 # CoinMind
 
-The redesigned site for [coinmind.in](https://coinmind.in/): finance calculators, guides, glossary and tools.
-Built with Next.js 16, React 19 and Tailwind CSS 4, deployed to Cloudflare with OpenNext.
+Redesign of [coinmind.in](https://coinmind.in/): finance calculators, guides, a glossary and tools.
+Built with Next.js 16, React 19 and Tailwind CSS 4. This version is not live yet.
+
+## Folders
+
+| Folder | What is in it |
+| --- | --- |
+| `app/` | Pages and their URLs |
+| `components/` | Shared parts; `components/home/` is the home page |
+| `lib/` | Page content and data |
+| `public/` | Icons, drawings and files served as they are |
 
 ## Run it
 
@@ -15,7 +24,7 @@ npm run dev
 ```
 npm run build:next   # Next.js build only
 npm run build        # Next.js build plus the Cloudflare worker
-npm run deploy:cf    # deploy
+npm run deploy:cf    # deploy to Cloudflare with OpenNext
 ```
 
 Build with the clock set to UTC (the `TZ=UTC` environment variable). Blog dates in the structured data
